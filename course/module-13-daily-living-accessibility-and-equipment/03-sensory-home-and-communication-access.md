@@ -180,23 +180,137 @@ Ask before turning off lights, speaking for the person or moving their equipment
 ## For Clinicians and the Care Team
 {: #for-clinicians-and-the-care-team .shareable }
 
-### Research quotations for review
+### When preparing a meal becomes too risky
 
-**Option 1 — Nicholson et al., 2020**
+Nadia has FND affecting her movement and episodes of functional seizures. She also experiences chronic migraine, with marked sensitivity to light and sound. Her migraines have worsened over recent months.
 
-> “environmental adaptations”
+During a home visit, an occupational therapist asks Nadia what has become difficult in her kitchen.
 
-**Option 2 — Bailey et al., 2024**
+"I hardly cook anything from scratch anymore," Nadia explains. "I've had too many problems."
 
-> “practical disability advice”
+She increasingly relies on prepared ingredients, frozen vegetables and simpler meals. She still enjoys cooking, but chopping vegetables has become particularly troublesome.
 
-*Figure 1 — Research quotations offered for editorial selection. (*citations* [1](#citation-1), [2](#citation-2))*
+In low light, shadows can make it difficult to see the knife blade clearly. Nadia sometimes misjudges exactly where her fingers are, which becomes especially concerning when her movements are unreliable.
 
-### Make access part of care
+Brighter lighting improves visibility, but reflective cookware presents another hazard.
 
-Ask which settings and communication demands restrict participation. Assess cognition, vision, hearing, vestibular symptoms, pain, fatigue, migraine, neurodevelopmental needs and other contributors rather than assuming every barrier is FND.
+Nadia describes an occasion when a sudden reflection from a stainless-steel saucepan sent a sharp pain through her head. Her migraine intensified, and she subsequently experienced one of her familiar functional seizures.
 
-Offer information in more than one format. Record the person's preferred communication method, response time, sensory needs and who may assist with consent. Coordinate occupational therapy, speech and language therapy, physiotherapy, audiology, optometry or other services according to the barrier. Evidence for specific sensory adaptations in FND is limited, so identify the goal, trial proportionately and review benefit and burden. (*citations* [1](#citation-1), [2](#citation-2))
+She wasn't injured, but the consequences lasted much longer than the incident itself. Her migraine remained troublesome, her functional symptoms were more difficult to manage, and she spent much of the following two days recovering.
+
+"I was only trying to make supper," she tells the therapist.
+
+The occupational therapist is considering more than whether Nadia can physically prepare a meal. Nadia needs enough visibility to handle sharp or hot objects safely, but the sensory conditions required for cooking may provoke symptoms that leave her unable to manage other activities afterward.
+
+### The clinical importance of migraine
+
+Migraine is an important coexisting condition in FND, particularly among people with functional seizures.
+
+A 2025 systematic review and meta-analysis by [Kyrgyzbay and colleagues](https://doi.org/10.1016/j.eplepsyres.2025.107596) reported migraine in 763 of 2,415 individuals with functional seizures, approximately 31.5%. Methods of identifying migraine varied across the included studies, and the finding should not be generalized to all FND presentations.
+
+[Stone and colleagues' 2025 review](https://doi.org/10.1093/braincomms/fcaf288) similarly describes the relationship between migraine and FND, finding more consistent evidence of increased migraine frequency in functional seizures than in functional motor presentations.
+
+The relevance to Nadia goes beyond the coexistence of two diagnoses.
+
+[Duque and colleagues' 2023 systematic review and case series](https://doi.org/10.1016/j.yebeh.2023.109437) describes migraine as a possible trigger for functional seizures in some patients. The evidence remains preliminary, but the relationship is clinically important when someone reports a recurring pattern.
+
+For Nadia, an increase in migraine severity may be followed by greater vulnerability to functional seizures and a substantial period of reduced functioning. A single incident during cooking can therefore affect not only her immediate safety but also what she is able to do over the following days.
+
+This makes effective migraine management relevant to her FND care and rehabilitation. Reducing disabling migraine symptoms may help preserve opportunities for ordinary activities and participation, even when the FND itself remains.
+
+Her worsening migraine pattern also warrants ongoing review by the clinicians managing her headaches.
+
+### Finding lighting that allows safe activity
+
+The therapist examines Nadia's kitchen without asking her to recreate a painful or hazardous situation.
+
+Nadia's preferred lighting is not necessarily what another person would find most comfortable. She can tolerate some LED lighting at levels that appear quite bright, particularly with her tinted glasses, while other sources cause considerably more discomfort.
+
+She prefers adjustable overhead LED lights because she can increase their brightness when she needs to see clearly. Yet the brightness alone doesn't determine whether the kitchen is comfortable or safe.
+
+The direction of the light, shadows across a work surface and reflections from cookware all matter.
+
+Nadia can see her chopping board more clearly with the lights turned up. But a polished saucepan may reflect that same light directly into her eyes.
+
+[Digre and Brennan's review of photophobia](https://doi.org/10.1097/WNO.0b013e3182474548) examines the neurological and ophthalmic processes associated with painful light sensitivity, including migraine. Their work helps explain why illumination is not simply a question of how bright a room appears.
+
+For the occupational therapist, Nadia's observations provide a starting point for examining the activity. A different position for the existing lighting, reduced glare from reflective surfaces or a change to the preparation area might improve visibility while reducing painful exposure.
+
+Nadia's tinted glasses and dimmer are already useful parts of her approach. Their effectiveness can be considered alongside other possible changes rather than treating them as obstacles to rehabilitation.
+
+The clinician also has to consider the consequences of an unexpected functional seizure while Nadia is using a knife, handling boiling water or standing near a hot stove.
+
+A safer arrangement might reduce the need for some hazardous movements, allow parts of meal preparation to be performed seated, or use prepared ingredients on days when symptoms make handling sharp utensils unreliable.
+
+The aim is not necessarily to restore every part of Nadia's previous cooking routine. She wants to prepare food for herself, and there may be several ways to achieve that while limiting risk and preserving her ability to function afterward.
+
+### Sound presents another problem
+
+Nadia describes similar difficulties with ordinary kitchen sounds.
+
+Pouring dry beans into a metal pot produces a sharp noise. A spoon striking a glass container can be painful. The hood fan, running water and several sounds occurring together may become particularly difficult when her migraine is severe.
+
+She has already made practical changes, including replacing some noisier kitchen items and reducing unnecessary clattering.
+
+Earplugs help when she cannot control every sound.
+
+"Do you wear them while cooking?" the therapist asks.
+
+"Sometimes. It depends what I'm making."
+
+"And what can you still hear?"
+
+Nadia explains that she can usually hear louder sounds, but she sometimes misses quieter ones. She isn't certain whether she would always notice a timer or appliance warning.
+
+The therapist is interested in what happens when Nadia needs information quickly.
+
+A timer may signal that food needs attention. An appliance warning may indicate a problem. A smoke alarm requires an appropriate response even when Nadia is wearing hearing protection.
+
+Increasing the volume may be technically difficult, and a louder signal could itself cause significant pain. Removing the earplugs would expose Nadia to sounds she has already found difficult to tolerate.
+
+Alternative alerts might offer another possibility, although their suitability requires careful consideration. A visual warning must remain recognizable without causing intolerable glare. A vibration-based alert must reach Nadia reliably in the circumstances where she needs it.
+
+Appropriate fire-warning arrangements would require relevant safety expertise and compliance with applicable requirements.
+
+The therapist also considers Nadia's functional seizures. An alert that works while she is fully responsive may not provide the same protection during an episode that leaves her unable to move or respond.
+
+For Nadia, sensory protection and reliable warning systems are both important parts of being able to cook safely.
+
+### What does sensory-focused occupational therapy research add?
+
+Sensory difficulties have also been investigated directly in FND rehabilitation.
+
+[McCombs and colleagues' 2024 retrospective study](https://doi.org/10.1212/CPJ.0000000000200286) examined sensory processing difficulties and occupational therapy outcomes in 77 adults with FND. Clinicians rated 62% of participants as improved following sensory-based occupational therapy.
+
+The study had no randomized comparison group, so the reported improvement cannot be attributed confidently to particular treatment components.
+
+Its relevance to Nadia is the recognition that sensory difficulties can form an important part of the disability addressed during occupational therapy.
+
+Her circumstances also demonstrate why a sensory assessment needs to consider the activity rather than sensory tolerance alone.
+
+Less light may reduce pain while making food preparation more dangerous. Earplugs may reduce noise exposure while making an important warning harder to recognize. A safer preparation method may reduce the chance of injury and the possibility of losing several days to symptom worsening.
+
+The therapist can explore these practical effects without expecting Nadia to demonstrate that she can tolerate painful sensory exposure.
+
+### Making the kitchen usable again
+
+Nadia and the therapist return to the meals she would like to prepare.
+
+Nadia isn't particularly concerned about becoming an accomplished cook. She wants to manage ordinary food preparation without worrying that a reflection, sudden noise or unreliable movement will lead to another serious episode.
+
+They identify a modest starting goal: preparing one of her familiar simple meals using ingredients that require little or no cutting.
+
+The assessment can examine her existing lighting and cookware, the position of items she needs, and whether she can recognize essential warnings while using the hearing protection she finds helpful.
+
+Some adjustments may be straightforward. Others may require additional equipment, specialist assessment or assistance with tasks that remain hazardous.
+
+Nadia's preferences matter because she will be the person using the kitchen. A theoretically safer arrangement that she cannot tolerate or operate would offer little practical benefit.
+
+They also consider what happens on more difficult days. Having an alternative way to prepare or obtain food may preserve Nadia's independence more effectively than expecting her to manage the same cooking routine regardless of her symptoms.
+
+Her migraine treatment continues alongside the home assessment. Changes that reduce painful exposure may be valuable both for immediate comfort and for protecting the activities she might otherwise lose during a prolonged recovery.
+
+**For Nadia, success isn't cooking exactly as she used to. It's being able to prepare a meal safely without risking an episode that takes away the rest of her day—or the next several days.**
 
 ***
 [For the Person With FND](#for-the-person-with-fnd)<br>
@@ -226,8 +340,11 @@ Offer information in more than one format. Record the person's preferred communi
 
 | Citation | Figure | Full citation |
 |---|---|---|
-| <a id="citation-1"></a>**[1]** | Figure 1 | Nicholson C, Edwards MJ, Carson AJ, et al. Occupational therapy consensus recommendations for functional neurological disorder. *Journal of Neurology, Neurosurgery & Psychiatry*. 2020;91(10):1037–1045. [FND-CIT-0011](../../research/citation-index.md#fnd-cit-0011). [https://doi.org/10.1136/jnnp-2019-322281](https://doi.org/10.1136/jnnp-2019-322281) |
-| <a id="citation-2"></a>**[2]** | Figure 1 | Bailey C, Agrawal N, Cope S, et al. Illness perceptions, experiences of stigma and engagement in functional neurological disorder (FND): exploring the role of multidisciplinary group education sessions. *BMJ Neurology Open*. 2024;6(1):e000633. [FND-CIT-0091](../../research/citation-index.md#fnd-cit-0091). [https://doi.org/10.1136/bmjno-2024-000633](https://doi.org/10.1136/bmjno-2024-000633) |
+| <a id="citation-1"></a>**[1]** | — | Kyrgyzbay G, Kalinina D, Akhmedullin R, et al. Prevalence of migraine in individuals with functional seizures: A systematic review and meta-analysis. *Epilepsy Research*. 2025;216:107596. [FND-CIT-0279](../../research/citation-index.md#fnd-cit-0279). [https://doi.org/10.1016/j.eplepsyres.2025.107596](https://doi.org/10.1016/j.eplepsyres.2025.107596) |
+| <a id="citation-2"></a>**[2]** | — | Stone J, Coebergh J, Khoja L, et al. Migraine and functional neurological disorder (FND)—a review of comorbidity and potential overlap. *Brain Communications*. 2025;7(4):fcaf288. [FND-CIT-0049](../../research/citation-index.md#fnd-cit-0049). [https://doi.org/10.1093/braincomms/fcaf288](https://doi.org/10.1093/braincomms/fcaf288) |
+| <a id="citation-3"></a>**[3]** | — | Duque L, Garza I, Cascino GD, Staab JP. Functional neurological seizures and migraine: A systematic review and case series. *Epilepsy & Behavior*. 2023;147:109437. [FND-CIT-0209](../../research/citation-index.md#fnd-cit-0209). [https://doi.org/10.1016/j.yebeh.2023.109437](https://doi.org/10.1016/j.yebeh.2023.109437) |
+| <a id="citation-4"></a>**[4]** | — | Digre KB, Brennan KC. Shedding light on photophobia. *Journal of Neuro-Ophthalmology*. 2012;32(1):68–81. [FND-CIT-0105](../../research/citation-index.md#fnd-cit-0105). [https://doi.org/10.1097/WNO.0b013e3182474548](https://doi.org/10.1097/WNO.0b013e3182474548) |
+| <a id="citation-5"></a>**[5]** | — | McCombs KE, MacLean J, Finkelstein SA, et al. Sensory processing difficulties and occupational therapy outcomes for functional neurological disorder: A retrospective cohort study. *Neurology: Clinical Practice*. 2024;14(3):e200286. [FND-CIT-0035](../../research/citation-index.md#fnd-cit-0035). [https://doi.org/10.1212/CPJ.0000000000200286](https://doi.org/10.1212/CPJ.0000000000200286) |
 
 This page still needs review by people with sensory or communication barriers and relevant accessibility and clinical specialists.
 
