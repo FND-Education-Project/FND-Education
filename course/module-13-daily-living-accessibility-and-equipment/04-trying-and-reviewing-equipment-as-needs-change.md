@@ -165,23 +165,95 @@ Help observe practical outcomes without turning the trial into surveillance. Ask
 ## For Clinicians and the Care Team
 {: #for-clinicians-and-the-care-team .shareable }
 
-### Research quotations for review
+### When improvement has more than one explanation
 
-**Option 1 — Nicholson et al., 2020**
+After several weeks using a seated rollator, Callum appears to be managing school considerably better. He reaches more classrooms without assistance, participates more consistently in lessons and seems less preoccupied with his walking.
 
-> “individualised assessment and treatment”
+His physiotherapist has also observed periods of smoother walking during rehabilitation.
 
-**Option 2 — Lehn et al., 2025**
+These are encouraging developments. But they raise an interesting question for the clinicians reviewing his equipment: **has Callum's walking improved, or has the rollator made everyday walking less demanding?**
 
-> “person-centred treatment”
+Both may be true.
 
-*Figure 1 — Research quotations offered for editorial selection. (*citations* [1](#citation-1), [2](#citation-2))*
+Before receiving the rollator, Callum often struggled to reach his next classroom. Unpredictable steps, occasional knee buckling and uncertainty about finding somewhere to rest made even short journeys difficult.
 
-### Document a reviewable decision
+The rollator changed those circumstances. He gained support while walking and, when safe to use, a seat for resting. He no longer needed to approach every journey with the same concern about whether his legs would cooperate long enough to reach his destination.
 
-Record the functional goal, alternatives considered, setting, fit, training, risks, maintenance, funding constraints and agreed review trigger. Measure outcomes the person values as well as observable performance. One clinic observation is not a reliable summary of variable function.
+That improvement extends beyond the movements involved in walking. Callum can pay more attention to school and friends rather than concentrating so heavily on getting from one place to another.
 
-Reassessment should allow continuation, different use, modification, replacement or withdrawal after discussion. Do not make equipment removal a test of motivation. If rehabilitation and present access appear to conflict, make the trade-off explicit and decide with the person. Consensus is stronger than direct trial evidence in this area. (*citations* [1](#citation-1), [2](#citation-2))
+An observer might notice fewer episodes of visibly difficult walking and conclude that his FND symptoms have improved. Callum's experience suggests a more complete picture: some symptoms may indeed have eased, but the demands placed on him have also changed.
+
+*Callum's experience during the rollator trial is described in [the Person section](#for-the-person-with-fnd).*
+
+### When adaptations contribute to recovery
+
+An appropriate adaptation can reduce physical effort, uncertainty and the practical consequences of unpredictable symptoms. It may also reduce the embarrassment or apprehension associated with repeatedly struggling in public.
+
+For someone with limited available capacity, these changes may leave more resources for other activities.
+
+Callum, for example, may arrive at a lesson less physically exhausted and less concerned about how he will get to the next one. Greater participation could improve his confidence and quality of life, while allowing him to maintain social and physical activities that previously felt inaccessible.
+
+There is a further possibility worth considering.
+
+If reduced demands help someone experience fewer or less severe symptoms, those improvements might make additional activities easier. More successful participation could then create further opportunities for rehabilitation and ordinary life.
+
+**This could form a beneficial feedback loop between adaptation, participation and symptom improvement.**
+
+Such a relationship is plausible, but its operation in an individual patient cannot be established simply by observing improvement after equipment is introduced.
+
+Rehabilitation, symptom fluctuation, other treatments and changes in circumstances may also contribute.
+
+Clinically, this matters because an adaptation should not automatically be regarded as unnecessary once someone appears to function better. The improvement may be occurring partly because the adaptation is working.
+
+### What does the evidence tell us?
+
+Nicholson and colleagues' 2020 occupational therapy consensus recommendations and Lehn and colleagues' 2025 Australian treatment recommendations both discuss individualized FND care, rehabilitation and practical support. (*citations* [1](#citation-1), [2](#citation-2))
+
+These publications offer professional guidance, but they did not conduct controlled trials comparing the long-term outcomes of different mobility-aid strategies.
+
+In particular, they did not follow comparable groups of people with FND to establish whether continuing an aid, gradually reducing its use or stopping it altogether produced better outcomes in walking, participation or quality of life.
+
+**Consequently, these recommendations cannot tell us which of those approaches generally produces the best long-term result.** That is a limitation of the available comparative evidence, not proof that the approaches are equally effective or that equipment has no effect.
+
+The uncertainty is particularly important because the consequences of equipment use may depend on the person's symptoms, activities and circumstances.
+
+A device might support valuable participation while also introducing practical disadvantages. It could allow someone to maintain physical activity, or in other circumstances replace movement they could safely undertake without it. Those possibilities need to be examined in the context of the individual rather than assumed in advance.
+
+For Callum, the useful evidence now includes several weeks of real-world experience. The rollator has helped him participate more reliably at school, although it remains insufficient when his legs become particularly unreliable.
+
+That experience supports continuing its useful role while examining its limitations.
+
+### Reviewing what has changed
+
+Callum's difficult Wednesday provides important information. His steps became too unpredictable to continue walking safely with the rollator, and he needed assistance through the school's established plan.
+
+The event doesn't negate the benefits he experienced on other days. It reveals a circumstance in which the device cannot meet his needs.
+
+The occupational therapist can also examine the difficulties Callum reports when turning in crowded corridors, along with equipment fit, brake function and whether he can safely reach and use the seat.
+
+Some problems may be addressed through adjustments or environmental changes. Others could justify considering different equipment or additional assistance.
+
+Meanwhile, his physiotherapist can continue exploring improved walking during appropriately supervised rehabilitation. Callum's ability to manage selected activities without the rollator may increase, without immediately changing what he needs during a busy school day.
+
+The science museum trip introduces another setting. Longer distances, unfamiliar surroundings and transport requirements may make a wheelchair or other assistance worth assessing, even if the rollator remains appropriate at school.
+
+Equipment decisions can therefore differ between activities without representing inconsistent clinical care.
+
+### Deciding what comes next
+
+A useful follow-up assessment considers the benefits Callum actually experiences, the problems that remain and whether his abilities or circumstances have changed enough to justify another approach.
+
+In his present circumstances, continuing the rollator for appropriate school activities appears reasonable. Rehabilitation can progress separately, and the school still needs arrangements for occasions when he cannot stand or transfer safely.
+
+The decision may change as new information becomes available. Improved walking could support a carefully assessed reduction in equipment use for selected activities. Worsening mobility, repeated near-falls or unsafe transfers might require additional assistance or different equipment.
+
+Importantly, a patient should be able to report improvement without worrying that useful support will automatically disappear. Otherwise, clinical review risks becoming less reliable precisely when open discussion is most valuable.
+
+The purpose of reviewing equipment is to understand whether it continues to serve the person's needs, not to establish whether they have earned the right to manage without it.
+
+### Bringing the module together
+
+Throughout this module, we've examined how everyday participation depends on much more than the severity of a person's FND symptoms. Aliyah's laundry demonstrated that completing a task may leave too little capacity for work and the rest of life. Callum's difficulties with showering, school mobility and transfers showed why physical ability, safety, privacy and independence must be considered together. Nadia's kitchen illustrated how sensory protection, migraine management, clear visibility and reliable warnings can require carefully coordinated adaptations. Finally, Callum's rollator trial demonstrated why equipment needs review as circumstances change, and why apparent improvement may reflect both reduced symptoms and better support. These examples share an important clinical principle: **rehabilitation and accessibility can work together.** The goal is not simply to reduce impairment or eliminate the need for assistance, but to help each person participate safely, retain meaningful choices and enjoy a better quality of life as their needs and abilities evolve.
 
 ***
 [For the Person With FND](#for-the-person-with-fnd)<br>
@@ -202,8 +274,8 @@ Reassessment should allow continuation, different use, modification, replacement
 
 | Citation | Figure | Full citation |
 |---|---|---|
-| <a id="citation-1"></a>**[1]** | Figure 1 | Nicholson C, Edwards MJ, Carson AJ, et al. Occupational therapy consensus recommendations for functional neurological disorder. *Journal of Neurology, Neurosurgery & Psychiatry*. 2020;91(10):1037–1045. [FND-CIT-0011](../../research/citation-index.md#fnd-cit-0011). [https://doi.org/10.1136/jnnp-2019-322281](https://doi.org/10.1136/jnnp-2019-322281) |
-| <a id="citation-2"></a>**[2]** | Figure 1 | Lehn A, Petrie D, Palmer D, et al. Managing functional neurological disorder: treatment recommendations for health professionals in Australia. *BMJ Neurology Open*. 2025;7(1):e000970. [FND-CIT-0076](../../research/citation-index.md#fnd-cit-0076). [https://doi.org/10.1136/bmjno-2024-000970](https://doi.org/10.1136/bmjno-2024-000970) |
+| <a id="citation-1"></a>**[1]** | — | Nicholson C, Edwards MJ, Carson AJ, et al. Occupational therapy consensus recommendations for functional neurological disorder. *Journal of Neurology, Neurosurgery & Psychiatry*. 2020;91(10):1037–1045. [FND-CIT-0011](../../research/citation-index.md#fnd-cit-0011). [https://doi.org/10.1136/jnnp-2019-322281](https://doi.org/10.1136/jnnp-2019-322281) |
+| <a id="citation-2"></a>**[2]** | — | Lehn A, Petrie D, Palmer D, et al. Managing functional neurological disorder: treatment recommendations for health professionals in Australia. *BMJ Neurology Open*. 2025;7(1):e000970. [FND-CIT-0076](../../research/citation-index.md#fnd-cit-0076). [https://doi.org/10.1136/bmjno-2024-000970](https://doi.org/10.1136/bmjno-2024-000970) |
 
 This page still needs review by equipment users, prescribers, repair services and people navigating funding systems.
 
