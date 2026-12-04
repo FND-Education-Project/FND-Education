@@ -528,23 +528,169 @@ You can simply think about your answer. You don't need to have someone available
 ## For Family, Friends, and Other Supporters
 {: #for-family-friends-and-other-supporters .shareable }
 
-Ask, “Which part would you like help with?” before taking over. A person may want practical help without being watched, corrected or hurried.
+### An agreement neither finds easy
 
-Notice your own safety too. Get advice for lifting and transfers; do not improvise a carry. If the task is unsafe today, help find another way without turning that decision into a judgement about effort.
+Helping someone with FND manage their available capacity can involve an uncomfortable agreement. The person may need to leave something unfinished, even when they know how to do it and desperately want it done. Their supporter may agree to help with more of the work, knowing they have limited time and energy themselves.
+
+Neither part is particularly easy.
+
+Beth and her friend Aliyah have been sharing an apartment for three months. Aliyah has FND, with persistent walking difficulties, dizziness and fatigue. She works from home as a bookkeeper and has spent years learning how to manage her activities. Beth works full-time and offers practical help when she can.
+
+Aliyah is also someone who likes jobs finished promptly. Beth is considerably more comfortable with things waiting until tomorrow.
+
+Their different approaches became particularly apparent after Aliyah spent too much of one Friday doing laundry, despite knowing she needed to pace herself.
+
+*You can read [Aliyah's experience in the Person section](#for-the-person-with-fnd), including how she adapted the laundry and why she found it so difficult to stop.*
+
+Since then, the two friends have been discussing how Beth might help Aliyah stick to the limits she already understands.
+
+The difficulty isn't deciding whether pacing is worthwhile. It's finding a way to make it work in a home they both share.
+
+### The dishes can wait. Can they?
+
+On Wednesday evening, Beth arrived home after a particularly tiring day.
+
+There were breakfast dishes beside the sink, a saucepan on the stove and a few things scattered across the kitchen counter.
+
+Aliyah was sitting at the table with her laptop. She'd finished her bookkeeping, but her walking had become increasingly unreliable during the afternoon.
+
+"Sorry about the kitchen," Aliyah said.
+
+Beth glanced around. "What happened? Did we have a party without inviting me?"
+
+Aliyah laughed. "I was going to clean up, but I thought you'd tell me to leave it."
+
+Beth put down her bag.
+
+She probably would have.
+
+Aliyah had explained that repeatedly standing, turning and walking between rooms could become difficult as her symptoms worsened. She had asked Beth to help her recognize when a job could reasonably wait.
+
+It was a sensible arrangement. Beth believed in it.
+
+But after eight hours at work, the kitchen looked rather more untidy than she felt enthusiastic about dealing with.
+
+She could leave it until tomorrow, of course. Unfortunately, Aliyah found unfinished chores particularly irritating, and Beth knew her friend would be tempted to tackle them first thing in the morning.
+
+Beth looked at the saucepan. They needed it to prepare supper.
+
+"All right," she said. "I'll wash what we need for dinner. The rest can stay."
+
+Aliyah glanced towards the sink.
+
+"There's food drying onto those plates."
+
+"Yes, I noticed."
+
+"It'll be harder to get off tomorrow."
+
+"Probably."
+
+Aliyah sighed. "I hate this."
+
+Beth understood. Aliyah wasn't merely complaining about dirty dishes. She was frustrated that an ordinary part of maintaining her own home had become something she needed to negotiate.
+
+Beth wasn't delighted about the dishes either.
+
+They were discovering that a sensible agreement could still leave both people dissatisfied.
+
+### What are they each agreeing to?
+
+Aliyah knows that pacing can help her manage daily demands. She has already adapted many tasks and understands that her capacity changes.
+
+Yet following that knowledge can mean stopping while something is unfinished, allowing her home to remain untidy, or relying on help with work she would prefer to do herself.
+
+The consequences of continuing may be more serious than feeling exhausted afterward. When Aliyah becomes increasingly unsteady, routine movements can become unsafe. Pushing through may worsen her walking difficulties or dizziness and increase the risk of a fall. A period of worse symptoms could also interfere with her ability to work or manage personal care, potentially beyond that day.
+
+The precise consequences aren't predictable from one activity, but they matter when deciding whether a nonurgent chore is worth the risk.
+
+Beth's part of the agreement is equally real.
+
+By offering help with tasks Aliyah finds difficult, she may be taking on more work after her own working day. She might also have to tolerate a mess she'd rather clean up, postpone something she wanted to do, or admit that she has reached her own limit.
+
+She isn't agreeing to become responsible for everything Aliyah leaves unfinished. Nor is she promising to be available whenever Aliyah needs assistance.
+
+They're agreeing to discuss what matters, what can wait and what each can realistically contribute.
+
+That requires trust in both directions.
+
+Aliyah has to trust that Beth will be honest about how much help she can offer. Beth has to trust Aliyah's understanding of her own symptoms rather than treating every unfinished job as something requiring supervision.
+
+### When the agreement doesn't work
+
+The next difficulty is what happens when Beth cannot provide the help they expected.
+
+Suppose she comes home unwell, has an unexpected appointment or simply needs an evening to herself. Aliyah may still have a difficult day, and the household work may still be waiting.
+
+It would be easy for both women to feel that someone had failed to keep their side of the agreement.
+
+But a useful arrangement needs room for circumstances to change.
+
+Some chores can wait. Others, such as preparing food or keeping an essential walking route clear, may need a more immediate solution. They might simplify a meal, rearrange a task, or seek occasional assistance elsewhere when it is available.
+
+What matters is separating something genuinely necessary from something they simply prefer to have finished.
+
+It also matters that Aliyah remains involved in making those choices.
+
+Beth might be able to carry a heavy basket while Aliyah sorts and folds clothing. Aliyah may organize the household bills or plan meals while Beth handles a physically difficult task. Each can contribute in ways that fit their abilities and available time.
+
+This isn't a rigid division into jobs for the disabled person and jobs for the supporter. It is an arrangement they can change when either person's circumstances change.
+
+### Support without becoming the supervisor
+
+There is another difficulty in helping someone maintain their pacing: deciding when to say something.
+
+Aliyah has asked Beth to help her notice when she is taking on too much. That invitation matters. It gives Beth permission to raise a concern, but it doesn't make her responsible for controlling Aliyah's activities.
+
+If Beth notices that Aliyah's walking is becoming unreliable while she tries to complete a household job, she can mention what she sees and ask whether Aliyah wants help.
+
+She doesn't need to remind her of FND every time she stands up.
+
+Constant reminders could turn an arrangement intended to make life easier into another source of pressure. Beth would begin monitoring Aliyah's movements, while Aliyah might feel she had to justify every decision.
+
+Neither wants that kind of relationship.
+
+Occupational therapy guidance for FND recognizes the importance of adapting ordinary activities to the individual's needs and circumstances. (*citation* [1](#citation-1)) In a shared home, another person's assistance may be one part of the adaptation, but the arrangement must remain workable for everyone involved.
+
+Aliyah already has considerable knowledge about her condition. What she sometimes needs from Beth is practical cooperation in acting on that knowledge, especially when stopping means accepting something she dislikes.
+
+### Making room for ordinary life
+
+After supper, Beth washed the saucepan and left the remaining dishes.
+
+Aliyah noticed them, of course.
+
+She also noticed that Beth had spent the evening cooking, cleaning up what they needed and keeping her company after a long day at work.
+
+"Thank you," Aliyah said.
+
+"For supper?"
+
+"For not making a fuss about the kitchen."
+
+Beth smiled. "I was tempted. You know I don't particularly enjoy living in a museum of yesterday's breakfast."
+
+"Neither do I."
+
+"Then we're agreed. We both hate the dishes."
+
+"That's not much of a solution."
+
+"No," Beth admitted. "But it's something we have in common."
+
+They laughed, and for the rest of the evening they left the kitchen alone.
+
+Their agreement hadn't made household work disappear. Aliyah still disliked unfinished chores, and Beth still had limits on how much she could do. They would probably need to negotiate those differences many more times.
+
+But helping Aliyah pace herself didn't have to mean supervising her, and accepting help didn't have to mean surrendering responsibility for her own home.
+
+**Sometimes successful support means agreeing to do a little more. Sometimes it means agreeing that something won't be done at all. The difficult part is making those choices together, without either person's needs quietly disappearing.**
 
 ***
 [For the Person With FND](#for-the-person-with-fnd)<br>
 [For Family, Friends, and Other Supporters](#for-family-friends-and-other-supporters)<br>
 [For Clinicians and the Care Team](#for-clinicians-and-the-care-team)<br>
 [Research and Sources](#research-and-sources)
-### Community voice for editorial review
-
-> “I'm making every meal that I can for her so she has to do very little when she's struggling but she then wants to cook when she's in a better space.”
-
-— [Spouse describing how cooking shifts with her wife's abilities](https://www.reddit.com/r/FND/comments/1o5s0b8/wife_just_diagnosed_with_disassociative_fnd_feels/)
-
-*Caregiver quotation bank Q011 / S04. Original wording, speaker and context require fresh verification before publication. One household's arrangement, not a rule about how much help any supporter must give.*
-
 ***
 
 ## For Clinicians and the Care Team
