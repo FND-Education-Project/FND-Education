@@ -269,21 +269,173 @@ You don't need to request or try anything today. Thinking about what would make 
 ## For Family, Friends, and Other Supporters
 {: #for-family-friends-and-other-supporters .shareable }
 
-Do not hide an aid to make someone “try harder,” or insist on it when they have said no. Ask what makes the activity safer and what kind of help is wanted. Learn safe transfer and wheelchair handling from a qualified professional; supporter injury matters too.
+### Seeing the whole picture
+
+**Supporting someone whose abilities change from day to day means helping others understand the full picture, without taking away the person's voice or ignoring your own limits.** A good afternoon doesn't erase a difficult morning, and willingness to help doesn't mean every kind of assistance is safe or possible.
+
+That balance can be difficult, especially when you've spent years watching someone you care about struggle.
+
+Callum's father knows something about that.
+
+His son is seventeen and has lived with FND for nearly two years. During the past five months, his walking has become considerably less reliable. Sometimes Callum manages reasonably well, but at other times he cannot safely stand or walk without assistance.
+
+His father has helped him through many difficulties. Lately, though, he's been thinking about how much their lives have changed and how much responsibility he can realistically continue carrying.
+
+*For Callum's experience with mobility aids, transfers and school accessibility, see [the Person section](#for-the-person-with-fnd).*
+
+### The weight of two years
+
+The school form was sitting on the kitchen table.
+
+*Can Callum move independently between classrooms?*
+
+His father read the question again.
+
+He'd filled out enough forms to recognize the problem. A simple answer could be completely accurate at one moment and misleading at another.
+
+Before FND, he hadn't thought much about how Callum moved between classrooms. His concerns were more ordinary: unfinished homework, whether his son was eating properly, and the extraordinary amount of time a teenager could spend looking at his phone.
+
+Now an ordinary school day could involve questions about walking, seating, transfers, communication and whether Callum could participate in an upcoming science museum trip.
+
+His father remembered the early appointments, when they'd hoped the next specialist might have another answer. Some consultations had been helpful. Others had left them with more questions, and explaining everything again sometimes felt exhausting.
+
+Meanwhile, life continued. There were school meetings, medical appointments, changes to plans and difficulties at home that couldn't wait for the next consultation.
+
+He'd watched Callum miss experiences that should have been ordinary parts of growing up. He'd seen his son embarrassed by the attention his unusual walking attracted and frustrated by difficulties other teenagers rarely needed to consider.
+
+Sometimes he missed worrying about something as simple as whether Callum had done his homework.
+
+The recent deterioration in Callum's walking had brought another kind of frustration.
+
+**What if this worsening was temporary?** FND symptoms could fluctuate considerably. Callum might improve again, perhaps needing much less assistance.
+
+His father desperately hoped that would happen. But they had already been dealing with worsening walking for five months, and nobody could tell them when, or whether, it would improve.
+
+How much should they change their lives to accommodate something that might pass? Did they need equipment for the longer term? Would the school put arrangements in place only for Callum to recover enough that he no longer needed them?
+
+And what happened if they waited for improvement that didn't come?
+
+He knew the practical answer was to address Callum's present needs and review arrangements as things changed. Understanding that didn't make the uncertainty less frustrating.
+
+The physical demands of helping had become concerning, too. Callum was nearly grown, and one difficult transfer at home had shown his father that he could no longer assume he could safely support his son's weight.
+
+The experience hadn't caused all his worries. It had given two years of uncertainty something immediate and physical to focus on.
+
+### When is a change worth checking?
+
+There was another question his father had begun asking.
+
+Callum already had FND. They knew his symptoms could worsen and improve. Was another visit to the doctor necessary every time something changed?
+
+Not necessarily.
+
+A familiar fluctuation that fits a previously assessed pattern may be managed using the plan agreed with the healthcare team. But **a substantial or persistent change deserves reassessment**, even when the person already has an FND diagnosis.
+
+Callum's walking had worsened considerably over five months. That wasn't one difficult afternoon, and his father and doctor had already discussed the change and arranged further assessment.
+
+The purpose wasn't to prove that FND had disappeared or that something more serious must be wrong. It was to understand the change, consider other possible contributors and determine what help was needed now.
+
+The course explores when to seek additional care in [Module 5 — Medical Safety and New Symptoms](../module-05-medical-safety-and-new-symptoms/01-familiar-symptoms-new-symptoms-and-medical-change.md).
+
+His father didn't need to decide what caused every change. He needed to recognize when the existing plan might no longer be enough and help Callum obtain appropriate advice.
+
+### The problem with a good day
+
+The following week, Callum had another appointment.
+
+His father found himself mentally preparing. He thought about the worst days, unsafe movements and times Callum had needed more assistance than expected.
+
+He worried Callum might walk reasonably well during the appointment. That would be encouraging, but might leave an incomplete impression of everyday life.
+
+He caught himself rehearsing descriptions of the worst incidents, trying to make sure nothing important was overlooked.
+
+Then another thought troubled him.
+
+Callum didn't want to be remembered only by the worst things that had happened to him.
+
+His father could spend an appointment describing near-falls, difficult transfers and unreliable legs. All of it might be true. But Callum was also managing schoolwork, enjoying time with friends and learning how to use a new mobility aid.
+
+Those abilities mattered, too.
+
+When Callum came into the kitchen, his father showed him the form.
+
+"Can you move independently between classrooms?"
+
+Callum read it.
+
+"Depends when you ask."
+
+"Exactly."
+
+"They should have a box for that."
+
+His father smiled and moved the form between them.
+
+"I don't want to make things sound worse than they are," he said. "But I don't want them thinking you can always manage just because you can sometimes."
+
+"Then say both."
+
+It was a sensible answer. His father wondered why it had taken him so long to arrive at it.
+
+### Two voices make a better picture
+
+They worked through the form together.
+
+Callum explained what he could manage with his rollator, when walking became unsafe and what assistance he wanted available. His father added information about difficulties he'd witnessed at home, particularly when Callum couldn't reliably support his weight during transfers.
+
+Each knew things the other didn't.
+
+Callum understood what walking felt like, what help he wanted and which activities mattered most. His father had observed difficulties Callum might not have noticed, remembered details from incidents and understood the limits of the physical help he could safely provide.
+
+**An accurate account needed both perspectives.**
+
+That was why allowing Callum to speak for himself mattered. If his father answered every question, the clinician might learn about parental worry without fully understanding Callum's abilities, priorities or preferences.
+
+At seventeen, Callum also needed increasing opportunities to make decisions. His father could remain involved without taking control of the conversation.
+
+They agreed that Callum would explain his situation first. His father could add details they had discussed, with Callum's agreement. If Callum's speech became unavailable, his phone remained an important way to communicate.
+
+Their responsibilities were different, but complementary.
+
+His father could help ensure the school understood the safety concerns. The school and care team could work with Callum to establish suitable assistance. Classmates could remain friends rather than improvising physical transfers.
+
+And his father could acknowledge something difficult: he couldn't promise to help Callum stand or move safely in every situation. Willingness wasn't a substitute for appropriate equipment, training or other assistance.
+
+Taking his own limitations seriously was part of keeping both safe.
+
+### Being his father again
+
+That evening, the forms were put away.
+
+Callum was sitting on the sofa looking for something to watch.
+
+"There's a documentary about volcanoes," he announced.
+
+"Didn't we watch one about the end of the world yesterday?"
+
+"That was an asteroid."
+
+"Ah. Important difference."
+
+"Obviously."
+
+His father sat beside him.
+
+They still had appointments ahead, and the school needed to finish arranging appropriate assistance. The rollator was helping with some activities, but questions remained.
+
+His father would probably continue worrying about Callum's future. Nearly two years of experience wouldn't disappear because they'd completed another school form.
+
+But for the next hour, he didn't need to solve anything.
+
+He could enjoy sitting beside his son, listening to him explain why volcanoes were considerably more interesting than his father seemed to appreciate.
+
+**Being a good supporter doesn't mean carrying every responsibility or having an answer for every difficulty. It means helping others understand the person's complete situation, offering assistance you can safely provide, and making room for the person's own choices. Sometimes the best thing you can do together is put the paperwork away and enjoy the relationship you already have.**
 
 ***
 [For the Person With FND](#for-the-person-with-fnd)<br>
 [For Family, Friends, and Other Supporters](#for-family-friends-and-other-supporters)<br>
 [For Clinicians and the Care Team](#for-clinicians-and-the-care-team)<br>
 [Research and Sources](#research-and-sources)
-### Community voice for editorial review
-
-> “On days when she needs it, the wheelchair helps her get to school, be social, etc.”
-
-— [Parent describing what a wheelchair makes possible for a child](https://www.reddit.com/r/FND/comments/1qb1nrq/comment/nzj6esm/)
-
-*Caregiver quotation bank Q084 / S26. Original wording, speaker and context require fresh verification before publication. A report of access and participation, not proof that this equipment is safe or appropriate for everyone.*
-
 ***
 
 ## For Clinicians and the Care Team
