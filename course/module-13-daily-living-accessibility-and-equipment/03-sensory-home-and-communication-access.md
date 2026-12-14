@@ -160,21 +160,191 @@ For someone with vocal tic-like symptoms, agree on a backup way to finish a mess
 ## For Family, Friends, and Other Supporters
 {: #for-family-friends-and-other-supporters .shareable }
 
-Ask before turning off lights, speaking for the person or moving their equipment. Give time for a reply. Agree a simple yes/no method and a way to pause if communication is unreliable. Keep addressing the person even when someone else is helping.
+### Making room for friendship
+
+**Supporting someone's accessibility needs works best when both people can explain what they need and help decide what's possible.** A supporter doesn't have to anticipate every difficulty, and the person with FND shouldn't have to choose between their health and having a social life.
+
+That sounds simple. In practice, it can require a surprising amount of thought.
+
+Elise had recently spent an enjoyable evening having supper with her friend Nadia, who lives with FND, chronic migraine and considerable sensitivity to light and sound.
+
+*You can read about their evening and Nadia's occupational therapy assessment in [the Person section](#for-the-person-with-fnd).*
+
+Elise had been glad to visit. But when she arrived home afterward, she discovered something about herself that she hadn't expected.
+
+### The luxury of not thinking
+
+Elise stepped into her kitchen, switched on the overhead light and put the kettle on.
+
+The light was bright. The kettle made its usual noise. She opened a drawer, rattled through the cutlery and dropped a teaspoon onto the counter.
+
+Then she stopped.
+
+She hadn't given any of those things a second thought.
+
+At Nadia's apartment, she'd spent much of the evening considering what might hurt her friend's eyes or ears, which lights were needed for preparing food, and how to communicate when Nadia was wearing earplugs.
+
+Here, Elise could make a cup of tea without planning anything.
+
+She felt relieved.
+
+Then, almost immediately, she felt guilty about being relieved.
+
+She'd enjoyed visiting Nadia. They'd laughed, eaten together and caught up on things that had nothing to do with FND. Elise wanted more evenings like that.
+
+But it had taken more effort than she'd expected, and she couldn't pretend otherwise.
+
+As she sat down with her tea, she thought about how different their experiences had been.
+
+Elise had spent one evening negotiating light, sound and a few practical arrangements. Nadia dealt with those decisions every day, often while already in pain.
+
+And unlike Elise, Nadia couldn't simply go home afterward to somewhere easier.
+
+That didn't mean Elise's own needs were unimportant. She needed enough light to prepare food safely, and she couldn't always rearrange her entire evening around a visit.
+
+The problem wasn't that either woman wanted too much. They needed different things from the same surroundings.
+
+### The invitation Elise almost didn't send
+
+A few days later, Clare suggested getting together at Elise's apartment on Sunday.
+
+There would be several friends, lunch and probably more conversation than any reasonable person needed.
+
+Elise liked the idea.
+
+Then she thought of Nadia.
+
+Her apartment was bright, particularly in the afternoon. Clare could be enthusiastic enough to fill a room with conversation entirely by herself. There would be dishes, cooking noises and several people talking at once.
+
+Nadia might find the gathering unbearable.
+
+Elise considered inviting everyone except her.
+
+It wasn't that she didn't want Nadia there. She was trying to spare her an uncomfortable experience.
+
+But then Elise imagined how it might feel to discover afterward that her friends had arranged something without asking her.
+
+She picked up her phone.
+
+*Clare's suggested lunch at my place on Sunday. I'd love you to come, but it'll probably be quite noisy and bright. Would you like to know what we're planning?*
+
+Nadia replied a little later.
+
+*Thanks for asking. How many people?*
+
+They exchanged a few messages about the gathering.
+
+Nadia wasn't certain she could manage it. Her migraine had been particularly troublesome that week, and a long afternoon with several conversations happening simultaneously didn't sound appealing.
+
+But she appreciated being invited.
+
+*I might not be able to come,* she wrote. *Could I decide closer to Sunday?*
+
+Elise could live with that. She just needed to know before making the final food arrangements.
+
+*Of course. I'll keep you posted.*
+
+Then Nadia sent another message.
+
+*And don't make everyone whisper because of me.*
+
+Elise smiled.
+
+She'd briefly considered the possibility.
+
+### When help becomes another kind of work
+
+Elise was beginning to understand how easily good intentions could create a different difficulty.
+
+She might decide that a gathering would be too much for Nadia and leave her out entirely. Or she might rearrange everything around Nadia without asking, leaving her friend feeling responsible for everybody else's enjoyment.
+
+Neither choice gave Nadia much say.
+
+It was more useful to explain the circumstances honestly and let Nadia decide what she wanted to attempt, with whatever adjustments were reasonably possible.
+
+That didn't require Elise to promise something she couldn't provide.
+
+If Nadia needed a completely quiet afternoon, a lively group lunch might simply be the wrong occasion. They could still arrange something quieter another day.
+
+If Nadia wanted to attend for a short time, they could consider where she might sit, whether she could step away from conversation and whether there was enough comfortable lighting without making the room unsafe for other activities.
+
+Those possibilities depended on what Nadia actually found useful. Elise didn't need to guess.
+
+There was also an important difference between making an invitation accessible and making it into a medical project.
+
+Nadia's migraine and FND were genuine health problems. Elise didn't need to decide whether a brighter room would improve her tolerance, whether earplugs were helping too much, or whether Nadia should be challenging herself to stay longer.
+
+She was inviting a friend to lunch.
+
+For Elise, the practical question was simpler: could they find an arrangement Nadia wanted that also worked for the other people involved?
+
+### The little things that make a difference
+
+On Sunday morning, Nadia messaged to say her migraine was too troublesome for the gathering.
+
+She wouldn't be coming.
+
+Elise was disappointed, but she wasn't surprised or offended. She told Nadia she hoped they'd find another day to catch up.
+
+The lunch went ahead.
+
+Clare arrived early, carrying enough food for twice the number of guests.
+
+"Did you invite the entire street?" Elise asked.
+
+"I like to be prepared."
+
+"For a siege?"
+
+They laughed.
+
+Later, as everyone was talking, Elise noticed how loud the room had become. Someone turned on the hood fan, a cupboard door banged, and Clare was telling an increasingly elaborate story over the sound of the others.
+
+Elise briefly imagined Nadia trying to follow the conversation.
+
+Then she returned her attention to her guests.
+
+She wasn't obliged to spend the afternoon feeling guilty that Nadia couldn't attend. Nadia had made her decision, and Elise had respected it.
+
+That evening, after everyone had gone, Elise received another message.
+
+*How was lunch?*
+
+She sent Nadia a photograph of the astonishing quantity of leftovers.
+
+*Clare apparently thought we were feeding an army.*
+
+Nadia replied with a laughing face.
+
+Then Elise asked whether she'd like to come over for tea during the week.
+
+*Just us this time. I'll even let you choose the biscuits.*
+
+*Dangerous offer,* Nadia replied.
+
+They arranged a visit for a day when Elise would be free. Neither promised that Nadia would feel well enough when the time came.
+
+But they had something to look forward to.
+
+### Friendship is part of accessibility
+
+Elise couldn't remove Nadia's symptoms or make every social occasion comfortable. She also couldn't take responsibility for predicting when her friend would be able to participate.
+
+What she could do was keep Nadia included in the conversation, offer honest information about the arrangements and consider adjustments they could both manage.
+
+Sometimes that might mean changing the lighting, using messages when speaking was difficult, offering somewhere quieter to sit or making a visit shorter.
+
+Sometimes it would mean accepting that the activity wasn't suitable that day.
+
+And sometimes it meant allowing Nadia to decide for herself, even when Elise suspected the answer might be no.
+
+**Accessibility isn't only about the equipment in someone's home or the adjustments made during an activity. It also involves whether people are given a genuine opportunity to take part in decisions about their own lives. A good friend can offer that opportunity without taking responsibility for making every occasion work.**
 
 ***
 [For the Person With FND](#for-the-person-with-fnd)<br>
 [For Family, Friends, and Other Supporters](#for-family-friends-and-other-supporters)<br>
 [For Clinicians and the Care Team](#for-clinicians-and-the-care-team)<br>
 [Research and Sources](#research-and-sources)
-### Community voice for editorial review
-
-> “My daughter's sensory diet and sensory go bag include something for every sense.”
-
-— [Father describing sensory supports his daughter uses](https://www.reddit.com/r/FND/comments/1itk0q6/please_supporthelp/)
-
-*Caregiver quotation bank Q047 / S11. Original wording, speaker and context require fresh verification before publication. A family's experience, not a prescribed sensory programme or proof that a particular item works.*
-
 ***
 
 ## For Clinicians and the Care Team
