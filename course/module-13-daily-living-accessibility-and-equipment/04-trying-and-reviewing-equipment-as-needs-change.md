@@ -145,21 +145,187 @@ The best choice is the one that makes something important safer or more possible
 ## For Family, Friends, and Other Supporters
 {: #for-family-friends-and-other-supporters .shareable }
 
-Help observe practical outcomes without turning the trial into surveillance. Ask the person what counts as benefit. A less visible outcome—being able to stay at an event, wash privately or recover sooner—may matter most.
+### When better doesn't mean finished
+
+**When someone starts managing an activity better, the equipment or assistance they're using may be part of the reason.** Improvement is worth celebrating, but it doesn't automatically mean that support is no longer needed.
+
+There's another consideration. When someone appears to improve, other people's expectations may increase faster than their actual abilities.
+
+Callum's friend Asha is about to discover how easily that can happen.
+
+Callum has FND, and his walking has become increasingly unreliable over the past five months. After an occupational therapy assessment, he's been trying a seated rollator at school.
+
+*You can read about his equipment trial and review in [the Person section](#for-the-person-with-fnd).*
+
+### Getting used to better days
+
+Asha was halfway through explaining why their science assignment was doomed when she realized they'd already reached the classroom.
+
+Callum was beside her, guiding his rollator through the doorway.
+
+"That was quick," she said.
+
+"What was?"
+
+"Getting here. I haven't even finished telling you why our project is doomed."
+
+"Give it time."
+
+Asha laughed.
+
+Over the past few weeks, she'd noticed Callum becoming more involved in school life. He was reaching more classes, talking with friends and spending less time worrying aloud about his walking.
+
+His steps still looked unusual sometimes, but the rollator provided support and somewhere to rest when he could safely use its seat.
+
+Asha had become so accustomed to seeing him with it that she hardly noticed it anymore.
+
+### A museum is not a classroom
+
+A few days later, their class was discussing the upcoming science museum trip.
+
+Asha wanted to see the fossils. Several classmates wanted to visit a demonstration at the other end of the museum.
+
+"Why don't we do both?" someone suggested.
+
+"That's a lot of walking," another student replied.
+
+"Callum's getting around much better now," said a third. "We should be fine."
+
+Asha almost agreed.
+
+Then she remembered the Wednesday when Callum's legs had become too unreliable for him to continue safely, even with his rollator. He'd needed assistance through the school's agreed plan.
+
+She turned towards Callum.
+
+"What do you think?"
+
+"About what?"
+
+"Doing both. It sounds like quite a distance."
+
+"I'd like to. I don't know if I can manage it."
+
+"But you've been walking better."
+
+"Yeah. Here."
+
+He gestured towards the classroom.
+
+"I know where everything is at school. I know where I can stop. I haven't tried walking around a whole museum with this thing."
+
+Asha hadn't considered that. The improvement she'd noticed happened under familiar conditions, with equipment and arrangements Callum had learned to use.
+
+The museum would be different.
+
+### Is his walking actually improving?
+
+At lunch, Asha returned to the subject.
+
+"Can I ask you something?"
+
+"That depends. Is it about our science assignment?"
+
+"No."
+
+"Then go ahead."
+
+"Do you think your walking's actually getting better, or is it easier because you've got the rollator?"
+
+Callum considered the question.
+
+"Maybe both."
+
+He explained that some days his walking felt steadier. He'd also been practising with his physiotherapist, and certain movements seemed easier.
+
+But the rollator had changed other things.
+
+He could stop before his walking became too unreliable. He didn't have to reach the next classroom before finding somewhere suitable to rest. And he spent less time worrying about whether he'd make it.
+
+"Before, sometimes I'd be thinking about getting to the next room for the entire lesson," he said. "Now I mostly think about how boring the lesson is."
+
+"An extraordinary improvement."
+
+"Life-changing."
+
+They laughed.
+
+Asha could see that Callum's progress wasn't explained by one thing. His symptoms might be improving, his rehabilitation might be helping, and the rollator was making everyday activities more manageable.
+
+The important thing was that **being able to do more didn't necessarily mean he needed less help**.
+
+She wondered whether she'd been too quick to assume he could manage a much longer outing.
+
+"So what do we do about the museum?"
+
+"I don't know yet. They've still got to work out what's safe."
+
+"Do you want me to come with you when you ask about it?"
+
+"Sure. But don't tell everyone I need an escort."
+
+"Obviously. I'm your scientific adviser."
+
+"That's even worse."
+
+### When progress changes expectations
+
+Asha's mistake was understandable.
+
+When someone begins walking farther, attending more classes or needing less obvious assistance, it's natural to hope they'll soon manage even more.
+
+Sometimes they will.
+
+But an improvement in one setting doesn't guarantee the same ability somewhere else. A person may still need equipment in crowded places, over longer distances or on more difficult days.
+
+And there may be benefits that aren't immediately visible: less effort, more confidence about finding somewhere to rest, or enough capacity left to enjoy an activity rather than simply get through it.
+
+Asha didn't need to decide when Callum should stop using his rollator. That was something Callum could discuss with the professionals reviewing his equipment, based on his changing needs and goals.
+
+Her contribution was different. She could listen, recognize the circumstances in which he was doing better and avoid assuming that every improvement meant another demand should be added.
+
+The museum trip might require additional arrangements or another mobility option. The rollator was helping at school, but it couldn't meet every need.
+
+That wasn't a failure of the equipment. It was useful information about where additional support might be needed.
+
+### Still his friend
+
+The following day, Asha and Callum were discussing the museum again.
+
+"I've decided," she announced. "The fossils are essential."
+
+"Of course."
+
+"And apparently there's a gift shop."
+
+"That sounds expensive."
+
+"That's why I'm bringing you. You're supposed to stop me buying things."
+
+Callum looked at her.
+
+"Have you met me?"
+
+"Fair point."
+
+They laughed.
+
+Neither knew exactly how much of the museum Callum would be able to visit. The school still needed to establish suitable arrangements, and Callum wanted to be involved in those decisions.
+
+But Asha wasn't going to become his mobility supervisor, and Callum didn't need to prove that he deserved the equipment helping him participate.
+
+He could keep working towards better walking while using the support he needed for ordinary life.
+
+**An aid that is doing its job can become almost invisible to the people around it. When someone's life improves, that is a reason to understand what's working—not automatically take it away.**
+
+As needs change, support can change too. The aim is to keep making room for the person's abilities, safety, independence and the things that make life worth enjoying.
+
+Including, apparently, an entirely unnecessary purchase from the museum gift shop.
 
 ***
 [For the Person With FND](#for-the-person-with-fnd)<br>
 [For Family, Friends, and Other Supporters](#for-family-friends-and-other-supporters)<br>
 [For Clinicians and the Care Team](#for-clinicians-and-the-care-team)<br>
 [Research and Sources](#research-and-sources)
-### Community voice for editorial review
-
-> “She doesnt use either every day or even every week. But when she needs them, she needs them.”
-
-— [Father describing his daughter's variable need for equipment](https://www.reddit.com/r/FND/comments/1qb1nrq/comment/nz7roir/)
-
-*Caregiver quotation bank Q081 / S25. Original wording, speaker and context require fresh verification before publication. Intermittent use can be meaningful; this account does not establish which aid another person should choose.*
-
 ***
 
 ## For Clinicians and the Care Team
