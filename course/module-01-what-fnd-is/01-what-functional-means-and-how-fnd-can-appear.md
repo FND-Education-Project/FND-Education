@@ -22,70 +22,118 @@ It can affect movement, sensation, awareness, speech, vision and other abilities
 ## For the Person With FND
 {: #for-the-person-with-fnd .shareable }
 
-### What does “functional” mean?
+### What does “functional” actually mean?
 
-Your brain, spinal cord, nerves and the rest of your body are always sending messages back and forth. These messages help you move, feel, speak and pay attention.
+Perhaps you've recently been told that you have Functional Neurological Disorder (FND). You know something has changed: a leg isn't moving reliably, your hands shake, your words are difficult to get out, or you have episodes that interrupt what you're doing.
 
-With FND, the brain may interpret or use some of this information differently. This can affect what your body can do and what you experience. **The symptoms are real and are not deliberately produced.**
+Then someone uses the word *functional*. What are you supposed to make of that?
 
-Researchers are studying several possible changes in how the brain uses this information. These changes may differ from person to person, and many questions remain unanswered. (*citations* [1](#citation-1), [3](#citation-3))
+Your brain, spinal cord and nerves help your body move, feel, speak and respond to the world. They do much of this without you having to think through every instruction.
+
+**In FND, something about how these functions are controlled or experienced is disrupted.** The symptoms are genuine and involuntary. The word *functional* does not mean imaginary, less serious or within your conscious control. (*citations* [1](#citation-1), [2](#citation-2))
 
 <figure class="image-60center" markdown="1">
 
-![Nervous-system information can reach movement, sensation, attention and awareness through pathways whose access or control can change involuntarily.](../../assets/illustrations/module-1-page-1-function-routes.svg)
+![Nervous-system information passes through a simplified access-and-control pathway toward movement, sensation, attention and awareness; changes are involuntary.](../../assets/illustrations/module-1-page-1-function-routes.svg)
 
-<figcaption>Illustration: “Functional” describes how the system is working. The symptom is real, and the change is not chosen.</figcaption>
+<figcaption>This is a teaching diagram, not a map of one proven FND mechanism. It shows the distinction between information reaching the nervous system and how a function is controlled or accessed.</figcaption>
 
 </figure>
 
-Many routine scans, such as MRI and CT, mainly look for changes in the body's structure, such as damage from a stroke, a tumour or an injury.
+A scan may show no structural damage that explains a person's difficulties, but that doesn't make the difficulties unreal. And FND doesn't prevent someone from also having an injury, migraine, epilepsy or another medical condition. Those possibilities still deserve appropriate assessment.
 
-FND symptoms can be severe even when a scan does not show damage that explains them. A person may also have FND together with an injury, a neurological disease or another medical condition. **One does not rule out the other.**
+### Your nervous system does things without asking first
 
-Clinicians identify FND by looking for recognizable patterns in a person's symptoms, medical history and examination. Sometimes specialized tests also help. Normal test results alone cannot diagnose FND. (*citations* [1](#citation-1), [2](#citation-2))
+Much of what your nervous system does happens automatically. Three ordinary examples can help us picture this.
 
-### How can FND begin?
+<figure class="image-60center" markdown="1">
 
-FND can begin in different ways. Some people first notice symptoms during or after an illness, such as an infection, or following an injury or medical procedure. Others notice symptoms around a stressful time, while some cannot identify anything unusual before their symptoms began.
+![Three everyday examples: a squirrel beside a woodland path; someone lifting a foot for a stair that is not there; and a tired person sitting with an open book.](../../assets/images/lesson-1-illustration.png)
 
-**There doesn't have to be an obvious reason why your FND started.**
+<figcaption>Three familiar experiences: attention, prediction and noticing signals from inside the body. They are illustrations of normal nervous-system functions, not examples of FND itself.</figcaption>
 
-Something happening around the time symptoms begin does not necessarily mean it caused FND. Researchers are still working to understand why FND develops in different people. (*citations* [1](#citation-1), [3](#citation-3), [4](#citation-4))
+</figure>
 
-### What FND can look like
+#### Attention: the squirrel beside the path
 
-FND does not have one required symptom. Examples include:
+You're walking along a trail when a squirrel darts across the ground. You turn your head to look. Sometimes the direction of your movement shifts a little with your attention, even though you never decided to change course.
 
-- **Movement difficulties:** Weakness, paralysis, shaking, jerks, changes in walking, or unusual fixed postures.
-- **Episodes:** Functional seizures or other temporary changes in awareness, movement or responsiveness.
-- **Sensory and communication difficulties:** Altered feeling, some visual symptoms, or problems speaking or using the voice.
-- **Thinking and everyday function:** Difficulties with concentration, remembering, finding words or carrying out activities. Several conditions may contribute to these difficulties.
+Your attention can influence what your body does without a separate conscious instruction for every movement.
 
-Not all these problems automatically mean a person has FND. Similar symptoms can come from other health conditions. A clinician considers the individual history and appropriate examination findings.
+#### Prediction: the stair that wasn't there
 
-Our [Reference Library](../../reference/README.md#find-an-fnd-symptom) provides more detailed explanations of individual symptoms, their diagnostic assessments and possible recovery techniques.
+You climb a staircase and lift your foot for one more step. But you've already reached the top.
 
-### Why symptoms can vary
+For a moment, your body prepares for a step that isn't there. You might stumble before correcting yourself.
 
-FND symptoms can behave in ways that seem confusing or contradictory.
+Your brain was using what it expected to happen next. You didn't deliberately choose that awkward movement.
 
-For example, a person may struggle to lift a leg when concentrating on the movement, yet move it more easily during another activity. A hand might shake strongly during one task but become steadier when attention shifts elsewhere.
+#### Interoception: noticing you're exhausted
 
-These differences may relate to how the brain uses **attention, automatic movement patterns and predictions** about what the body will do.
+You're absorbed in a book, conversation or activity. When you finally stop, you realize you're hungry, uncomfortable or far more tired than you expected.
 
-A doctor can sometimes use these patterns as positive signs that support an FND diagnosis. **They do not mean the symptoms are deliberate, or that a movement performed successfully once can simply be repeated whenever the person wants.** (*citations* [1](#citation-1), [2](#citation-2))
+Your nervous system has been receiving signals from inside your body all along. Your awareness of those signals can change with what else you're doing.
 
-Symptoms may be constant, intermittent or unpredictable. A brief successful movement in a clinic does not tell the whole story about fatigue, safety, the help someone needs or what happens afterwards.
+That awareness is called **interoception**.
 
-### What a diagnosis should explain
+**These examples happen to people without FND, too.** They do not show that FND is caused by looking at the wrong thing, expecting a symptom or failing to notice tiredness. They simply make three ordinary nervous-system functions easier to imagine: *attention*, *prediction* and *awareness of internal signals*.
 
-A useful explanation of an FND diagnosis includes the recognizable signs and symptom patterns that support it, as well as any other conditions that may need consideration.
+Researchers are investigating how these and other processes interact in FND. There is no single established mechanism that explains every person's symptoms. Later lessons explore the research in more detail. (*citations* [2](#citation-2), [3](#citation-3))
 
-Anxiety, stress or trauma can affect the nervous system and may influence symptoms in some people with FND.
+### When your body doesn't do what you expect
 
-For some, these experiences are an important part of understanding their health and planning treatment. Their influence differs from person to person, and many people with FND do not identify them as a cause of their symptoms.
+Now imagine a different experience.
 
-**A person does not need to have experienced anxiety, significant stress or trauma to develop FND or receive the diagnosis.** (*citations* [2](#citation-2), [3](#citation-3), [5](#citation-5))
+Someone has been walking around their home, but when they try to step through a doorway, a leg suddenly seems stuck. They know where they want to go. They want to move. Yet the step doesn't happen as expected.
+
+A little later, they may manage a similar movement more easily. Or the difficulty may remain for hours or longer.
+
+That can be frightening and frustrating. It may also seem contradictory to anyone who saw the earlier movement.
+
+With some forms of FND, clinicians observe changes in movement depending on the activity or circumstances. Those patterns can be useful when making a diagnosis. But **being able to move once does not mean the person can repeat it on demand**, and variability is not required for every FND symptom. (*citations* [1](#citation-1), [2](#citation-2))
+
+The everyday examples above show that our nervous system does not operate entirely through deliberate commands. They do **not** explain exactly what caused the person's leg to stop moving.
+
+That distinction matters: an analogy can help you understand an idea without being proof of why your own symptoms happen.
+
+### FND doesn't look the same for everyone
+
+Some people have one main symptom. Others experience several, and those symptoms may change over time.
+
+FND can involve:
+
+- **Movement:** weakness, paralysis, tremor, jerks, changes in walking or unusual postures.
+- **Episodes:** functional seizures or other changes in movement, responsiveness or awareness.
+- **Sensation and communication:** altered feeling, some visual symptoms, difficulty speaking or changes in the voice.
+- **Thinking and everyday activities:** difficulties with attention, memory, finding words or managing tasks. These experiences can also have other contributing causes.
+
+Symptoms may be persistent, come in episodes or vary from day to day. The impact is about more than whether someone completes one movement or task. Safety, effort, how often it can be repeated and what happens afterward matter too.
+
+People with FND may also experience pain, fatigue, migraine, sleep difficulties or other health problems. **Not every difficulty experienced by someone with FND is automatically an FND symptom.** The [Reference Library](../../reference/README.md#find-an-fnd-symptom) explains individual symptoms and relevant assessments.
+
+### How did this start? And how do doctors know?
+
+For some people, symptoms begin around an illness, an injury, a medical event or a difficult period in life. Others can't identify anything unusual before their symptoms began.
+
+Having an event happen around the same time does not prove it caused FND. **Trauma, anxiety or psychological stress are not required for an FND diagnosis.** Researchers are still working to understand why it develops in different people. (*citations* [3](#citation-3), [4](#citation-4), [5](#citation-5))
+
+A clinician should diagnose FND using appropriate history, examination and **positive clinical signs**—recognizable features that support the diagnosis. A normal scan, on its own, cannot diagnose FND. Investigations may still be important when another condition is possible. (*citations* [1](#citation-1), [2](#citation-2))
+
+If the diagnosis hasn't been explained clearly, it is reasonable to ask:
+
+- “Which of my symptoms have you identified as functional?”
+- “What signs or findings support that diagnosis?”
+- “Are there other symptoms or conditions we still need to assess?”
+
+We'll look more closely at positive signs and testing in [Module 2 — How FND Is Diagnosed](../module-02-how-fnd-is-diagnosed/README.md).
+
+### What to remember from this first lesson
+
+You don't need to memorize every term or understand every brain theory today.
+
+Start with this: **FND symptoms are real, involuntary and can affect many parts of life.** A person's abilities may change with the situation without becoming a choice. An explanation of FND should take those symptoms seriously, identify the evidence behind the diagnosis and remain open to other medical problems.
+
+The rest of the course will help you connect those ideas to your own experiences, questions and goals.
 
 ### Something to think about
 
@@ -141,70 +189,81 @@ Choose a crossword edition below, or select the preview to browse the collection
 ## For Family, Friends, and Other Supporters
 {: #for-family-friends-and-other-supporters .shareable }
 
-Thank you for taking the time to learn about FND and to better understand the experience of someone you care about. Your interest, patience and willingness to listen can make a meaningful difference.
+### When what you see doesn't seem to fit
 
-The everyday examples below offer a simple way to explore how attention, the brain's expectations and signals from inside the body can influence movement and sensation without conscious choice.
+**A person's ability to do something once does not tell you what they can reliably do later.** Supporting someone with FND begins with taking both experiences seriously, even when they seem to contradict each other.
 
-They are comparisons, not exact explanations of any person's symptoms.
+Jess learned this while visiting her friend Mila.
 
-<figure class="image-60center" markdown="1">
+Mila had told Jess that her FND sometimes made walking unexpectedly difficult. They'd been friends for years, and Jess believed her. But she hadn't seen much of it herself.
 
-![Three everyday examples: a squirrel beside a woodland path, a person lifting a foot for an expected extra stair at the landing, and a tired person sitting with an open book.](../../assets/images/lesson-1-illustration.png)
+That afternoon, they made tea and chatted in the kitchen. Mila moved around the room, found the biscuits and carried two mugs to the table.
 
-<figcaption>Left to right: attention, prediction and awareness of internal bodily signals.</figcaption>
+Later, when Jess suggested sitting outside, Mila stood and paused in the doorway.
 
-</figure>
+"Something's wrong with my leg," she said.
 
-### Attention: The squirrel beside the path
+Jess waited. Mila tried to take a step, but her foot didn't move as she expected.
 
-Think about walking along a path. You notice a squirrel beside the trail and turn your attention toward it.
+"Do you want to sit down?" Jess asked.
 
-Without deciding to change direction, you might begin drifting slightly toward where you're looking.
+"Yes, please."
 
-Your **attention has influenced your movement** without you consciously choosing it.
+Jess moved a chair nearby so Mila wouldn't have to continue toward the patio.
 
-### Prediction: The missing stair
+What Jess wanted to say was, *But you were walking normally a minute ago.*
 
-Now imagine walking up a staircase.
+It wasn't an accusation. It was the part she couldn't make sense of.
 
-You think there is one more step, but you've already reached the top. Your leg lifts higher than necessary, and you may stumble or make an awkward movement to regain your balance.
+Mila seemed to know what she was thinking.
 
-You didn't decide to move that way. **Your brain predicted another step, and your body prepared for one that wasn't there.**
+"I know. It's really annoying."
 
-### Interoception: Not noticing exhaustion
+"Does it happen like that often?"
 
-Finally, think about becoming exhausted.
+"Sometimes. Other times it's different."
 
-Have you ever been so absorbed in an activity that you didn't realize how tired you were until you stopped?
+Jess realized that Mila wasn't asking her to explain it. She was telling her what was happening and what help would be useful.
 
-Your brain is constantly receiving and interpreting signals from inside your body, including signs of fatigue, hunger and physical effort.
+### The difference between seeing and knowing
 
-This awareness of internal bodily signals is called *interoception*. We don't consciously control every part of how these signals reach our awareness.
+Jess had seen Mila walk comfortably in the kitchen. That observation was real. Now she was seeing her struggle with a movement she wanted to make. That was real, too.
 
-### Bringing these ideas together
+An FND diagnosis may be supported by particular patterns on neurological examination. Differences between activities can be meaningful evidence for a clinician, but they aren't an invitation for a friend to test whether someone can repeat a movement.
 
-These examples illustrate three normal functions of the nervous system:
+Jess didn't need to ask Mila to try again to prove anything.
 
-- **Attention:** What our brain focuses on.
-- **Prediction:** What our brain expects to happen.
-- **Interoception:** How we sense what is happening inside our bodies.
+She also didn't need to decide whether the difficulty came from attention, prediction or some other nervous-system process. The [Person section](#for-the-person-with-fnd) introduces those ideas through everyday analogies, but the science is still developing and the analogies are not explanations of an individual's symptoms.
 
-Researchers are investigating how changes in these functions may contribute to FND. The examples don't prove what causes any particular symptom, but they demonstrate something important:
+For Jess, something simpler mattered. Mila was having a difficult moment. Jess could listen and ask what would help, while leaving decisions about her symptoms and treatment to Mila and her clinicians.
 
-**The nervous system can produce movements and sensations that we haven't consciously chosen.**
+### What does useful support look like?
 
-### How your understanding can help
+They stayed inside for a while. Mila decided she'd rather finish their tea than keep trying to go outdoors.
 
-You don't need to understand every detail of FND to make a positive difference.
+"Sorry about the patio," she said.
 
-Listening, showing patience and asking what helps can be valuable forms of support. When someone manages an activity successfully, recognize it as something encouraging without expecting them to repeat it every time.
+"Don't apologize. I was mostly hoping you had more biscuits."
 
-Symptoms and abilities may change from day to day, so working together to find what is comfortable, safe and meaningful can make everyday life easier.
+"There's one left."
 
-If symptoms are new or significantly different, help the person seek appropriate medical advice.
+"An outrage."
+
+They laughed.
+
+Jess hadn't solved Mila's walking difficulty. She hadn't needed to.
+
+She had offered practical help without treating Mila as helpless, and the visit could still be an ordinary afternoon between friends.
+
+Later, Jess thought about what she'd learned. The important difference wasn't that she now understood exactly how FND worked. She didn't.
+
+It was that she no longer expected everything she saw to fit neatly together.
+
+**You can take an experience seriously without having a complete explanation for it.** And when abilities vary, asking the person what helps is more useful than asking them to prove what they can do.
+
+If something is new or substantially different from the person's familiar, assessed pattern, help them seek appropriate medical advice rather than assuming it is FND. Later in the course, we'll explore how to recognize those changes and prepare an individual safety plan.
 
 ---
-
 [For the Person With FND](#for-the-person-with-fnd)<br>
 [For Family, Friends, and Other Supporters](#for-family-friends-and-other-supporters)<br>
 [For Clinicians and the Care Team](#for-clinicians-and-the-care-team)<br>
