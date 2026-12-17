@@ -158,13 +158,13 @@ You don't need to have experienced trauma, anxiety or psychological stress to de
 
 ### How do doctors know it's FND?
 
-Doctors look for particular signs during examinations that help them recognize FND. They also consider your symptoms and medical history.
+Doctors look for particular signs during examinations that help them recognize FND.
 
 These are called *positive signs*.
 
 > **Positive sign:** Something a doctor observes during an examination that provides evidence in support of a diagnosis.
 
-A normal scan alone isn't enough to diagnose FND. Tests may still be needed to look for another condition. (*citations* [1](#citation-1), [2](#citation-2))
+Doctors also consider your symptoms and medical history. A normal scan alone isn't enough to diagnose FND. Tests may still be needed to look for another condition. (*citations* [1](#citation-1), [2](#citation-2))
 
 If you're unsure how your doctor arrived at your diagnosis, you might want to ask:
 
