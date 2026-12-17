@@ -26,19 +26,27 @@ The model can help us understand what might make life more difficult and what co
 
 ### What is the biopsychosocial model?
 
-FND is a neurological disorder that can be better understood and managed by considering different parts of our lives.
+Now there's a word that takes some effort just to pronounce!
 
-When we talk about the *biopsychosocial model*, we're talking about how different parts of our lives and health may affect our symptoms and everyday abilities.
+Despite its complicated name, the idea behind it is quite simple. Different parts of your life can affect your health, and your health can affect different parts of your life.
 
-The word looks complicated, but let's break it down.
+Let's break the word down.
 
-- **The *bio* part means biology:** Your brain, nervous system and physical health. This includes other illnesses, pain, sleep, injuries and medications. It also includes what we learned in Lesson 1 about how the brain and body communicate.
+> **Biological:** Your brain, nervous system and physical health. This includes things like sleep, pain, illness and injuries.
 
-- **The *psycho* part means psychological:** Our thoughts, emotions, attention, expectations, learning and ways of coping. Stress or past experiences can matter for some people, but they do not affect everyone in the same way.
+> **Psychological:** Your thoughts, feelings, attention, expectations and the things you've learned through experience.
 
-- **The *social* part means the world around us:** Our family, friendships, culture, relationships, living conditions, financial situation and access to healthcare. Support from other people is also part of this picture. (*citations* [1](#citation-1), [3](#citation-3))
+> **Social:** The world around you, including your relationships, home, school, work and access to healthcare.
 
+These three parts of your life don't exist separately from one another.
 
+For example, being in pain can make it difficult to sleep. Being tired the following morning might make it difficult to concentrate at school or work. Having trouble keeping up might then become something you worry about.
+
+Each difficulty can affect another.
+
+Understanding these relationships can help us work out what might make life a little easier.
+
+**It doesn't necessarily tell us why your FND began.** (*citations* [1](#citation-1), [3](#citation-3))
 
 ### How these parts of life can affect symptoms
 
@@ -70,9 +78,9 @@ Notice that these influences come from different parts of their life.
 
 **We can sometimes make a difficult situation more manageable without knowing why the FND began.**
 
-FND is not the same thing as a headache. It can cause substantial disability, and its symptoms and effects on quality of life vary greatly. (*citations* [5](#citation-5), [6](#citation-6))
+FND is not the same thing as a headache. It can be very disabling, and its effect on everyday life is different for each person. (*citations* [5](#citation-5), [6](#citation-6))
 
-Improvement may be possible in symptoms, daily activities or quality of life, even when difficulties remain. (*citation* [4](#citation-4))
+Your symptoms, ability to do everyday activities or enjoyment of life may improve, even when some difficulties remain. (*citation* [4](#citation-4))
 
 ### What the model does not mean
 
@@ -80,7 +88,7 @@ There's an important distinction here. **The biopsychosocial model cannot tell u
 
 For example, a person with FND might also experience [anxiety, depression or difficulties related to past trauma](../../reference/biopsychosocial-experiences/02-mental-health-stigma-and-being-believed.md). These problems can affect their wellbeing and deserve appropriate care, but their presence does not mean they caused the neurological disorder.
 
-Being referred for psychological therapy can sometimes leave people wondering whether their doctor believes their FND is a psychological illness.
+If your doctor suggests psychological therapy, you might wonder whether they believe your FND is a psychological illness.
 
 **A recommendation for therapy does not, by itself, mean the doctor has identified a psychological cause.**
 
@@ -98,13 +106,13 @@ Treatments can be worthwhile because they improve someone's life, even when the 
 
 ### What can the biopsychosocial model help us understand?
 
-When a clinician asks about your sleep, stress, relationships or living conditions, you might wonder why these things matter to a neurological disorder.
+When a doctor or therapist asks about your sleep, stress, relationships or living conditions, you might wonder why these things matter to a neurological disorder.
 
 The reason is that understanding your everyday circumstances may help them find ways to improve your care.
 
 It's helpful to distinguish three questions:
 
-1. **How do clinicians know I have FND?** They use your medical history, symptoms and recognizable clinical findings that support the diagnosis. The biopsychosocial model is not a diagnostic test. (*citation* [5](#citation-5))
+1. **How do doctors know I have FND?** They consider your medical history, symptoms and signs they find during an examination that help them recognize FND. The biopsychosocial model is not a diagnostic test. (*citation* [5](#citation-5))
 
 2. **Why did my FND begin?** We may know what happened around the time symptoms started, but that doesn't necessarily tell us what caused them. The biopsychosocial model cannot establish that cause.
 
@@ -196,69 +204,83 @@ Choose a crossword edition below, or select the preview to browse the collection
 ## For Family, Friends, and Other Supporters
 {: #for-family-friends-and-other-supporters .shareable }
 
-The biopsychosocial model offers a useful way to think about how you can help someone living with FND.
+### Looking at the bigger picture
 
-You are already part of their **social environment**, and your support can make a meaningful difference.
+Sometimes the things we do that make the greatest difference to someone's life have very little to do with treating their FND.
 
-Think about the three areas we discussed earlier.
+Imagine that your friend has a medical appointment early tomorrow morning.
 
-### Helping with physical needs
+She has been sleeping poorly because of pain. Getting to the appointment involves taking two buses, and she's worried about whether she'll manage the journey.
 
-You might help someone attend medical appointments, obtain suitable equipment, arrange transportation or make their home easier to navigate.
+You offer her a ride.
 
-You may also help them access rehabilitation, medical care and other services.
+Something rather interesting has just happened. You've made the journey easier, given her one less thing to worry about and perhaps allowed her a little more time to rest.
 
-These are practical ways of supporting someone's health, even when symptoms remain.
+You haven't treated her neurological disorder.
 
-### Helping with emotional wellbeing
+Yet you've made it easier for her to receive medical care.
 
-Living with an unpredictable neurological disorder can be frustrating, frightening and exhausting.
+That's one of the ways the biopsychosocial model can help us understand the value of being a supporter.
 
-Listening, respecting the person's feelings and encouraging activities they value can make life more manageable.
+### When psychological therapy is suggested
 
-Some people with FND may also benefit from psychological therapy, particularly when they want help with anxiety, trauma, depression, adjustment or other difficulties.
+At some point, the person you support may be offered psychological therapy.
 
-However, **psychological treatment should not be assumed necessary for every person with FND.**
+You might wonder how a psychologist could help someone with a neurological disorder.
 
-Some therapists have limited experience with FND, and older explanations of the disorder may still influence the care they offer.
+Well, consider how much worrying you might do if you couldn't predict when your legs would give way or when you might have a seizure.
 
-Rather than pushing someone into therapy, help them find an appropriate professional when they are interested and ready. (*citations* [4](#citation-4), [5](#citation-5))
+Perhaps you've noticed that your friend no longer enjoys going out because of those concerns.
 
-One person's lived experience illustrates why this matters:
+Working with a psychologist might help her address some of those difficulties. That doesn't mean her worries caused her FND.
+
+It's also worth remembering that not everyone with FND needs or wants psychological therapy. Finding the right professional and choosing the right time can make a difference. (*citations* [4](#citation-4), [5](#citation-5))
+
+One person with FND shared this experience:
 
 > For the first few years, it was too triggering for me to attempt therapy but later, when I was ready, it proved helpful to work with some of my past traumas. The biggest thing I got from therapy was a better attitude towards my symptoms.
 
 — *Lived experience*
 
-### Helping with everyday life
+Something that was too difficult at one stage of this person's life became valuable at another.
 
-Your support might include assistance with household tasks, personal care, school, employment, relationships, finances or simply providing companionship.
+That's worth keeping in mind when supporting someone through their treatment choices.
 
-It's important to recognize that **making someone's life better does not always mean making their symptoms disappear.**
+### Recognizing the difference you're making
 
-Sometimes the most valuable help is something that improves comfort, safety, independence or dignity.
+It can be disappointing when you've put considerable effort into helping someone and their symptoms aren't improving.
 
-Another lived experience makes this distinction:
+Perhaps you've helped make their home more comfortable, accompanied them to appointments or taken on some of their household responsibilities.
+
+You might wonder whether any of it is really helping.
+
+Consider this experience from someone living with FND:
 
 > I also found it unhelpful when my support person's optimism was misplaced; all the many positive things they were doing for me made my life more comfortable, easier to adapt to, and made me feel safe. But, no matter what they did, FND was not going to go away. Our life had permanently changed.
 
 — *Lived experience*
 
-*(This describes one person's experience, not a prediction that another person's FND cannot improve or enter remission.)*
+What strikes me about this person's words is just how much their supporter had actually achieved.
 
-### Supporting the person's choices
+They had improved their comfort, helped them adapt and made them feel safe.
 
-You cannot control another person's FND symptoms, and they may not be able to identify what causes a particular flare.
+Those are considerable achievements in the life of someone living with a disabling condition.
 
-You can, however, ask what help they would find useful.
+Although everyone's prospects for recovery are different, the value of your support doesn't depend on whether the person recovers.
 
-Respect their privacy and their choices about treatment, relationships and daily activities.
+Encouragement can be valuable without creating [pressure to recover on a particular timetable](../../reference/biopsychosocial-experiences/06-recovery-pressure-self-blame-and-feeling-like-you-are-failing.md#for-family-friends-and-other-supporters).
 
-Encouragement can be valuable, especially when someone is grieving changes to their health or independence. But encouragement works best when it does not create [pressure to recover on a particular timetable](../../reference/biopsychosocial-experiences/06-recovery-pressure-self-blame-and-feeling-like-you-are-failing.md#for-family-friends-and-other-supporters).
+### Learning to see the whole person
+
+As we learn about FND, it's easy to become so focused on the symptoms that we overlook everything else happening in someone's life.
+
+Your friend might have financial worries, miss spending time with other people or simply be frustrated that so much of her conversation revolves around her health.
+
+Sometimes what she needs most from you is an ordinary afternoon together.
+
+The biopsychosocial model helps remind us that the person we're supporting is so much more than their neurological disorder.
 
 New or substantially changed symptoms also deserve appropriate medical attention rather than automatically being assumed to be FND.
-
-**Your care and support have value in their own right, even when the person's symptoms do not improve.**
 
 ---
 
