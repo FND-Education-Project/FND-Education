@@ -40,7 +40,7 @@ It's a perfectly understandable question.
 
 Some people with FND improve considerably. Some experience years without symptoms, while others continue to live with symptoms and may need considerable support.
 
-There is currently no known treatment that guarantees FND will go away permanently and never return. (*citations* [1](#citation-1), [5](#citation-5), [6](#citation-6))
+There is currently no known cure for FND. (*citations* [1](#citation-1), [5](#citation-5), [6](#citation-6))
 
 As we explore the different ways people can get better, there are a few words worth understanding.
 
@@ -426,4 +426,4 @@ Rutten and colleagues interviewed patients, caregivers and healthcare profession
 | <a id="citation-6"></a>**[6]** | Thomas ST, Thomas ET, Schembri E, Lehn AC, Palmer DDG. Treatment outcomes in functional neurological disorder: a systematic review and meta-analysis exploring the influence of symptom chronicity. *BMJ Neurology Open*. 2025;7(2):e001150. [FND-CIT-0051](../../research/citation-index.md#fnd-cit-0051). [DOI](https://doi.org/10.1136/bmjno-2025-001150). | — | Treatment review and meta-analysis: chronicity and average treatment outcomes; not a personal prognosis. |
 | <a id="citation-7"></a>**[7]** | Dworetzky BA, Baslet G. Functional neurological disorder: Practical management. *Neurotherapeutics*. 2025;22(4):e00612. [FND-CIT-0013](../../research/citation-index.md#fnd-cit-0013). [DOI](https://doi.org/10.1016/j.neurot.2025.e00612). | — | Practical clinical review: coexisting conditions and reassessment of new symptoms. |
 
-*First-pass editorial and source review: October 13, 2026 · Targeted review of refreshed Person and Supporter sections: December 17, 2026 · Cure wording under editorial review · Working draft; further clinical and community review is welcome.*
+*First-pass editorial and source review: October 13, 2026 · Targeted review of refreshed Person and Supporter sections: December 17, 2026 · Working draft; further clinical and community review is welcome.*
