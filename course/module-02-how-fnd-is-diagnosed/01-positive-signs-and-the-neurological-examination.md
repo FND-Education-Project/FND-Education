@@ -20,15 +20,27 @@ FND should not be diagnosed simply because a scan was normal or because no other
 ## For the Person With FND
 {: #for-the-person-with-fnd .shareable }
 
-The word **positive** has a special meaning here. It means the clinician has noticed a pattern that supports an FND diagnosis. You may also hear this called a **[rule-in sign](../../glossary/README.md#positive-diagnosis--rule-in-diagnosis)**.
+### What is a positive sign?
 
-A neurological examination looks at how your body works in several situations. For example, a clinician may first ask you to make a movement on purpose. Then they may see what happens when the same muscles move more automatically, when your attention is on another task, or when you copy a rhythm.
+Perhaps you've been diagnosed with FND and your doctor mentioned finding a *positive sign*.
 
-Each task gives one piece of information. The pattern across the tasks can help the clinician understand how your nervous system is working. (*citations* [1](#citation-1), [2](#citation-2))
+What exactly did they find?
 
-You may notice that a movement changes from one task to another. A leg that feels stuck during one task may move more freely during another. A tremor may change when the other hand follows a rhythm. Walking may become easier with a different direction or timing.
+> **Positive sign:** Something a medical professional observes during an examination that provides evidence in support of a diagnosis.
 
-These changes give useful information. They can show that your nervous system can still reach the function in some situations. The symptom is still real and involuntary, and this preserved ability may give treatment something to build on. (*citations* [1](#citation-1), [3](#citation-3))
+You might also hear these called [*rule-in signs*](../../glossary/README.md#positive-diagnosis--rule-in-diagnosis).
+
+When examining someone with FND, a doctor may ask them to perform several different movements or tasks.
+
+Sometimes, the way a person manages one task is quite different from how they manage another. (*citations* [1](#citation-1), [2](#citation-2))
+
+### Why did they ask me to do that?
+
+Imagine you've visited a neurologist because your hand has been shaking.
+
+They ask you to hold your hand out in front of you. Then they ask you to reach for a bottle.
+
+You notice your shaking changes as you reach for it.
 
 <figure class="image-60center" markdown="1">
 
@@ -38,13 +50,33 @@ These changes give useful information. They can show that your nervous system ca
 
 </figure>
 
+Now, perhaps you're a little concerned about what the doctor is thinking.
+
+After all, you've just spent several minutes explaining how much difficulty you've been experiencing with your hand.
+
+But the change in your movement may have given your doctor some useful information about how your nervous system is working.
+
+They'll consider this alongside other movements they've observed during your examination.
+
+And rather than suggesting there is nothing wrong with your hand, those observations may help them understand why you're having difficulty using it. (*citations* [1](#citation-1), [3](#citation-3))
+
 ### Some examples of positive signs
 
-**Hoover’s sign** may be used when one leg feels weak. The clinician compares how strongly you can press that heel down on purpose with the automatic downward pressure it produces when you lift the other leg against resistance. These movements involve straightening one hip and bending the other.
+#### Hoover's sign
 
-Stronger automatic pressure can show movement ability that is harder to access on purpose. The clinician interprets this finding alongside the rest of the assessment. (*citations* [1](#citation-1), [4](#citation-4))
+This is a sign that doctors sometimes look for when someone experiences weakness in a leg.
 
-**[Distractibility](../../glossary/README.md#distractibility)** means that a movement symptom changes while your attention is on another task.
+You might find it very difficult to move your leg when deliberately trying to do so. However, during a different movement involving both legs, the doctor may notice your affected leg producing more strength automatically.
+
+This may show that your nervous system can still produce strength that you're having difficulty accessing when you try to move your leg. The doctor considers this finding alongside the rest of the assessment. (*citations* [1](#citation-1), [4](#citation-4))
+
+#### Distractibility
+
+Remember the squirrel we encountered in Lesson 1? We learned how our attention can influence our movement.
+
+> **[Distractibility](../../glossary/README.md#distractibility):** When a symptom changes while your attention is directed towards something else.
+
+Here are two experiences shared by people with FND:
 
 > “The tremor stops when I think about my answer and speak it.”
 
@@ -54,29 +86,55 @@ Stronger automatic pressure can show movement ability that is harder to access o
 
 — *Lived experience:* a community member describing a task tried with a physiotherapist. The author reports that the tremor returned when the rotation stopped. [Read the public source](https://www.reddit.com/r/FND/comments/1pslgkk/there_is_a_light_at_the_end_of_the_tunnel/).
 
-These accounts illustrate personal responses to a task or attention shift. A clinician uses a structured examination to assess their diagnostic meaning.
+In the second example, the person's tremor returned when they stopped rotating the ball.
 
-**[Entrainment](../../glossary/README.md#entrainment)** is a specific tremor sign. You make a rhythm with another hand or foot, and the tremor changes to match that rhythm. Other changes—such as the tremor pausing or becoming smaller—may also be useful observations. The clinician looks for a pattern that is clear and can be repeated. (*citation* [5](#citation-5))
+Both people were describing changes in involuntary symptoms. A doctor uses a structured examination to understand whether such a change has diagnostic meaning.
 
-**The principle is the same across FND: the evidence needs to fit the symptom.** The assessment may look different for speech, vision, sensation, memory or episodes such as functional seizures. Each calls for its own explanation. (*citations* [1](#citation-1), [2](#citation-2))
+#### Entrainment
 
-For [speech and voice symptoms](../../reference/diagnostic-signs/09-functional-speech-and-voice-symptoms.md), a clinician may compare conversation with other speaking tasks. They look at what changes and whether the whole pattern supports a functional explanation. For [functional tic-like symptoms](../../reference/diagnostic-signs/17-functional-tics-and-tic-like-symptoms.md), the history of how movements or sounds began and developed helps the clinician interpret what they observe. Changes with attention can occur in both functional tic-like symptoms and other tic disorders, so that feature needs context. (*citations* [2](#citation-2), [8](#citation-8))
+Have you ever tried tapping along to two different rhythms at the same time? It's surprisingly difficult!
 
-These examples teach an important distinction: **a positive diagnosis comes from a meaningful pattern, rather than simply noticing that a symptom varies.** The useful findings and the strength of evidence supporting them differ by symptom.
+During an examination of a tremor, a doctor might ask you to tap a rhythm with your other hand.
 
-### What a positive sign can tell you
+They'll watch to see whether your tremor changes.
 
-A positive finding can help your clinician explain why a functional diagnosis fits your symptoms. In [functional cognitive disorder (FCD)](../../reference/diagnostic-signs/12-functional-cognitive-disorder.md), this concerns difficulties with abilities such as memory or attention. A clinician may find that the same ability is more available in one situation than another, after considering the demands of each task and other possible explanations. This pattern is called **internal inconsistency**. (*citation* [7](#citation-7))
+> **[Entrainment](../../glossary/README.md#entrainment):** When an involuntary movement, such as a tremor, changes to match another rhythm.
 
-For example, remembering details during conversation may be easier than recalling them when deliberately trying. Your clinician considers how this fits the wider assessment; an ordinary lapse or a good test score alone does not establish FCD. The difficulties are real, and understanding the pattern can help you and your care team discuss support. (*citation* [7](#citation-7))
+The doctor may also notice other changes, such as the tremor becoming smaller or temporarily stopping. They look for a clear pattern that can be repeated. (*citation* [5](#citation-5))
 
-What you manage during an appointment is one part of the picture. Understanding how memory and attention affect daily life helps your care team plan the support you need.
+### What about other functional symptoms?
 
-Your clinician will consider the sign together with your health history and the rest of the examination. They will also think about pain, injury, tiredness, medicines, how clear the task was, and any other health conditions. This helps them decide what the sign means for you. (*citations* [1](#citation-1), [4](#citation-4))
+Not everyone with FND experiences difficulty with movement.
 
-> A positive sign supports an FND diagnosis for the symptom being examined. Your clinician will continue to consider each symptom carefully.
+Doctors and other medical professionals look for different signs depending on the symptoms they're assessing. (*citations* [1](#citation-1), [2](#citation-2))
 
-Your clinician should explain the diagnosis in a way you can understand. You can ask which sign they found, what it showed, and what other possibilities they considered. When appropriate, you can also ask them to demonstrate the sign. If you notice a new symptom or a major change, tell a healthcare professional so it can be assessed.
+For example, someone experiencing [difficulties with speech](../../reference/diagnostic-signs/09-functional-speech-and-voice-symptoms.md) might find that speaking becomes easier during certain tasks.
+
+When assessing [functional tic-like symptoms](../../reference/diagnostic-signs/17-functional-tics-and-tic-like-symptoms.md), a doctor will also ask how the movements or sounds began and developed. Changes with attention can happen with other tic disorders too. (*citations* [2](#citation-2), [8](#citation-8))
+
+Someone with [functional cognitive disorder](../../reference/diagnostic-signs/12-functional-cognitive-disorder.md) might have difficulty remembering something when deliberately trying to recall it, yet remember it later during an ordinary conversation.
+
+> **Internal inconsistency:** A pattern in which the same ability is more available during one task or situation than another, after other possible explanations have been considered.
+
+Having an ordinary memory lapse or noticing that your symptoms vary does not, by itself, mean you have FND. (*citation* [7](#citation-7))
+
+Medical professionals need to consider the demands of each task, pain, tiredness, injuries, medicines, other health conditions and everything else they've learned during your assessment. (*citations* [1](#citation-1), [4](#citation-4))
+
+### What can these signs tell me about my symptoms?
+
+You might be encouraged to learn that a movement you thought you'd lost is sometimes possible.
+
+Perhaps your physiotherapist can use that information to help develop a treatment suited to you.
+
+However, discovering that you have an ability during one particular task doesn't necessarily mean you can use that ability whenever you want. The difficulties you experience in daily life still deserve attention.
+
+Nor does finding one positive sign explain every other symptom you're experiencing.
+
+If you're unsure what your doctor found during your examination, it's quite reasonable to ask them to explain it to you.
+
+You might find it useful to ask what they observed, what they think it means and whether it offers any possibilities for treatment.
+
+If you notice a new symptom or a substantial change in your symptoms, tell a healthcare professional so it can be assessed.
 
 ### Something to think about
 
@@ -134,53 +192,67 @@ Choose the preview to open the printable colouring PDF. Use landscape orientatio
 ## For Family, Friends, and Other Supporters
 {: #for-family-friends-and-other-supporters .shareable }
 
-A positive sign can offer hope. It may show that an ability is available in some situations and give the care team useful information for treatment. The symptom is still real and involuntary. The encouraging message is that the nervous system may have capacity that rehabilitation can build on.
+### When an examination offers some hope
 
-### Helping the explanation feel clear
+Imagine accompanying someone you care about to an appointment.
 
-If the person invites you to an appointment, you can help them remember what was discussed. Write down the name of the positive sign, what the clinician observed, and how it may guide treatment. Afterwards, ask which parts made sense and which parts they would like explained again. A calm conversation gives them time to absorb the information at their own pace.
+They've been experiencing considerable weakness in one leg, and you've witnessed just how much difficulty they've been having getting around.
 
-If the person has functional seizures, you can also help describe episodes you have witnessed, with their agreement. Explain what happened before, during and afterwards, how long the episode lasted, and whether it differed from their usual episodes. These observations help the clinician understand the pattern while leaving its medical interpretation to the care team. (*citation* [1](#citation-1))
+During the examination, the doctor discovers that their leg can produce more strength during a particular task.
 
-Helpful questions can include:
+You're delighted!
 
-- **“What did the clinician show you?”**
+Perhaps this is something that could help them recover some of their walking ability.
 
-- **“What does that mean for treatment?”**
+Later that afternoon, though, you notice they're having just as much difficulty getting around the house as they did yesterday.
 
-- **“Would you like me to write that down or ask about it with you?”**
+You might be wondering why.
 
-### Supporting progress at home
+What the doctor discovered was that their nervous system could produce strength during a particular task. Nobody has yet established that they can use that strength to walk around the house.
 
-Your role is to support the strategies chosen by the person and their care team. Notice and encourage conditions that make an activity feel more manageable, while letting the person lead. A change in a symptom can be useful information about the nervous system; it is not a test of effort or willpower.
+For someone who's been struggling with their walking, the discovery may offer some hope. It doesn't necessarily change what they're able to do today.
 
-You can help by:
+### Bringing the appointment home
 
-- asking what kind of help would be useful today;
+Medical appointments can be rather overwhelming, particularly when someone is hearing unfamiliar terms and trying to understand what their doctor is telling them.
 
-- following rehabilitation strategies the care team has recommended;
+If you've been invited along, you may remember parts of the conversation that they've missed.
 
-- making room for rest, practice, and gradual progress;
+And they may have understood things that you didn't.
 
-- recognizing effort and small gains without adding pressure;
+Having a conversation about what you've both learned can help you put some of those pieces together.
 
-- writing down patterns the person wants to discuss with their clinician; and
+Perhaps there are questions you'd both like to ask at the next appointment.
 
-- keeping everyday connection, interests, and enjoyment part of your time together.
+If you've witnessed functional seizures or other symptoms, you may also be able to contribute observations that the person themselves cannot remember. Discuss with them what information they're comfortable sharing. If they agree, describe what happened before, during and after an episode, how long it lasted and whether it differed from their usual episodes, leaving the medical interpretation to their care team. (*citation* [1](#citation-1))
 
-Trust can grow when support feels collaborative. Let the clinician or therapist perform neurological tests. At home, focus on agreed strategies rather than trying to trigger, check, or interpret signs yourself.
+### Supporting rehabilitation
 
-### Responding to changes
+You might be tempted to try repeating something you saw during the neurological examination, hoping to see the same encouraging result.
 
-Keep communication open about new or substantially changed symptoms. Encourage the person to share these changes with a healthcare professional so each concern can be assessed carefully. FND can exist alongside other neurological or medical conditions.
+However, neurological examinations require training, both in how to perform them and how to understand what they reveal. Leave these tests to the professionals rather than trying to trigger or check signs at home.
 
-### Looking after yourself, too
+Rehabilitation is something different.
+
+A physiotherapist might suggest an activity for the person to practise at home. If they would appreciate your company or assistance, perhaps that's something you can offer.
+
+You don't need to become their therapist.
+
+You can simply enjoy being part of something they're working on, without feeling responsible for whether their symptoms improve.
+
+### Finding your own place in their recovery
+
+There may be occasions when you're unable to offer the help someone needs.
+
+Perhaps you've got work to do, an appointment of your own or simply need some time to rest.
+
+Being a supporter doesn't mean being available for everything.
 
 > **A boundary is a clear, respectful limit that explains what help you can offer, what you need, and what another person remains responsible for.**
 
-Supporting someone can take time and energy. You might set boundaries about when you are available, which daily tasks you can help with, and when you need rest or time for your own responsibilities. You can agree to support care-team strategies while leaving neurological tests and medical decisions to clinicians. You can also decide together who will record symptom changes, arrange appointments, or ask for extra help.
+Talking about what you're both comfortable doing can help you find arrangements that work for both of you.
 
-State these limits kindly and early, review them as needs change, and seek support for yourself when needed. Clear boundaries and shared plans can help the relationship stay caring and sustainable.
+And remember, new or substantially changed symptoms still deserve medical attention. An existing FND diagnosis doesn't mean that every new symptom is caused by FND.
 
 ---
 
