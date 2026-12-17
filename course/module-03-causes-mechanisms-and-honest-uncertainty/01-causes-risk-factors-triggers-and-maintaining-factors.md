@@ -4,7 +4,7 @@
 
 # Causes, Risk Factors, Triggers, and Maintaining Factors
 
-> **Working draft:** Human authored revision; editorial and evidence audits completed. Clinical review pending. [Contributors and reviewers](https://fndeducationproject.org/contact/) are welcome.
+> **Working draft:** Human authored revision; prior editorial and evidence audits completed. Revised Supporter section awaiting targeted recheck. Clinical review pending. [Contributors and reviewers](https://fndeducationproject.org/contact/) are welcome.
 
 This lesson explores why FND may begin, how symptoms may happen, and what can affect them today. Learn how causes, risk factors, triggers and current influences differ.
 
@@ -186,71 +186,65 @@ Choose the preview to open the printable PDF in a new tab or window. Select land
 ## For Family, Friends, and Other Supporters
 {: #for-family-friends-and-other-supporters .shareable }
 
-### Why the question matters
+### Trying to make sense of what happened
 
-A person with FND may be trying to understand what happened to their body. A clear explanation can help them feel believed and more prepared to take part in their care.
+Imagine two friends talking about someone they know who has FND.
 
-Sometimes there is no complete answer yet. In that space, family members or friends may form explanations based on an illness, an injury, stress or a past experience.
+"When did all this begin?"
 
-These ideas may come from care and concern. It is still helpful to separate what is known from what is possible.
+"A few years ago. That's when he had a nervous breakdown."
 
-In the earlier example, the person first noticed symptoms during an infection. The timing is known; the infection’s possible role is still being understood.
+"Oh, I didn't realize it was a psychological illness."
 
-This distinction can protect the person from feeling blamed or pressured to accept an explanation that has not been established. It can also help supporters share accurate information with the care team.
+"Well, he's been diagnosed with FND."
 
-A useful starting point is curiosity:
+Neither friend intended to misrepresent his illness. Yet, in just a few sentences, an assumption about his medical history has become an explanation for his neurological disorder.
 
-- “What have you been told so far?”
+Imagine how he might feel if he overheard that conversation.
 
-- “Which parts make sense, and which parts are still unclear?”
+What one friend thought was a reasonable description of a difficult period in his life has given the other friend quite a different understanding of his condition.
 
-Curious questions give the person room to describe their own understanding and decide what support would be useful.
+When we describe someone's experiences, there can be quite a difference between what we witnessed and how we interpreted it.
 
-### Understanding the beginning and the present
+### Remembering what happened
 
-Two separate questions can guide supportive conversations.
+You may have valuable information about the circumstances surrounding someone's first symptoms.
 
-#### What happened near the beginning?
+Perhaps you remember an injury, an illness or a change that the person themselves has difficulty remembering.
 
-In the continuing example, dates of the infection, the first symptoms and medical appointments may help the clinician understand the timeline.
+That information might be useful when discussing their medical history.
 
-A supporter may remember details that the person missed or found difficult to record. Sharing those details—with the person’s permission—can strengthen the history available to the care team.
+You can describe what happened and when their symptoms began without necessarily offering an explanation for why those symptoms developed.
 
-#### What affects the person now?
+And, of course, it's worth asking whether they'd like you to share that information with their doctor.
 
-Later, the infection has cleared. The person notices that better sleep helps with some symptoms or daily activities.
+### Understanding what's happening now
 
-This present-day pattern can guide practical support. For example, a calmer evening routine may make rest easier if that is something the person wants to try.
+Suppose your friend has discovered that he finds it particularly difficult to spend time in noisy restaurants.
 
-Another person may find that migraine care, quieter surroundings or planned breaks are more relevant. FND symptoms and helpful supports vary from person to person.
+You might suggest meeting somewhere quieter.
 
-Understanding what helps now can improve comfort, access and participation. It also keeps current care separate from theories about how FND began.
+If that makes your outings together more enjoyable, you've discovered something useful.
 
-### Why changes in symptoms matter
+You haven't necessarily learned anything about why he developed FND, but you've learned a little more about how it affects him today.
 
-Symptoms can vary across people and can also change over time.
+Over time, you may discover other things that make your time together more comfortable and enjoyable. Some may seem quite surprising, and others may change as his symptoms change. (*citations* [1](#citation-1), [6](#citation-6))
 
-A change may offer useful information about sleep, pain, sensory demands, activity or another health concern. It reflects the person’s current experience rather than their effort or willpower. (*citations* [1](#citation-1), [6](#citation-6))
+You don't have to find an explanation for all of them.
 
-Noticing patterns together may help the person explain their experience at appointments. It may also help the care team choose which concerns to assess or address first.
+### Being comfortable with unanswered questions
 
-### Supporting clearer conversations with clinicians
+It can be difficult to accept that there may not yet be a complete explanation for someone's illness.
 
-Some people find appointments tiring or cognitively demanding. A trusted supporter can make information easier to follow when the person welcomes that help.
+Imagine how much more frustrating that must be for the person living with it.
 
-Questions such as these can organize the conversation:
+There may be questions they've asked themselves hundreds of times.
 
-- “What do we understand about how these symptoms may happen?”
+Sometimes the greatest relief you can offer is simply being someone who doesn't need them to have all the answers.
 
-- “Which parts of the explanation are well supported, and which are still being studied?”
+If they would appreciate your help during a medical appointment, you can write down the questions they want to ask and the answers they're given.
 
-- “What could help with the symptoms or activities that matter most right now?”
-
-These questions separate current knowledge, developing research and practical care. That separation can make the plan easier to understand and remember.
-
-Listening first keeps the person’s goals at the centre. With permission, a supporter may help take notes, check understanding or remember the next step.
-
-New or substantially different symptoms are important to have medically assessed. This allows the care team to consider FND alongside any other health concern that may need attention.
+New or substantially changed symptoms still deserve appropriate medical assessment rather than automatically being assumed to be FND.
 
 ---
 [For the Person With FND](#for-the-person-with-fnd)<br>
@@ -384,4 +378,4 @@ The pain and migraine reviews support attention to overlap and accompanying cond
 | <a id="citation-6"></a>**[6]** | Stone J, Coebergh J, Khoja L, Butler M, Nicholson TR, Dodick DW. Migraine and functional neurological disorder (FND)—a review of comorbidity and potential overlap. *Brain Communications*. 2025;7(4):fcaf288. [FND-CIT-0049](../../research/citation-index.md#fnd-cit-0049). [https://doi.org/10.1093/braincomms/fcaf288](https://doi.org/10.1093/braincomms/fcaf288) |
 | <a id="citation-7"></a>**[7]** | Paredes-Echeverri S, Maggio J, Bègue I, Pick S, Nicholson TR, Perez DL. Autonomic, endocrine, and inflammation profiles in functional neurological disorder: a systematic review and meta-analysis. *Journal of Neuropsychiatry and Clinical Neurosciences*. 2022;34(1):30–43. [FND-CIT-0064](../../research/citation-index.md#fnd-cit-0064). [https://doi.org/10.1176/appi.neuropsych.21010025](https://doi.org/10.1176/appi.neuropsych.21010025) |
 
-*Human-authored revision: October 19, 2026 · Evidence and editorial audits completed: October 20, 2026 · Clinical review pending*
+*Human-authored revision: October 19, 2026 · Prior evidence and editorial audits completed: October 20, 2026 · Revised Supporter section awaiting targeted recheck · Clinical review pending*
