@@ -58,6 +58,8 @@ But the change in your movement may have given your doctor some useful informati
 
 They'll consider this alongside other movements they've observed during your examination.
 
+Simply noticing that a symptom changes isn't enough to diagnose FND. The doctor needs to recognize a meaningful pattern that fits the symptom being assessed.
+
 And rather than suggesting there is nothing wrong with your hand, those observations may help them understand why you're having difficulty using it. (*citations* [1](#citation-1), [3](#citation-3))
 
 ### Some examples of positive signs
@@ -66,7 +68,7 @@ And rather than suggesting there is nothing wrong with your hand, those observat
 
 This is a sign that doctors sometimes look for when someone experiences weakness in a leg.
 
-You might find it very difficult to move your leg when deliberately trying to do so. However, during a different movement involving both legs, the doctor may notice your affected leg producing more strength automatically.
+You might find it very difficult to move your leg when deliberately trying to do so. The doctor compares the strength your affected leg produces when you deliberately press down with the strength it produces automatically when you lift your other leg against resistance.
 
 This may show that your nervous system can still produce strength that you're having difficulty accessing when you try to move your leg. The doctor considers this finding alongside the rest of the assessment. (*citations* [1](#citation-1), [4](#citation-4))
 
@@ -85,8 +87,6 @@ Here are two experiences shared by people with FND:
 > “She handed me a rainbow coloured dodgeball and asked me to rotate it ... And the tremors stopped.”
 
 — *Lived experience:* a community member describing a task tried with a physiotherapist. The author reports that the tremor returned when the rotation stopped. [Read the public source](https://www.reddit.com/r/FND/comments/1pslgkk/there_is_a_light_at_the_end_of_the_tunnel/).
-
-In the second example, the person's tremor returned when they stopped rotating the ball.
 
 Both people were describing changes in involuntary symptoms. A doctor uses a structured examination to understand whether such a change has diagnostic meaning.
 
@@ -357,4 +357,4 @@ Bennett and Espay are clinical reviews that support an inclusionary, positive di
 
 This page still needs review by people with FND, supporters and clinicians, including a clinician experienced in neurological diagnosis.
 
-*Human-authored revision, evidence and editorial review: October 14, 2026 · Clinical review pending*
+*Human-authored revision, evidence and editorial review: October 14, 2026 · Targeted editorial and evidence review of refreshed Person and Supporter sections: December 17, 2026 · Clinical review pending*

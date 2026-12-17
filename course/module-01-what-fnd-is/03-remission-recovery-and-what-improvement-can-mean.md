@@ -67,6 +67,7 @@ Remission can last for months or even years. It can feel as though you've been c
 Studies use different definitions and follow people for different lengths of time. Unfortunately, research cannot tell us whether any one person will experience remission or how long it might last. (*citations* [1](#citation-1), [5](#citation-5), [6](#citation-6))
 
 ### What does recovery look like?
+{: #what-does-recovery-mean .shareable }
 
 <figure class="image-60center" markdown="1">
 
@@ -104,7 +105,7 @@ For instance, I might say:
 
 In this case, recovery means returning to my usual level of health and ability after a seizure.
 
-Someone else might recover within minutes or hours, while another person might need longer.
+The time and support someone needs to recover after an episode can vary considerably from person to person.
 
 We're talking about recovering from the episode, rather than recovering from FND itself.
 
@@ -425,4 +426,4 @@ Rutten and colleagues interviewed patients, caregivers and healthcare profession
 | <a id="citation-6"></a>**[6]** | Thomas ST, Thomas ET, Schembri E, Lehn AC, Palmer DDG. Treatment outcomes in functional neurological disorder: a systematic review and meta-analysis exploring the influence of symptom chronicity. *BMJ Neurology Open*. 2025;7(2):e001150. [FND-CIT-0051](../../research/citation-index.md#fnd-cit-0051). [DOI](https://doi.org/10.1136/bmjno-2025-001150). | — | Treatment review and meta-analysis: chronicity and average treatment outcomes; not a personal prognosis. |
 | <a id="citation-7"></a>**[7]** | Dworetzky BA, Baslet G. Functional neurological disorder: Practical management. *Neurotherapeutics*. 2025;22(4):e00612. [FND-CIT-0013](../../research/citation-index.md#fnd-cit-0013). [DOI](https://doi.org/10.1016/j.neurot.2025.e00612). | — | Practical clinical review: coexisting conditions and reassessment of new symptoms. |
 
-*First-pass editorial and source review: 13 October 2026. Working draft; further clinical and community review is welcome.*
+*First-pass editorial and source review: October 13, 2026 · Targeted review of refreshed Person and Supporter sections: December 17, 2026 · Cure wording under editorial review · Working draft; further clinical and community review is welcome.*

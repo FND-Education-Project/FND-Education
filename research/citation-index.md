@@ -1039,6 +1039,8 @@ Use this review for acute assessment, positive examination features, communicati
 
 ## FND-CIT-0071
 
+**Additional course use (December 17, 2026):** [Positive Signs and the Neurological Examination](../course/module-02-how-fnd-is-diagnosed/01-positive-signs-and-the-neurological-examination.md).
+
 Ball HA, McWhirter L, Ballard C, et al. Functional cognitive disorder: dementia's blind spot. *Brain*. 2020;143(10):2895–2903. [https://doi.org/10.1093/brain/awaa224](https://doi.org/10.1093/brain/awaa224)
 
 Use this review for a preliminary FCD definition, internal inconsistency as a positive clinical feature, differential diagnosis and varied trajectories. It does not provide a single decisive test, guarantee reversibility or rule out later neurodegenerative or other disease.
@@ -1309,6 +1311,8 @@ American Speech-Language-Hearing Association. Voice Disorders. *Practice Portal*
 Professional voice-assessment and management guidance across etiologies. Supports relevant medical/laryngeal assessment and coordinated care; broader functional-voice terminology is not interchangeable with an FND-defined sample.
 
 ## FND-CIT-0110
+
+**Additional course use (December 17, 2026):** [Positive Signs and the Neurological Examination](../course/module-02-how-fnd-is-diagnosed/01-positive-signs-and-the-neurological-examination.md).
 
 Malaty IA, Anderson S, Bennett SM, et al. Diagnosis and management of functional tic-like phenomena. *Journal of Clinical Medicine*. 2022;11(21):6470. [Source](https://doi.org/10.3390/jcm11216470).
 

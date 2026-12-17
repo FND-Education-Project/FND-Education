@@ -4,7 +4,7 @@
 
 # Brain Networks, Prediction, Attention, and Agency
 
-> **Working draft:** Human authored person and supporter sections, including the author-directed suggestibility explanation; the clinician section is AI-assisted and awaits human and clinical review. Prior evidence and editorial audits completed October 20, 2026; revised Person and Supporter sections await targeted recheck. [Contributors and reviewers](https://fndeducationproject.org/contact/) are welcome.
+> **Working draft:** Human authored person and supporter sections, including the author-directed suggestibility explanation; the clinician section is AI-assisted and awaits human and clinical review. Prior evidence and editorial audits completed October 20, 2026; targeted editorial and evidence review of revised Person and Supporter sections completed December 17, 2026. [Contributors and reviewers](https://fndeducationproject.org/contact/) are welcome.
 
 This lesson explores what may happen in the nervous system during functional symptoms. Learn what studies of brain networks, attention and chemistry can tell us.
 
@@ -379,4 +379,4 @@ The suggestibility review examines responses to suggestions. The clinical neurop
 
 This page still needs review by people with FND, supporters, clinicians and researchers, especially to ensure that proposed models remain clearly separate from diagnostic evidence.
 
-*Person and supporter sections human authored, including author-directed suggestibility material: October 20, 2026 · Prior evidence and editorial audits completed: October 20, 2026 · Revised Person and Supporter sections awaiting targeted recheck · Clinician section human review and clinical review pending*
+*Person and supporter sections human authored, including author-directed suggestibility material: October 20, 2026 · Prior evidence and editorial audits completed: October 20, 2026 · Targeted editorial and evidence review of revised Person and Supporter sections: December 17, 2026 · Clinician section human review and clinical review pending*

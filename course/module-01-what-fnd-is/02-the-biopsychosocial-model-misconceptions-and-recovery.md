@@ -422,7 +422,7 @@ Our [Reference Library](../../reference/README.md) provides symptom-specific mat
 ## Research and Sources
 {: #research-and-sources .shareable }
 
-*Evidence and readability review: October 12, 2026. This remains a working draft.*
+*Evidence and readability review: October 12, 2026 · Targeted editorial and evidence review of refreshed Person and Supporter sections: December 17, 2026 · Working draft; clinical review pending.*
 
 The research discussed here supports a whole-person approach to care while recognizing that the causes and mechanisms of FND remain incompletely understood.
 

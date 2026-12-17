@@ -4,7 +4,7 @@
 
 # Causes, Risk Factors, Triggers, and Maintaining Factors
 
-> **Working draft:** Human authored revision; prior editorial and evidence audits completed. Revised Person and Supporter sections awaiting targeted recheck. Clinical review pending. [Contributors and reviewers](https://fndeducationproject.org/contact/) are welcome.
+> **Working draft:** Human authored revision; prior editorial and evidence audits completed. Targeted editorial and evidence review of revised Person and Supporter sections completed December 17, 2026. Clinical review pending. [Contributors and reviewers](https://fndeducationproject.org/contact/) are welcome.
 
 This lesson explores why FND may begin, how symptoms may happen, and what can affect them today. Learn how causes, risk factors, triggers and current influences differ.
 
@@ -406,4 +406,4 @@ The pain and migraine reviews support attention to overlap and accompanying cond
 | <a id="citation-6"></a>**[6]** | Stone J, Coebergh J, Khoja L, Butler M, Nicholson TR, Dodick DW. Migraine and functional neurological disorder (FND)—a review of comorbidity and potential overlap. *Brain Communications*. 2025;7(4):fcaf288. [FND-CIT-0049](../../research/citation-index.md#fnd-cit-0049). [https://doi.org/10.1093/braincomms/fcaf288](https://doi.org/10.1093/braincomms/fcaf288) |
 | <a id="citation-7"></a>**[7]** | Paredes-Echeverri S, Maggio J, Bègue I, Pick S, Nicholson TR, Perez DL. Autonomic, endocrine, and inflammation profiles in functional neurological disorder: a systematic review and meta-analysis. *Journal of Neuropsychiatry and Clinical Neurosciences*. 2022;34(1):30–43. [FND-CIT-0064](../../research/citation-index.md#fnd-cit-0064). [https://doi.org/10.1176/appi.neuropsych.21010025](https://doi.org/10.1176/appi.neuropsych.21010025) |
 
-*Human-authored revision: October 19, 2026 · Prior evidence and editorial audits completed: October 20, 2026 · Revised Person and Supporter sections awaiting targeted recheck · Clinical review pending*
+*Human-authored revision: October 19, 2026 · Prior evidence and editorial audits completed: October 20, 2026 · Targeted editorial and evidence review of revised Person and Supporter sections: December 17, 2026 · Clinical review pending*

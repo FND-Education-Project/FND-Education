@@ -1,6 +1,6 @@
 # Early-foundations editorial refresh — December 16, 2026
 
-**Status:** Lessons 1–3 and 5 editorial revisions approved by the project lead on December 17, 2026; Lesson 7 Person and Supporter revisions approved and committed; Lesson 8 approved and committed. All six selected early-foundations lessons are now editorially approved; evidence and technical reviews remain pending. **Branch:** `editorial/early-foundations-lesson-01-refresh-20261216`. **Scope read:** all 23 focused lessons of Modules 1–7 on the repository's `main` branch, compared with approved later-module Person, Supporter and Clinician editorial patterns and project Core Principles. This is a **voice, pedagogy and asset-placement** assessment, not new independent scientific source verification or a full publication audit.
+**Status:** Lessons 1–3 and 5 editorial revisions approved by the project lead on December 17, 2026; Lesson 7 Person and Supporter revisions approved and committed; Lesson 8 approved and committed. All six selected early-foundations lessons were editorially approved. A targeted evidence and publication-readiness review was conducted December 17; see the dated audit decision record below for accepted repairs, the outstanding cure-wording decision, and the technical verification gate. **Branch:** `editorial/early-foundations-lesson-01-refresh-20261216`. **Scope read:** all 23 focused lessons of Modules 1–7 on the repository's `main` branch, compared with approved later-module Person, Supporter and Clinician editorial patterns and project Core Principles. This is a **voice, pedagogy and asset-placement** assessment, not new independent scientific source verification or a full publication audit.
 
 ## Why this review
 
@@ -35,3 +35,22 @@ The project lead reread Lesson 1 after completion of Module 13 Supporter drafts.
 4. **Before publication:** project lead will initiate audits of the completed six-lesson queue and Module 13. Prepare the separate Module 14 editorial handoff in the meantime; do not merge or represent uncompleted audits as complete. Do not require redoing existing accepted modules or losing already approved educational content.
 
 **Editorial safeguards:** Review the complete exact source before each edit; retain prior human-source archive and its provenance; preserve research/source IDs and cited claims unless newly verified; avoid unauthenticated community quotations and unpublished private experiences; confirm intra-page audience anchors, Jekyll front matter/markup, and routes after changes. Editorial acceptance is not independent professional clinical approval or assistive-technology acceptance.
+
+## December 17, 2026 — targeted publication-readiness audit and project-lead decisions
+
+Reviewed PR #216 at `186a74944859635a423567e168c5b8ab2f6f162b` against main `ba1733b36312e26be4deba0ddc724e97808aa09c`. Earlier approved Audit 1 and Audit 2 records were reused; newly refreshed text was checked against relevant clinical guidance and original research, including Bennett (FND-CIT-0001), Gelauff (0007), Rutten (0012), Dolbow (0183), Edwards (0022), Charney (0044), Wieder (0282), and Pellicciari (0283). The six Clinician sections, 18 reflection prompts, activity markup, eight existing teaching illustrations, community excerpts, citation tables and source IDs were preserved. Original community-source verification from earlier audit records was relied upon for unchanged excerpts, not claimed as repeated.
+
+**Accepted and implemented**
+- B: Lesson 3 — remove unsupported general post-episode recovery time ranges; retain the author's lived experience and acknowledge individual recovery/support needs.
+- C: Lesson 3 — retain the existing recovery heading fragment `#what-does-recovery-mean` at the renamed heading to restore the puzzle catalogue link.
+- D–E: Lesson 5 — restore the specific Hoover's sign comparison and clarify that variability alone is insufficient for a positive FND diagnosis. Preserve the scenario and professional-assessment boundaries.
+- F: Add missing Lesson 5 source-use mappings for FND-CIT-0071 and FND-CIT-0110, without renumbering or creating sources.
+- Optional 3C: Remove the duplicate sentence about the tremor returning after the ball task; keep the original excerpt and contextual attribution.
+- Review status: retain existing human/AI authorship distinctions and dated audit history; record the December 17 targeted review without claiming independent clinical sign-off. Lesson 8's clinician-section human review remains pending.
+
+**Project-lead decisions still open or explicitly declined**
+- A: Lesson 3 cure wording — the project lead requested further discussion. Preserve the approved opening and existing cure/remission/recovery definitions unchanged pending the decision. The explicit wording in `docs/project/safety-and-editorial-rules.md` currently conflicts with the new sentence. A proposed alternative is “There is currently no known cure for FND”; adopting it would also require an approved policy-language adjustment.
+- Optional 3A and 3B: project lead declined these enhancements; no edits to the approved Lesson 2 Supporter prose or Lesson 3 remission definitions.
+- No general editorial rewrite or changes to the approved Lesson 7 length.
+
+**Publication gate:** The reviewed head's [reflection inventory](https://github.com/FND-Education-Project/FND-Education/actions/runs/50052170097) passed. Its [Pages build](https://github.com/FND-Education-Project/FND-Education/actions/runs/50052169998) passed curriculum identity, generated-source validation, Jekyll and search indexing but failed built-artifact validation on the broken recovery anchor; browser rendering was skipped. Recheck the new commit's CI and available rendering evidence before final readiness recommendation. Do not claim independent clinical review or full assistive-technology acceptance. Keep PR #216 unmerged pending the project lead's decision.
