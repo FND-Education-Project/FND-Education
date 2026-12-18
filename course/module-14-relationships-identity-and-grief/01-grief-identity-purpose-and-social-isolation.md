@@ -18,6 +18,10 @@ FND may interrupt work, study, parenting, friendships, independence and plans. G
 ## For the Person With FND
 {: #for-the-person-with-fnd .shareable }
 
+<!-- MODULE 14 EDITORIAL SEED — December 18 approved direction; not final reader-facing text. See reference/_internal/course/module-14-relationships-identity-grief-editorial-handoff-2026-12-17.md, Section 7.
+Person: show a particular lost role, loss of membership/routine and expected future as well as ability. Grief may be delayed, recurrent, absent or mixed. Purpose is not productivity, and new connection does not erase loss; avoid obligatory growth or acceptance. Keep established FND knowledge implicit, use age 14+ familiar language, emotional permission at opening, a natural pause, supportive close, optional Thought–Heart–Activity. Community candidate themes: grief for previous identity, school/friendship changes, access, delayed recognition; check original voice before use (handoff 7.5).
+Original generated draft retained pending section-level approval. -->
+
 ### Definition
 
 **Grief** is a response to loss. **Identity** is the changing story of who you are, including—but not limited to—illness, abilities, roles, relationships and values.
@@ -74,6 +78,10 @@ If grief becomes unbearable, you feel unable to stay safe or you are thinking of
 ## For Family, Friends, and Other Supporters
 {: #for-family-friends-and-other-supporters .shareable }
 
+<!-- MODULE 14 EDITORIAL SEED — December 18 approved direction; not final reader-facing text. See reference/_internal/course/module-14-relationships-identity-grief-editorial-handoff-2026-12-17.md, Section 7.
+Supporter: acknowledge what mattered before suggesting solutions; invitations and ordinary connection versus assumptions about rejection. Show practical access without redoing Module 13; no requirement that a friendship resume unchanged.
+Original generated draft retained pending section-level approval. -->
+
 Witnessing loss can help more than immediate encouragement. Try: “I can see how much that mattered.” Keep inviting the person in ways that allow cancellation, shorter visits, quiet space, mobility access or remote participation.
 
 Do not demand gratitude, acceptance or optimism. Also do not assume a person has stopped caring because they cannot reply or attend reliably.
@@ -87,6 +95,10 @@ Do not demand gratitude, acceptance or optimism. Also do not assume a person has
 
 ## For Clinicians and the Care Team
 {: #for-clinicians-and-the-care-team .shareable }
+
+<!-- MODULE 14 EDITORIAL SEED — December 18 approved direction; not final reader-facing text. See reference/_internal/course/module-14-relationships-identity-grief-editorial-handoff-2026-12-17.md, Section 7.
+Clinician: distinguish grief, other distress and functional access; ask actual loss and desired outcomes. Candidate research: Gill Australian consumer survey (FND-CIT-0332 summary), Anderson (0046), Moss (0090), Jones (0048), Lauer 2026, NHS service evaluation 2021, Pick (0067), McLoughlin stigma review, existing lived-experience citations (0080/0086). Selected cohorts and correlations are not prevalence/causation; SF-36 scores not percentages. Verify original denominators, measures, applicability and prior duplication before selecting claims; see handoff 7.4.
+Original generated draft retained pending section-level approval. -->
 
 ### Research quotations for review
 
