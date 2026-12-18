@@ -4,7 +4,7 @@
 
 # Brain Networks, Prediction, Attention, and Agency
 
-> **Working draft:** Human authored person and supporter sections, including the author-directed suggestibility explanation; the clinician section is AI-assisted and awaits human and clinical review. Evidence and editorial audits completed October 20, 2026. [Contributors and reviewers](https://fndeducationproject.org/contact/) are welcome.
+> **Working draft:** All three sections are human authored and complete, as confirmed by the project lead on December 18, 2026. Independent clinical review remains pending. Prior evidence and editorial audits completed October 20, 2026; targeted editorial and evidence review of revised Person and Supporter sections completed December 17, 2026. [Contributors and reviewers](https://fndeducationproject.org/contact/) are welcome.
 
 This lesson explores what may happen in the nervous system during functional symptoms. Learn what studies of brain networks, attention and chemistry can tell us.
 
@@ -24,7 +24,7 @@ Maybe your leg sometimes feels stuck. Maybe a memory slips away just when you re
 
 FND can look different from person to person. You may experience a few of these symptoms, different ones, or symptoms that change over time.
 
-A standard brain scan can look healthy while your symptoms remain very real. Clinicians look for positive features in your symptoms and examination to understand how your nervous system is working. The [tests and investigations Reference page](../../reference/diagnostic-concepts/03-tests-and-investigations.md) explains how scan results fit into that assessment. (*citations* [4](#citation-4))
+A standard brain scan may show no changes that explain your symptoms, but your symptoms remain very real. Doctors look for positive signs in your symptoms and examination to understand how your nervous system is working. The [tests and investigations Reference page](../../reference/diagnostic-concepts/03-tests-and-investigations.md) explains how scan results fit into that assessment. (*citations* [4](#citation-4))
 
 Think of your nervous system as a busy behind-the-scenes crew. It helps prepare movement, sort sensations, aim attention, find memories, and keep track of what is happening around you. Researchers are learning how some of this teamwork may change in FND. (*citations* [1](#citation-1), [3](#citation-3))
 
@@ -33,6 +33,8 @@ Think of your nervous system as a busy behind-the-scenes crew. It helps prepare 
 Picture a band playing a song. The drummer, singer, and guitarist each have a different job. The song comes together when they keep time and listen to one another.
 
 Your brain works through teams too. Groups of brain areas pass information back and forth to help with movement, awareness, memory, and other skills. Scientists call each team a brain network.
+
+> **Brain network:** A group of brain areas that work together to perform particular functions.
 
 In studies, some groups of people with FND show different patterns of activity or communication between these networks. These patterns give researchers clues about coordination and control. Each person can still have their own mix of symptoms and experiences. (*citations* [1](#citation-1), [3](#citation-3))
 
@@ -50,9 +52,11 @@ Your nervous system handles many actions on autopilot. When you walk toward a ch
 
 Now imagine watching every step and trying to control it perfectly. The movement may feel less smooth, like walking while balancing a full cup.
 
-During an examination, a movement may become easier when the task changes. Clinicians can use that change as a helpful clue. It may show that movement works differently when it happens automatically and when attention is focused on it. The change happens involuntarily, just like the symptom itself. (*citations* [4](#citation-4), [5](#citation-5))
+During an examination, a movement may become easier when the task changes. Doctors can use that change as a helpful clue. It may show that movement works differently when it happens automatically and when attention is focused on it. The change happens involuntarily, just like the symptom itself. (*citations* [4](#citation-4), [5](#citation-5))
 
 Researchers are also exploring how the brain understands signals from the body. Your brain mixes new information with what it has learned before, a little like guessing the next word in a familiar song. Scientists call this prediction. The bigger idea is called [predictive processing](../../glossary/README.md#predictive-processing).
+
+> **Predictive processing:** How your brain combines what it expects to happen with the information it receives from your senses.
 
 Usually, predictions and incoming signals work as a team. Some theories suggest that their balance can shift in FND and shape movement or sensation. This is one possible model among several, and researchers are still testing where it fits. (*citations* [1](#citation-1), [3](#citation-3))
 
@@ -70,20 +74,24 @@ For some people, a functional symptom changes when that spotlight moves or when 
 
 A change with attention can give researchers useful information. The symptom remains involuntary.
 
-Scientists also study [agency](../../glossary/README.md#agency). Agency is the feeling that “I made that action happen.” With some FND symptoms, a movement or sensation can feel as though it arrived on its own. Researchers are studying how the brain creates the feeling that we initiated an action. (*citations* [1](#citation-1), [3](#citation-3))
+Scientists also study [agency](../../glossary/README.md#agency).
+
+> **Agency:** The experience of feeling that you initiated or controlled an action.
+
+With some FND symptoms, a movement or sensation can feel as though it arrived on its own. Researchers are studying how the brain creates the feeling that we initiated an action. (*citations* [1](#citation-1), [3](#citation-3))
 
 ### What are researchers learning about brain chemistry?
 {: #could-the-chemicals-in-my-brain-have-changed .shareable }
 
 Brain cells communicate with electrical activity and chemical messengers. You can picture those messengers as tiny notes passed between cells.
 
-In a 2024 study, researchers used a special MRI method to compare brain chemistry in children and teenagers with FND and young people without FND. This method estimates selected chemicals in a brain region, rather than watching messages pass between cells. In one movement-related area, the groups had different amounts of some chemicals compared with a reference chemical. The result describes an average difference between groups. Each person can have a different result. (*citations* [7](#citation-7))
+In a 2024 study, researchers used a special MRI method to compare brain chemistry in children and teenagers with FND and young people without FND. This scan estimates the levels of certain chemicals in a part of the brain. It doesn't watch the messages as they pass between cells. In one area involved in movement, researchers found that the amounts of some chemicals, compared with a reference chemical, differed between the two groups. This is an average difference between groups, not a result that necessarily applies to every person with FND. (*citations* [7](#citation-7))
 
 This study opens another door for research. Scientists can now ask whether these differences come before symptoms, develop afterward, or connect with other parts of health.
 
-For now, brain chemistry gives researchers clues. Clinicians diagnose FND by listening to the person, examining the symptoms, and using suitable tests. Brain-chemistry research may add to that picture as it grows.
+For now, brain chemistry gives researchers clues. Doctors diagnose FND by listening to the person, examining the symptoms, and using suitable tests. Brain-chemistry research may add to that picture as it grows.
 
-Researchers also use network ideas to explore symptoms that involve awareness and movement, including functional seizures. Functional seizures are genuine and involuntary; although fear, shaking, or breathing changes can also happen during panic attacks, clinicians can tell these events apart by listening to the person’s experience, looking at the event pattern, and choosing helpful tests. (*citations* [1](#citation-1), [8](#citation-8))
+Researchers also use network ideas to explore symptoms that involve awareness and movement, including functional seizures. Functional seizures are genuine and involuntary; although fear, shaking, or breathing changes can also happen during panic attacks, doctors can investigate what type of episode someone is experiencing by listening to their account, looking at the pattern of the episodes and choosing suitable tests. (*citations* [1](#citation-1), [8](#citation-8))
 
 The [functional seizures Reference page](../../reference/diagnostic-signs/06-functional-seizures.md) explores this assessment in more detail.
 
@@ -93,7 +101,7 @@ Imagine taking one photo during a long movie. A study can capture something impo
 
 A finding shared by a group may fit some people closely and others only a little. Researchers compare many clues before deciding what an idea can explain.
 
-This work is already helping clinicians ask better questions and shape rehabilitation around what they observe. In the next lesson, we will look at how physical health, emotions, and surroundings can join the picture in everyday life.
+This work is already helping healthcare professionals ask better questions and shape rehabilitation around what they observe. In the next lesson, we will look at how physical health, emotions, and surroundings can join the picture in everyday life.
 
 ### Something to think about
 
@@ -151,43 +159,71 @@ Review some of the brain-network ideas in this lesson with an optional crossword
 ## For Family, Friends, and Other Supporters
 {: #for-family-friends-and-other-supporters .shareable }
 
-### What can a change in movement tell us?
+### Making sense of the explanations
 
-You may notice that someone has trouble lifting a leg during an examination, then moves it more easily during another task. At first, that can seem puzzling.
+Perhaps you've been reading about FND and discovered that researchers are investigating how attention can influence symptoms.
 
-For the clinician, the change is a useful clue about how the nervous system is controlling the movement. For the person, the difficulty is still genuine and involuntary. One easier moment is only one piece of the puzzle; it may not show how safely or reliably the movement works at home, at school, or out in the community. (*citations* [4](#citation-4), [5](#citation-5))
+You might start wondering whether some of the things you've noticed in the person you support could be explained by this research.
 
-Understanding that difference can help supporters hold two ideas at once: improvement may be possible, and the person may still need patience, practical help, or adjustments today. The [assessment and everyday function Reference page](../../reference/diagnostic-concepts/10-assessment-and-everyday-function.md) explores this distinction.
+For instance, perhaps you've noticed that your friend's tremor sometimes becomes less noticeable when she's engrossed in a conversation.
 
-A gentle response could sound like: “That seems like a useful clue for your care team. What did they say it might mean for you?”
+You tell her about what you've been reading.
 
-### How can these explanations help day to day?
+"So, am I supposed to stop thinking about my tremor?" she asks.
 
-Ideas about brain networks can offer a way to understand why a symptom may change with the task, surroundings, or attention. For some people, that explanation feels like a light switching on. For others, it may take time to fit—or may never feel like the right picture.
+It's an understandable question.
 
-What matters most is whether the explanation helps the person make sense of their own experience. A supporter might listen for the part that clicks, then help put the clinician’s explanation into the person’s own words. This can make the information easier to remember and bring to future appointments.
+But attention isn't something we have complete control over. Think about how difficult it can be to concentrate when you've got a toothache!
 
-The theory does not have to be fully understood before practical support can help. A quieter space, time to rest, a mobility aid, seizure safety planning, or company at rehabilitation may make the day more manageable. The most useful support will depend on the person, the symptom, and the situation.
+Your friend may find that her attention is drawn towards her tremor without choosing to think about it.
 
-### What do suggestibility, symptom modelling and entrainment mean?
+And changes in her tremor when her attention shifts don't necessarily mean she can control it by thinking about something else. (*citations* [4](#citation-4), [5](#citation-5))
 
-**Suggestibility** is a word that can feel uncomfortable. It may sound like someone is easily led, but here it means that a suggestion can sometimes influence a symptom. Each person responds differently. This research concerns responses to suggestions, rather than how independently someone makes everyday decisions. (*citations* [9](#citation-9))
+Research may help us understand some of her experiences without making her responsible for controlling them.
 
-Researchers also explore **symptom modelling**: whether experiencing or seeing a symptom can help shape the pattern of a functional symptom. A small movement-disorder study found an association with having seen similar symptoms in family or friends. It offers a possible influence to study, rather than showing what caused one person's symptoms. (*citations* [11](#citation-11))
+### Some rather uncomfortable words
 
-**[Entrainment](../../reference/diagnostic-signs/functional_tremor/02-entrainment.md)** is different: it describes a tremor changing rhythm to match a deliberate movement of another limb during an examination. These responses vary from person to person, and the symptoms remain real and involuntary. (*citations* [10](#citation-10))
+As you learn more about FND, you'll probably encounter the word *suggestibility*.
 
-At home, supporters can carry on naturally, listen to the person's experience, and make practical adjustments together when a clear pattern emerges.
+I'll admit, it doesn't sound particularly flattering.
 
-### Why is it helpful to leave room for uncertainty?
+In everyday conversation, we might think of a suggestible person as someone who's easily persuaded or inclined to believe whatever they're told.
 
-Research into prediction, attention, and brain chemistry is still growing. These ideas can guide useful questions, while the person’s needs today remain the starting point for support.
+But when researchers are studying suggestibility in relation to FND, they're interested in whether symptoms can change in response to a suggestion.
 
-A movement that works once may be difficult to repeat. A clearer moment may be followed by fog. Knowing that symptoms can vary may help supporters respond with curiosity instead of pressure.
+They're not assessing how independently someone makes decisions about their life.
 
-Friendly support can focus on what matters to the person: feeling believed, staying safe, saving energy, joining in where possible, and working toward meaningful goals.
+A person might respond to a suggestion made during a clinical examination without deliberately changing their symptoms.
 
-New or noticeably different symptoms are also worth bringing to a clinician. FND can be part of the picture while the care team still considers other health changes.
+Another person might experience no change at all. (*citation* [9](#citation-9))
+
+Researchers have also investigated something called *symptom modelling*.
+
+Essentially, they're exploring whether previous experiences of symptoms, including seeing them in another person, might influence how functional symptoms appear.
+
+A small study of functional movement disorders found an association between having seen similar symptoms in family members or friends and experiencing those symptoms.
+
+That doesn't mean someone is copying another person's symptoms deliberately. Nor does the research establish why any particular person's FND developed. (*citation* [11](#citation-11))
+
+You may remember [*entrainment*](../../reference/diagnostic-signs/functional_tremor/02-entrainment.md) from Lesson 5, where a tremor sometimes changes to match the rhythm of another movement during an examination. (*citation* [10](#citation-10))
+
+These are different things that researchers are studying to learn more about the nervous system and its involuntary responses.
+
+### What can we do with all this information?
+
+Hopefully, as you learn more about FND, some of the experiences you've observed will begin to make a little more sense.
+
+But there will undoubtedly be others that leave you puzzled.
+
+You don't need to develop a theory about every symptom that the person you support experiences.
+
+Sometimes you might even find that the more you learn, the more questions you have.
+
+That's quite understandable. Researchers have plenty of unanswered questions themselves!
+
+For now, knowing what makes someone's life more comfortable, enjoyable and manageable is enormously valuable. The [assessment and everyday function Reference page](../../reference/diagnostic-concepts/10-assessment-and-everyday-function.md) explains how observations in an examination relate to daily life.
+
+And when something new happens, or a familiar symptom changes substantially, it deserves appropriate medical assessment rather than automatically being attributed to FND.
 
 
 ---
@@ -334,13 +370,11 @@ The suggestibility review examines responses to suggestions. The clinical neurop
 | <a id="citation-6"></a>**[6]** | — | Perez DL, Matin N, Williams B, et al. Cortical thickness alterations linked to somatoform and psychological dissociation in functional neurological disorders. *Human Brain Mapping*. 2018;39(1):428–439. [DOI](https://doi.org/10.1002/hbm.23853). [FND-CIT-0190](../../research/citation-index.md#fnd-cit-0190). Motor-FND/dissociation associations; not causal evidence or an FCD biomarker. |
 | <a id="citation-7"></a>**[7]** | — | Charney M, Foster S, Shukla V, et al. Neurometabolic alterations in children and adolescents with functional neurological disorder. *NeuroImage: Clinical*. 2024;41:103557. [FND-CIT-0044](../../research/citation-index.md#fnd-cit-0044). [DOI](https://doi.org/10.1016/j.nicl.2023.103557). Small paediatric neurometabolic study; neither causal proof nor a diagnostic biomarker. |
 | <a id="citation-8"></a>**[8]** | — | Tolchin B, Goldstein LH, Reuber M, Stone J, Perez DL, LaFrance WC Jr, et al. Management of Functional Seizures Practice Guideline Executive Summary: Report of the AAN Guidelines Subcommittee. *Neurology*. 2026;106(1):e214466. [FND-CIT-0010](../../research/citation-index.md#fnd-cit-0010). [DOI](https://doi.org/10.1212/WNL.0000000000214466). Diagnosis-informed management and co-occurring epilepsy; not evidence of a single functional-seizure mechanism. |
-
 | <a id="citation-9"></a>**[9]** | — | Wieder L, Brown R, Thompson T, Terhune DB. Suggestibility in functional neurological disorder: a meta-analysis. *Journal of Neurology, Neurosurgery & Psychiatry*. 2021;92(2):150–157. [FND-CIT-0282](../../research/citation-index.md#fnd-cit-0282). [DOI](https://doi.org/10.1136/jnnp-2020-323706). Group responses to suggestion, not a measure of everyday decision-making. |
 | <a id="citation-10"></a>**[10]** | — | Edwards MJ, Koens LH, Liepert J, Nonnekes J, Schwingenschuh P, van de Stouwe AMM, Morgante F. Clinical neurophysiology of functional motor disorders: IFCN Handbook Chapter. *Clinical Neurophysiology Practice*. 2024;9:69–77. [FND-CIT-0022](../../research/citation-index.md#fnd-cit-0022). [DOI](https://doi.org/10.1016/j.cnp.2023.12.006). Entrainment and its clinical interpretation. |
-| <a id="citation-11"></a>**[11]** | — | Pellicciari R, Superbo M, Gigante AF, Livrea P, Defazio G. Disease modeling in functional movement disorders. *Parkinsonism & Related Disorders*. 2014;20(11):1287–1289. FND-CIT-0283. Small case-control study of exposure to similar symptoms; association rather than proof of causation. |
-
+| <a id="citation-11"></a>**[11]** | — | Pellicciari R, Superbo M, Gigante AF, Livrea P, Defazio G. Disease modeling in functional movement disorders. *Parkinsonism & Related Disorders*. 2014;20(11):1287–1289. [FND-CIT-0283](../../research/citation-index.md#fnd-cit-0283). [PubMed](https://pubmed.ncbi.nlm.nih.gov/25262533/). Small case-control study of exposure to similar symptoms; association rather than proof of causation. |
 | <a id="citation-12"></a>**[12]** | Figure 1 | Public community post, “FND Head Jerking.” Reddit, r/FND, October 30, 2023. [Original post](https://www.reddit.com/r/FND/comments/17jx51h/fnd_head_jerking/). [FND-CIT-0284](../../research/citation-index.md#fnd-cit-0284). Quotation verified October 20, 2026; individual lived experience, not treatment evidence. |
 
 This page still needs review by people with FND, supporters, clinicians and researchers, especially to ensure that proposed models remain clearly separate from diagnostic evidence.
 
-*Person and supporter sections human authored, including author-directed suggestibility material: October 20, 2026 · Evidence and editorial audits completed: October 20, 2026 · Clinician section human review and clinical review pending*
+*Person and supporter sections human authored, including author-directed suggestibility material: October 20, 2026 · Prior evidence and editorial audits completed: October 20, 2026 · Targeted editorial and evidence review of revised Person and Supporter sections: December 17, 2026 · Human authorship of all three sections confirmed and Audit 2 completed December 18, 2026 · Independent clinical review pending*

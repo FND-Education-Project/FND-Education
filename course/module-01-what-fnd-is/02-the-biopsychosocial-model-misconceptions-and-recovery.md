@@ -26,19 +26,27 @@ The model can help us understand what might make life more difficult and what co
 
 ### What is the biopsychosocial model?
 
-FND is a neurological disorder that can be better understood and managed by considering different parts of our lives.
+Now there's a word that takes some effort just to pronounce!
 
-When we talk about the *biopsychosocial model*, we're talking about how different parts of our lives and health may affect our symptoms and everyday abilities.
+Despite its complicated name, the idea behind it is quite simple. Different parts of your life can affect your health, and your health can affect different parts of your life.
 
-The word looks complicated, but let's break it down.
+Let's break the word down.
 
-- **The *bio* part means biology:** Your brain, nervous system and physical health. This includes other illnesses, pain, sleep, injuries and medications. It also includes what we learned in Lesson 1 about how the brain and body communicate.
+> **Biological:** Your brain, nervous system and physical health. This includes things like sleep, pain, illness and injuries.
 
-- **The *psycho* part means psychological:** Our thoughts, emotions, attention, expectations, learning and ways of coping. Stress or past experiences can matter for some people, but they do not affect everyone in the same way.
+> **Psychological:** Your thoughts, feelings, attention, expectations and the things you've learned through experience.
 
-- **The *social* part means the world around us:** Our family, friendships, culture, relationships, living conditions, financial situation and access to healthcare. Support from other people is also part of this picture. (*citations* [1](#citation-1), [3](#citation-3))
+> **Social:** The world around you, including your relationships, home, school, work and access to healthcare.
 
+These three parts of your life don't exist separately from one another.
 
+For example, being in pain can make it difficult to sleep. Being tired the following morning might make it difficult to concentrate at school or work. Having trouble keeping up might then become something you worry about.
+
+Each difficulty can affect another.
+
+Understanding these relationships can help us work out what might make life a little easier.
+
+**It doesn't necessarily tell us why your FND began.** (*citations* [1](#citation-1), [3](#citation-3))
 
 ### How these parts of life can affect symptoms
 
@@ -70,9 +78,9 @@ Notice that these influences come from different parts of their life.
 
 **We can sometimes make a difficult situation more manageable without knowing why the FND began.**
 
-FND is not the same thing as a headache. It can cause substantial disability, and its symptoms and effects on quality of life vary greatly. (*citations* [5](#citation-5), [6](#citation-6))
+FND is not the same thing as a headache. It can be very disabling, and its effect on everyday life is different for each person. (*citations* [5](#citation-5), [6](#citation-6))
 
-Improvement may be possible in symptoms, daily activities or quality of life, even when difficulties remain. (*citation* [4](#citation-4))
+Your symptoms, ability to do everyday activities or enjoyment of life may improve, even when some difficulties remain. (*citation* [4](#citation-4))
 
 ### What the model does not mean
 
@@ -80,7 +88,7 @@ There's an important distinction here. **The biopsychosocial model cannot tell u
 
 For example, a person with FND might also experience [anxiety, depression or difficulties related to past trauma](../../reference/biopsychosocial-experiences/02-mental-health-stigma-and-being-believed.md). These problems can affect their wellbeing and deserve appropriate care, but their presence does not mean they caused the neurological disorder.
 
-Being referred for psychological therapy can sometimes leave people wondering whether their doctor believes their FND is a psychological illness.
+If your doctor suggests psychological therapy, you might wonder whether they believe your FND is a psychological illness.
 
 **A recommendation for therapy does not, by itself, mean the doctor has identified a psychological cause.**
 
@@ -98,13 +106,13 @@ Treatments can be worthwhile because they improve someone's life, even when the 
 
 ### What can the biopsychosocial model help us understand?
 
-When a clinician asks about your sleep, stress, relationships or living conditions, you might wonder why these things matter to a neurological disorder.
+When a doctor or therapist asks about your sleep, stress, relationships or living conditions, you might wonder why these things matter to a neurological disorder.
 
 The reason is that understanding your everyday circumstances may help them find ways to improve your care.
 
 It's helpful to distinguish three questions:
 
-1. **How do clinicians know I have FND?** They use your medical history, symptoms and recognizable clinical findings that support the diagnosis. The biopsychosocial model is not a diagnostic test. (*citation* [5](#citation-5))
+1. **How do doctors know I have FND?** They consider your medical history, symptoms and signs they find during an examination that help them recognize FND. The biopsychosocial model is not a diagnostic test. (*citation* [5](#citation-5))
 
 2. **Why did my FND begin?** We may know what happened around the time symptoms started, but that doesn't necessarily tell us what caused them. The biopsychosocial model cannot establish that cause.
 
@@ -196,69 +204,87 @@ Choose a crossword edition below, or select the preview to browse the collection
 ## For Family, Friends, and Other Supporters
 {: #for-family-friends-and-other-supporters .shareable }
 
-The biopsychosocial model offers a useful way to think about how you can help someone living with FND.
+### Looking at the bigger picture
 
-You are already part of their **social environment**, and your support can make a meaningful difference.
+Sometimes the things we do that make the greatest difference to someone's life have very little to do with treating their FND.
 
-Think about the three areas we discussed earlier.
+Imagine that your friend has a medical appointment early tomorrow morning.
 
-### Helping with physical needs
+She has been sleeping poorly because of pain. Getting to the appointment involves taking two buses, and she's worried about whether she'll manage the journey.
 
-You might help someone attend medical appointments, obtain suitable equipment, arrange transportation or make their home easier to navigate.
+You offer her a ride.
 
-You may also help them access rehabilitation, medical care and other services.
+Something rather interesting has just happened. You've made the journey easier, given her one less thing to worry about and perhaps allowed her a little more time to rest.
 
-These are practical ways of supporting someone's health, even when symptoms remain.
+You haven't treated her neurological disorder.
 
-### Helping with emotional wellbeing
+Yet you've made it easier for her to receive medical care.
 
-Living with an unpredictable neurological disorder can be frustrating, frightening and exhausting.
+That's one of the ways the biopsychosocial model can help us understand the value of being a supporter.
 
-Listening, respecting the person's feelings and encouraging activities they value can make life more manageable.
+### When psychological therapy is suggested
 
-Some people with FND may also benefit from psychological therapy, particularly when they want help with anxiety, trauma, depression, adjustment or other difficulties.
+At some point, the person you support may be offered psychological therapy.
 
-However, **psychological treatment should not be assumed necessary for every person with FND.**
+You might wonder how a psychologist could help someone with a neurological disorder.
 
-Some therapists have limited experience with FND, and older explanations of the disorder may still influence the care they offer.
+Well, consider how much worrying you might do if you couldn't predict when your legs would give way or when you might have a seizure.
 
-Rather than pushing someone into therapy, help them find an appropriate professional when they are interested and ready. (*citations* [4](#citation-4), [5](#citation-5))
+Perhaps you've noticed that your friend no longer enjoys going out because of those concerns.
 
-One person's lived experience illustrates why this matters:
+Working with a psychologist might help her address some of those difficulties. That doesn't mean her worries caused her FND.
+
+It's also worth remembering that not everyone with FND needs or wants psychological therapy. Finding the right professional and choosing the right time can make a difference. (*citations* [4](#citation-4), [5](#citation-5))
+
+One person with FND shared this experience:
 
 > For the first few years, it was too triggering for me to attempt therapy but later, when I was ready, it proved helpful to work with some of my past traumas. The biggest thing I got from therapy was a better attitude towards my symptoms.
 
+*Figure 1. Project author’s experience.* (*citation* [10](#citation-10))
+
 — *Lived experience*
 
-### Helping with everyday life
+Something that was too difficult at one stage of this person's life became valuable at another.
 
-Your support might include assistance with household tasks, personal care, school, employment, relationships, finances or simply providing companionship.
+That's worth keeping in mind when supporting someone through their treatment choices.
 
-It's important to recognize that **making someone's life better does not always mean making their symptoms disappear.**
+### Recognizing the difference you're making
 
-Sometimes the most valuable help is something that improves comfort, safety, independence or dignity.
+It can be disappointing when you've put considerable effort into helping someone and their symptoms aren't improving.
 
-Another lived experience makes this distinction:
+Perhaps you've helped make their home more comfortable, accompanied them to appointments or taken on some of their household responsibilities.
+
+You might wonder whether any of it is really helping.
+
+Consider this experience from someone living with FND:
 
 > I also found it unhelpful when my support person's optimism was misplaced; all the many positive things they were doing for me made my life more comfortable, easier to adapt to, and made me feel safe. But, no matter what they did, FND was not going to go away. Our life had permanently changed.
 
+*Figure 2. Project author’s experience.* (*citation* [10](#citation-10))
+
 — *Lived experience*
 
-*(This describes one person's experience, not a prediction that another person's FND cannot improve or enter remission.)*
+What strikes me about this person's words is just how much their supporter had actually achieved.
 
-### Supporting the person's choices
+They had improved their comfort, helped them adapt and made them feel safe.
 
-You cannot control another person's FND symptoms, and they may not be able to identify what causes a particular flare.
+Those are considerable achievements in the life of someone living with a disabling condition.
 
-You can, however, ask what help they would find useful.
+Although everyone's prospects for recovery are different, the value of your support doesn't depend on whether the person recovers.
 
-Respect their privacy and their choices about treatment, relationships and daily activities.
+Encouragement can be valuable without creating [pressure to recover on a particular timetable](../../reference/biopsychosocial-experiences/06-recovery-pressure-self-blame-and-feeling-like-you-are-failing.md#for-family-friends-and-other-supporters).
 
-Encouragement can be valuable, especially when someone is grieving changes to their health or independence. But encouragement works best when it does not create [pressure to recover on a particular timetable](../../reference/biopsychosocial-experiences/06-recovery-pressure-self-blame-and-feeling-like-you-are-failing.md#for-family-friends-and-other-supporters).
+### Learning to see the whole person
+
+As we learn about FND, it's easy to become so focused on the symptoms that we overlook everything else happening in someone's life.
+
+Your friend might have financial worries, miss spending time with other people or simply be frustrated that so much of her conversation revolves around her health.
+
+Sometimes what she needs most from you is an ordinary afternoon together.
+
+The biopsychosocial model helps remind us that the person we're supporting is so much more than their neurological disorder.
 
 New or substantially changed symptoms also deserve appropriate medical attention rather than automatically being assumed to be FND.
-
-**Your care and support have value in their own right, even when the person's symptoms do not improve.**
 
 ---
 
@@ -363,6 +389,8 @@ One lived experience illustrates this concern:
 >
 > I had previously experienced genuine bowel and bladder problems from a T6–7 disc herniation, so the new symptoms could not simply be dismissed as FND. My experience shows why new symptoms must be investigated, but also why imaging should be interpreted alongside the clinical examination before deciding on treatment.
 
+*Figure 3. Project author’s experience.* (*citation* [10](#citation-10))
+
 — *Lived experience*
 
 *(This account illustrates the importance of correlating symptoms, examination findings and imaging. It does not establish the diagnosis of another patient with similar symptoms.)*
@@ -400,7 +428,7 @@ Our [Reference Library](../../reference/README.md) provides symptom-specific mat
 ## Research and Sources
 {: #research-and-sources .shareable }
 
-*Evidence and readability review: October 12, 2026. This remains a working draft.*
+*Evidence and readability review: October 12, 2026 · Targeted editorial and evidence review of refreshed Person and Supporter sections: December 17, 2026 · Working draft; clinical review pending.*
 
 The research discussed here supports a whole-person approach to care while recognizing that the causes and mechanisms of FND remain incompletely understood.
 
@@ -416,14 +444,15 @@ Clinical reviews, patient surveys, systematic reviews and personal experiences p
 
 ### Citation table
 
-| Citation | Source | Supports on this page |
-|---|---|---|
-| <a id="citation-1"></a>**[1]** | Hallett M, Aybek S, Dworetzky BA, McWhirter L, Staab JP, Stone J. Functional neurological disorder: new subtypes and shared mechanisms. *The Lancet Neurology*. 2022;21(6):537–550. [FND-CIT-0003](../../research/citation-index.md#fnd-cit-0003). [DOI](https://doi.org/10.1016/S1474-4422(21)00422-1). | Clinical review: varied presentations, psychological stress not required, and individualized care. |
-| <a id="citation-2"></a>**[2]** | Espay AJ, Aybek S, Carson A, et al. Current concepts in diagnosis and treatment of functional neurological disorders. *JAMA Neurology*. 2018;75(9):1132–1141. [FND-CIT-0002](../../research/citation-index.md#fnd-cit-0002). [DOI](https://doi.org/10.1001/jamaneurol.2018.1264). | Clinical review: positive diagnosis, causally neutral diagnostic criteria and coexisting conditions. |
-| <a id="citation-3"></a>**[3]** | Pick S, Goldstein LH, Perez DL, Nicholson TR. Emotional processing in functional neurological disorder: a review, biopsychosocial model and research agenda. *Journal of Neurology, Neurosurgery & Psychiatry*. 2019;90(6):704–711. [FND-CIT-0005](../../research/citation-index.md#fnd-cit-0005). [DOI](https://doi.org/10.1136/jnnp-2018-319201). | Review and proposed model: interactions between emotional, environmental and brain processes; not a universal cause. |
-| <a id="citation-4"></a>**[4]** | Dworetzky BA, Baslet G. Functional neurological disorder: Practical management. *Neurotherapeutics*. 2025;22(4):e00612. [FND-CIT-0013](../../research/citation-index.md#fnd-cit-0013). [DOI](https://doi.org/10.1016/j.neurot.2025.e00612). | Clinical review: selecting treatments, multidisciplinary care and shared decisions. |
-| <a id="citation-5"></a>**[5]** | Bennett K, Diamond C, Hoeritzauer I, Gardiner P, McWhirter L, Carson A, Stone J. A practical review of functional neurological disorder (FND) for the general physician. *Clinical Medicine*. 2021;21(1):28–36. [FND-CIT-0001](../../research/citation-index.md#fnd-cit-0001). [DOI](https://doi.org/10.7861/clinmed.2020-0987). | Clinical review: diagnosis, psychological and physical treatment, follow-up and avoiding diagnostic overshadowing. |
-| <a id="citation-6"></a>**[6]** | Butler M, Shipston-Sharman O, Seynaeve M, et al. International online survey of 1048 individuals with functional neurological disorder. *European Journal of Neurology*. 2021;28(11):3591–3602. [FND-CIT-0014](../../research/citation-index.md#fnd-cit-0014). [DOI](https://doi.org/10.1111/ene.15018). | Online survey: associated symptoms and respondents’ views; self-report does not establish causation or population prevalence. |
-| <a id="citation-7"></a>**[7]** | Steinruecke M, Mason I, Keen M, McWhirter L, Carson AJ, Stone J, Hoeritzauer I. Pain and functional neurological disorder: a systematic review and meta-analysis. *Journal of Neurology, Neurosurgery & Psychiatry*. 2024;95(9):874–885. [FND-CIT-0015](../../research/citation-index.md#fnd-cit-0015). [DOI](https://doi.org/10.1136/jnnp-2023-332810). | Systematic review and meta-analysis: pain and pain-related conditions alongside FND. |
-| <a id="citation-8"></a>**[8]** | Rutten S, Bradley-Westguard A, Nicholson TR, Pick S. Outcome measurement in functional neurological disorder: a qualitative study on the views of patients, caregivers and healthcare professionals. *Journal of Neurology*. 2025;272:189. [FND-CIT-0012](../../research/citation-index.md#fnd-cit-0012). [DOI](https://doi.org/10.1007/s00415-025-12912-9). | Qualitative study: patient, caregiver and clinician priorities beyond symptom counts; not a treatment-effect study. |
-| <a id="citation-9"></a>**[9]** | Sekine ER, Kanaan RA, McMillan J, Oxford S, Iles RA. Biopsychosocial prognostic indicators in Functional Neurological Disorder: a systematic review. *Journal of Psychosomatic Research*. 2025;195:112201. [FND-CIT-0017](../../research/citation-index.md#fnd-cit-0017). [DOI](https://doi.org/10.1016/j.jpsychores.2025.112201). | Systematic review: prognostic associations and the distinction between seizure frequency and participation. |
+| Citation | Figure | Source | Supports on this page |
+|---|---|---|---|
+| <a id="citation-1"></a>**[1]** | — | Hallett M, Aybek S, Dworetzky BA, McWhirter L, Staab JP, Stone J. Functional neurological disorder: new subtypes and shared mechanisms. *The Lancet Neurology*. 2022;21(6):537–550. [FND-CIT-0003](../../research/citation-index.md#fnd-cit-0003). [DOI](https://doi.org/10.1016/S1474-4422(21)00422-1). | Clinical review: varied presentations, psychological stress not required, and individualized care. |
+| <a id="citation-2"></a>**[2]** | — | Espay AJ, Aybek S, Carson A, et al. Current concepts in diagnosis and treatment of functional neurological disorders. *JAMA Neurology*. 2018;75(9):1132–1141. [FND-CIT-0002](../../research/citation-index.md#fnd-cit-0002). [DOI](https://doi.org/10.1001/jamaneurol.2018.1264). | Clinical review: positive diagnosis, causally neutral diagnostic criteria and coexisting conditions. |
+| <a id="citation-3"></a>**[3]** | — | Pick S, Goldstein LH, Perez DL, Nicholson TR. Emotional processing in functional neurological disorder: a review, biopsychosocial model and research agenda. *Journal of Neurology, Neurosurgery & Psychiatry*. 2019;90(6):704–711. [FND-CIT-0005](../../research/citation-index.md#fnd-cit-0005). [DOI](https://doi.org/10.1136/jnnp-2018-319201). | Review and proposed model: interactions between emotional, environmental and brain processes; not a universal cause. |
+| <a id="citation-4"></a>**[4]** | — | Dworetzky BA, Baslet G. Functional neurological disorder: Practical management. *Neurotherapeutics*. 2025;22(4):e00612. [FND-CIT-0013](../../research/citation-index.md#fnd-cit-0013). [DOI](https://doi.org/10.1016/j.neurot.2025.e00612). | Clinical review: selecting treatments, multidisciplinary care and shared decisions. |
+| <a id="citation-5"></a>**[5]** | — | Bennett K, Diamond C, Hoeritzauer I, Gardiner P, McWhirter L, Carson A, Stone J. A practical review of functional neurological disorder (FND) for the general physician. *Clinical Medicine*. 2021;21(1):28–36. [FND-CIT-0001](../../research/citation-index.md#fnd-cit-0001). [DOI](https://doi.org/10.7861/clinmed.2020-0987). | Clinical review: diagnosis, psychological and physical treatment, follow-up and avoiding diagnostic overshadowing. |
+| <a id="citation-6"></a>**[6]** | — | Butler M, Shipston-Sharman O, Seynaeve M, et al. International online survey of 1048 individuals with functional neurological disorder. *European Journal of Neurology*. 2021;28(11):3591–3602. [FND-CIT-0014](../../research/citation-index.md#fnd-cit-0014). [DOI](https://doi.org/10.1111/ene.15018). | Online survey: associated symptoms and respondents’ views; self-report does not establish causation or population prevalence. |
+| <a id="citation-7"></a>**[7]** | — | Steinruecke M, Mason I, Keen M, McWhirter L, Carson AJ, Stone J, Hoeritzauer I. Pain and functional neurological disorder: a systematic review and meta-analysis. *Journal of Neurology, Neurosurgery & Psychiatry*. 2024;95(9):874–885. [FND-CIT-0015](../../research/citation-index.md#fnd-cit-0015). [DOI](https://doi.org/10.1136/jnnp-2023-332810). | Systematic review and meta-analysis: pain and pain-related conditions alongside FND. |
+| <a id="citation-8"></a>**[8]** | — | Rutten S, Bradley-Westguard A, Nicholson TR, Pick S. Outcome measurement in functional neurological disorder: a qualitative study on the views of patients, caregivers and healthcare professionals. *Journal of Neurology*. 2025;272:189. [FND-CIT-0012](../../research/citation-index.md#fnd-cit-0012). [DOI](https://doi.org/10.1007/s00415-025-12912-9). | Qualitative study: patient, caregiver and clinician priorities beyond symptom counts; not a treatment-effect study. |
+| <a id="citation-9"></a>**[9]** | — | Sekine ER, Kanaan RA, McMillan J, Oxford S, Iles RA. Biopsychosocial prognostic indicators in Functional Neurological Disorder: a systematic review. *Journal of Psychosomatic Research*. 2025;195:112201. [FND-CIT-0017](../../research/citation-index.md#fnd-cit-0017). [DOI](https://doi.org/10.1016/j.jpsychores.2025.112201). | Systematic review: prognostic associations and the distinction between seizure frequency and participation. |
+| <a id="citation-10"></a>**[10]** | Figures 1–3 | Project author. Module 1 lived experiences, October 2026. [FND-CIT-0363](../../research/citation-index.md#fnd-cit-0363). | Individual experience only. |
