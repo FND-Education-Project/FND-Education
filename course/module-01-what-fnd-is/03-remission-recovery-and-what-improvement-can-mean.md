@@ -40,7 +40,7 @@ It's a perfectly understandable question.
 
 Some people with FND improve considerably. Some experience years without symptoms, while others continue to live with symptoms and may need considerable support.
 
-There is currently no known cure for FND. (*citations* [1](#citation-1), [5](#citation-5), [6](#citation-6))
+There is currently no known cure for FND. (*citation* [9](#citation-9))
 
 As we explore the different ways people can get better, there are a few words worth understanding.
 
@@ -100,6 +100,8 @@ There's another way we use the word *recovery*.
 For instance, I might say:
 
 > "After a functional seizure, I need a few days to recover."
+
+*Figure 1. Author’s example, adapted from their account.* (*citation* [8](#citation-8))
 
 — *Lived experience*
 
@@ -330,6 +332,8 @@ For example, a psychologist reviewing my case on behalf of an insurer wrote:
 
 > "The longer conversion symptoms are present, the worse the prognosis."
 
+*Figure 2. Insurer review as quoted by the project author.* (*citation* [8](#citation-8))
+
 A later neuropsychiatric assessment also linked concerns about my prognosis to the duration of symptoms and a history of trauma.
 
 — *Lived experience*
@@ -400,30 +404,32 @@ Gelauff and colleagues reviewed outcomes in functional motor symptoms. The studi
 
 > "Reported symptom outcome was highly variable."
 
-*Figure 1.* Gelauff et al., 2014, abstract, Results. [1](#citation-1)
+*Figure 3.* Gelauff et al., 2014, abstract, Results. [1](#citation-1)
 
 Nicholson and colleagues discuss flexible goal setting in occupational therapy. This is consensus guidance about a possible course of symptoms, not a measured rate or duration of remission.
 
 > "recovery often follows a pattern of symptom remission and exacerbation."
 
-*Figure 2.* Nicholson et al., 2020, supplementary long version, p. 3, goal-setting discussion. [2](#citation-2)
+*Figure 4.* Nicholson et al., 2020, supplementary long version, p. 3, goal-setting discussion. [2](#citation-2)
 
 Rutten and colleagues interviewed patients, caregivers and healthcare professionals about outcome measurement. Here, "all" refers to the participants in that qualitative study, not everyone with FND.
 
 > "all believed that the patient's subjective experience should be central."
 
-*Figure 3.* Rutten et al., 2025, abstract, Results. [3](#citation-3)
+*Figure 5.* Rutten et al., 2025, Results. [3](#citation-3)
 
 ### Citation table
 
 | Citation | Source | Figure | Supports / limits |
 |---|---|---|---|
-| <a id="citation-1"></a>**[1]** | Gelauff J, Stone J, Edwards M, Carson A. The prognosis of functional (psychogenic) motor symptoms: a systematic review. *Journal of Neurology, Neurosurgery & Psychiatry*. 2014;85(2):220–226. [FND-CIT-0007](../../research/citation-index.md#fnd-cit-0007). [DOI](https://doi.org/10.1136/jnnp-2013-305321). | Figure 1 | Systematic review of motor-symptom prognosis; variable group outcomes, not individual predictions. |
-| <a id="citation-2"></a>**[2]** | Nicholson C, Edwards MJ, Carson AJ, et al. Occupational therapy consensus recommendations for functional neurological disorder. *Journal of Neurology, Neurosurgery & Psychiatry*. 2020;91(10):1037–1045. [FND-CIT-0011](../../research/citation-index.md#fnd-cit-0011). [DOI](https://doi.org/10.1136/jnnp-2019-322281). | Figure 2 | Occupational therapy consensus: flexible goals, equipment and continuing support. Quote from the [supplementary long version](https://neurosymptoms.org/wp-content/uploads/2020/12/jnnp-2019-322281-inline-supplementary-material-1.pdf), p. 3; equipment discussion p. 5. |
-| <a id="citation-3"></a>**[3]** | Rutten S, Bradley-Westguard A, Nicholson TR, Pick S. Outcome measurement in functional neurological disorder: a qualitative study on the views of patients, caregivers and healthcare professionals. *Journal of Neurology*. 2025;272:189. [FND-CIT-0012](../../research/citation-index.md#fnd-cit-0012). [DOI](https://doi.org/10.1007/s00415-025-12912-9). | Figure 3 | Qualitative stakeholder views on meaningful outcomes; not treatment efficacy. |
+| <a id="citation-1"></a>**[1]** | Gelauff J, Stone J, Edwards M, Carson A. The prognosis of functional (psychogenic) motor symptoms: a systematic review. *Journal of Neurology, Neurosurgery & Psychiatry*. 2014;85(2):220–226. [FND-CIT-0007](../../research/citation-index.md#fnd-cit-0007). [DOI](https://doi.org/10.1136/jnnp-2013-305321). | Figure 3 | Systematic review of motor-symptom prognosis; variable group outcomes, not individual predictions. |
+| <a id="citation-2"></a>**[2]** | Nicholson C, Edwards MJ, Carson AJ, et al. Occupational therapy consensus recommendations for functional neurological disorder. *Journal of Neurology, Neurosurgery & Psychiatry*. 2020;91(10):1037–1045. [FND-CIT-0011](../../research/citation-index.md#fnd-cit-0011). [DOI](https://doi.org/10.1136/jnnp-2019-322281). | Figure 4 | Occupational therapy consensus: flexible goals, equipment and continuing support. Quote from the [supplementary long version](https://neurosymptoms.org/wp-content/uploads/2020/12/jnnp-2019-322281-inline-supplementary-material-1.pdf), p. 3; equipment discussion p. 5. |
+| <a id="citation-3"></a>**[3]** | Rutten S, Bradley-Westguard A, Nicholson TR, Pick S. Outcome measurement in functional neurological disorder: a qualitative study on the views of patients, caregivers and healthcare professionals. *Journal of Neurology*. 2025;272:189. [FND-CIT-0012](../../research/citation-index.md#fnd-cit-0012). [DOI](https://doi.org/10.1007/s00415-025-12912-9). | Figure 5 | Qualitative stakeholder views on meaningful outcomes; not treatment efficacy. |
 | <a id="citation-4"></a>**[4]** | Nielsen G, Stone J, Matthews A, et al. Physiotherapy for functional motor disorders: a consensus recommendation. *Journal of Neurology, Neurosurgery & Psychiatry*. 2015;86(10):1113–1119. [FND-CIT-0028](../../research/citation-index.md#fnd-cit-0028). [DOI](https://doi.org/10.1136/jnnp-2014-309255). | — | Physiotherapy consensus on movement rehabilitation and individualized equipment decisions. |
 | <a id="citation-5"></a>**[5]** | Sekine ER, Kanaan RA, McMillan J, Oxford S, Iles RA. Biopsychosocial prognostic indicators in Functional Neurological Disorder: a systematic review. *Journal of Psychosomatic Research*. 2025;195:112201. [FND-CIT-0017](../../research/citation-index.md#fnd-cit-0017). [DOI](https://doi.org/10.1016/j.jpsychores.2025.112201). | — | Systematic review of prognostic associations; seizure-frequency change and participation are distinct outcomes. |
 | <a id="citation-6"></a>**[6]** | Thomas ST, Thomas ET, Schembri E, Lehn AC, Palmer DDG. Treatment outcomes in functional neurological disorder: a systematic review and meta-analysis exploring the influence of symptom chronicity. *BMJ Neurology Open*. 2025;7(2):e001150. [FND-CIT-0051](../../research/citation-index.md#fnd-cit-0051). [DOI](https://doi.org/10.1136/bmjno-2025-001150). | — | Treatment review and meta-analysis: chronicity and average treatment outcomes; not a personal prognosis. |
 | <a id="citation-7"></a>**[7]** | Dworetzky BA, Baslet G. Functional neurological disorder: Practical management. *Neurotherapeutics*. 2025;22(4):e00612. [FND-CIT-0013](../../research/citation-index.md#fnd-cit-0013). [DOI](https://doi.org/10.1016/j.neurot.2025.e00612). | — | Practical clinical review: coexisting conditions and reassessment of new symptoms. |
+| <a id="citation-8"></a>**[8]** | Project author. Module 1 lived experiences, October 2026. [FND-CIT-0363](../../research/citation-index.md#fnd-cit-0363). | Figures 1–2 | Individual experience only. |
+| <a id="citation-9"></a>**[9]** | Australian Institute of Health and Welfare. [Functional neurological disorder in Australia](https://www.aihw.gov.au/reports/neurological-conditions/functional-neurological-disorders). 2025. [FND-CIT-0366](../../research/citation-index.md#fnd-cit-0366). | — | Current absence of a known cure. Individual recovery remains possible. |
 
 *First-pass editorial and source review: October 13, 2026 · Targeted review of refreshed Person and Supporter sections: December 17, 2026 · Working draft; further clinical and community review is welcome.*

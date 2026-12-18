@@ -82,9 +82,13 @@ Here are two experiences shared by people with FND:
 
 > “The tremor stops when I think about my answer and speak it.”
 
+*Figure 1. Personal account.* (*citation* [9](#citation-9))
+
 — *Lived experience:* a community member describing an attention-shifting cue suggested by a physiotherapist. [Read the public source](https://www.reddit.com/r/FND/comments/1nzuyuz/comment/ni918wf/).
 
 > “She handed me a rainbow coloured dodgeball and asked me to rotate it ... And the tremors stopped.”
+
+*Figure 2. Personal account.* (*citation* [10](#citation-10))
 
 — *Lived experience:* a community member describing a task tried with a physiotherapist. The author reports that the tremor returned when the rotation stopped. [Read the public source](https://www.reddit.com/r/FND/comments/1pslgkk/there_is_a_light_at_the_end_of_the_tunnel/).
 
@@ -270,7 +274,7 @@ And remember, new or substantially changed symptoms still deserve medical attent
 
 > “The diagnosis of FND should rest on clear positive evidence”
 
-*Figure 1.* Short excerpt from Bennett et al., 2021, abstract. The sentence continues by referring to examination signs or seizure characteristics. (*citation* [1](#citation-1))
+*Figure 3.* Short excerpt from Bennett et al., 2021, abstract. The sentence continues by referring to examination signs or seizure characteristics. (*citation* [1](#citation-1))
 
 ### Help the patient understand the sign
 
@@ -346,7 +350,7 @@ Bennett and Espay are clinical reviews that support an inclusionary, positive di
 
 | Citation | Figure | Full citation | Supports |
 |---|---|---|---|
-| <a id="citation-1"></a>**[1]** | Figure 1 | Bennett K, Diamond C, Hoeritzauer I, Gardiner P, McWhirter L, Carson A, Stone J. A practical review of functional neurological disorder (FND) for the general physician. *Clinical Medicine*. 2021;21(1):28–36. [FND-CIT-0001](../../research/citation-index.md#fnd-cit-0001). [https://doi.org/10.7861/clinmed.2020-0987](https://doi.org/10.7861/clinmed.2020-0987) | Positive diagnosis, explanation, coexistence and reassessment. |
+| <a id="citation-1"></a>**[1]** | Figure 3 | Bennett K, Diamond C, Hoeritzauer I, Gardiner P, McWhirter L, Carson A, Stone J. A practical review of functional neurological disorder (FND) for the general physician. *Clinical Medicine*. 2021;21(1):28–36. [FND-CIT-0001](../../research/citation-index.md#fnd-cit-0001). [https://doi.org/10.7861/clinmed.2020-0987](https://doi.org/10.7861/clinmed.2020-0987) | Positive diagnosis, explanation, coexistence and reassessment. |
 | <a id="citation-2"></a>**[2]** | — | Espay AJ, Aybek S, Carson A, et al. Current concepts in diagnosis and treatment of functional neurological disorders. *JAMA Neurology*. 2018;75(9):1132–1141. [FND-CIT-0002](../../research/citation-index.md#fnd-cit-0002). [https://doi.org/10.1001/jamaneurol.2018.1264](https://doi.org/10.1001/jamaneurol.2018.1264) | Phenotype-appropriate diagnosis and interpretation; historical diagnostic changes. |
 | <a id="citation-3"></a>**[3]** | — | Hallett M, Aybek S, Dworetzky BA, McWhirter L, Staab JP, Stone J. Functional neurological disorder: new subtypes and shared mechanisms. *The Lancet Neurology*. 2022;21(6):537–550. [FND-CIT-0003](../../research/citation-index.md#fnd-cit-0003). [https://doi.org/10.1016/S1474-4422(21)00422-1](https://doi.org/10.1016/S1474-4422(21)00422-1) | Genuinely experienced symptoms, variability and developing mechanisms. |
 | <a id="citation-4"></a>**[4]** | — | Dolbow J, El-Azzouni S, Zhang Y, Geiger C. A practical guide to assessing functional motor weakness: a review of validated techniques. *Journal of Neurology*. 2025;272(6):427. [DOI](https://doi.org/10.1007/s00415-025-13139-4). [PMID: 40423819](https://pubmed.ncbi.nlm.nih.gov/40423819/). [FND-CIT-0183](../../research/citation-index.md#fnd-cit-0183). | Hoover’s sign technique, suitability and confounders. |
@@ -354,6 +358,8 @@ Bennett and Espay are clinical reviews that support an inclusionary, positive di
 | <a id="citation-6"></a>**[6]** | — | Nielsen G, Stone J, Matthews A, et al. Physiotherapy for functional motor disorders: a consensus recommendation. *Journal of Neurology, Neurosurgery & Psychiatry*. 2015;86(10):1113–1119. [https://doi.org/10.1136/jnnp-2014-309255](https://doi.org/10.1136/jnnp-2014-309255) [FND-CIT-0028](../../research/citation-index.md#fnd-cit-0028). | Physiotherapy consensus: explanation and individualized motor retraining. |
 | <a id="citation-7"></a>**[7]** | — | Ball HA, McWhirter L, Ballard C, et al. Functional cognitive disorder: dementia’s blind spot. *Brain*. 2020;143(10):2895–2903. [FND-CIT-0071](../../research/citation-index.md#fnd-cit-0071). [DOI](https://doi.org/10.1093/brain/awaa224). | Positive FCD formulation, internal inconsistency and consideration of alternative explanations. |
 | <a id="citation-8"></a>**[8]** | — | Malaty IA, Anderson S, Bennett SM, et al. Diagnosis and management of functional tic-like phenomena. *Journal of Clinical Medicine*. 2022;11(21):6470. [FND-CIT-0110](../../research/citation-index.md#fnd-cit-0110). [DOI](https://doi.org/10.3390/jcm11216470). | History and overall clinical pattern in tic assessment; attention-related changes can occur in functional and primary tic disorders. |
+| <a id="citation-9"></a>**[9]** | Figure 1 | [First-person account of a speaking task during physiotherapy](https://www.reddit.com/r/FND/comments/1nzuyuz/comment/ni918wf/). [FND-CIT-0310](../../research/citation-index.md#fnd-cit-0310). | Individual experience only. |
+| <a id="citation-10"></a>**[10]** | Figure 2 | [First-person account of a ball task during physiotherapy](https://www.reddit.com/r/FND/comments/1pslgkk/there_is_a_light_at_the_end_of_the_tunnel/). [FND-CIT-0337](../../research/citation-index.md#fnd-cit-0337). | Individual experience only. |
 
 This page still needs review by people with FND, supporters and clinicians, including a clinician experienced in neurological diagnosis.
 

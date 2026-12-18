@@ -50,6 +50,30 @@ process.on('exit', () => server.kill());
         await page.screenshot({path:output+'/reflections-'+width+'-'+path.split('/').filter(Boolean).join('-')+'.png'});
       }
 
+      // Check the refreshed Person illustrations and catch citations split out of tables.
+      const artwork = {'/course/m1/1/':2, '/course/m1/2/':1, '/course/m1/3/':1,
+        '/course/m2/1/':1, '/course/m3/1/':2, '/course/m3/2/':1};
+      if (artwork[path]) {
+        const figures = page.locator('figure');
+        if (await figures.count() !== artwork[path]) throw new Error('Missing illustration on '+path);
+        const valid = await page.evaluate(() => {
+          const person = document.querySelector('#for-the-person-with-fnd');
+          const supporter = document.querySelector('#for-family-friends-and-other-supporters');
+          const ids = [...document.querySelectorAll('[id^="citation-"]')];
+          return ids.length > 0 && ids.every((el,i) => el.closest('td') && el.id === 'citation-'+(i+1)) &&
+            [...document.querySelectorAll('a[href^="#citation-"]')].every(a => document.getElementById(a.hash.slice(1))) &&
+            [...document.querySelectorAll('figure')].every(f =>
+              (person.compareDocumentPosition(f) & Node.DOCUMENT_POSITION_FOLLOWING) &&
+              (f.compareDocumentPosition(supporter) & Node.DOCUMENT_POSITION_FOLLOWING) &&
+              f.querySelector('figcaption')?.textContent.trim() && f.querySelector('img')?.alt.trim());
+        });
+        if (!valid) throw new Error('Person figures or citation rows failed on '+path);
+        for (const [index, figure] of (await figures.all()).entries()) {
+          await figure.scrollIntoViewIfNeeded();
+          await figure.locator('img').evaluate(img => img.decode());
+          await figure.screenshot({path:output+'/early-'+width+'-'+path.split('/').slice(2,4).join('-')+'-'+index+'.png'});
+        }
+      }
       // Audit reviewed Modules 6, 7, 8, 9 and 10 lessons at both widths using built HTML.
       // Local anchors and PDF affordances must survive Markdown conversion.
       if(/^\/course\/m(?:[6789]|10|11|12)\/\d+\/$/.test(path)) {
@@ -79,12 +103,12 @@ process.on('exit', () => server.kill());
       }
     }
   }
-  // Verify all Modules 7–11 puzzle selector, preview and download against the
+  // Verify Modules 1–3 and 7–12 puzzle selector, preview and download against the
   // built artifact. This catches catalog errors that a lesson-only check misses.
   const catalog = JSON.parse(fs.readFileSync('_site/assets/puzzles/catalog.json', 'utf8'));
-  const modulePuzzles = catalog.items.filter(item => [7, 8, 9, 10, 11, 12].includes(item.module));
+  const modulePuzzles = catalog.items.filter(item => [1, 2, 3, 7, 8, 9, 10, 11, 12].includes(item.module));
   // Assert each reviewed collection separately so missing entries cannot cancel out.
-  for (const [module, count] of [[7, 13], [8, 7], [9, 7], [10, 7], [11, 7], [12, 7]]) {
+  for (const [module, count] of [[1, 9], [2, 5], [3, 7], [7, 13], [8, 7], [9, 7], [10, 7], [11, 7], [12, 7]]) {
     if (modulePuzzles.filter(item => item.module === module).length !== count) {
       throw new Error('Unexpected puzzle count for Module '+module);
     }
@@ -121,7 +145,7 @@ process.on('exit', () => server.kill());
       }
       reports.push({path:url,width,...detail});
       // Capture representative beginning/end selections for visual review.
-      if(item.id==='lesson-18'||item.id==='lesson-23'||[8,9,10,11,12].includes(item.module)) {
+      if(item.id==='lesson-3'||item.id==='lesson-18'||item.id==='lesson-23'||[8,9,10,11,12].includes(item.module)) {
         await page.screenshot({path:output+'/puzzle-'+width+'-'+item.collection+'-'+item.id+'.png',fullPage:true});
       }
     }

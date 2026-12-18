@@ -327,7 +327,9 @@ These findings are important research developments, but they do not yet establis
 
 FND has a heterogeneous onset. Symptoms may emerge during or after physical illness, injury, medical events or psychological stress, while some patients identify no preceding event. A history of psychological trauma, an identifiable stressor or a psychiatric disorder is not required. An event preceding symptom onset should not automatically be interpreted as its cause.
 
-> “Psychological stressors are important risk factors but are neither necessary nor sufficient for the diagnosis.” — Stone, Burton and Carson, 2020. (*citation* [4](#citation-4))
+> “Psychological stressors are important risk factors but are neither necessary nor sufficient for the diagnosis.”
+
+*Figure 1. Stone, Burton and Carson, 2020.* (*citation* [4](#citation-4))
 
 Four useful research starting points illustrate the evidence and its boundaries:
 
@@ -404,14 +406,14 @@ The sources below support this introductory account. Studies of proposed mechani
 
 ### Citation table
 
-| Citation | Source |
-|---|---|
-| <a id="citation-1"></a>**[1]** | Bennett K, Diamond C, Hoeritzauer I, Gardiner P, McWhirter L, Carson A, Stone J. A practical review of functional neurological disorder (FND) for the general physician. *Clinical Medicine*. 2021;21(1):28–36. [FND-CIT-0001](../../research/citation-index.md#fnd-cit-0001). [DOI](https://doi.org/10.7861/clinmed.2020-0987). |
-| <a id="citation-2"></a>**[2]** | Espay AJ, Aybek S, Carson A, et al. Current concepts in diagnosis and treatment of functional neurological disorders. *JAMA Neurology*. 2018;75(9):1132–1141. [FND-CIT-0002](../../research/citation-index.md#fnd-cit-0002). [DOI](https://doi.org/10.1001/jamaneurol.2018.1264). |
-| <a id="citation-3"></a>**[3]** | Hallett M, Aybek S, Dworetzky BA, McWhirter L, Staab JP, Stone J. Functional neurological disorder: new subtypes and shared mechanisms. *The Lancet Neurology*. 2022;21(6):537–550. [FND-CIT-0003](../../research/citation-index.md#fnd-cit-0003). [DOI](https://doi.org/10.1016/S1474-4422(21)00422-1). |
-| <a id="citation-4"></a>**[4]** | Stone J, Burton C, Carson A. Recognising and explaining functional neurological disorder. *BMJ*. 2020;371:m3745. [FND-CIT-0043](../../research/citation-index.md#fnd-cit-0043). [DOI](https://doi.org/10.1136/bmj.m3745). |
-| <a id="citation-5"></a>**[5]** | Ludwig L, Pasman JA, Nicholson T, et al. Stressful life events and maltreatment in conversion (functional neurological) disorder: systematic review and meta-analysis of case-control studies. *The Lancet Psychiatry*. 2018;5(4):307–320. [FND-CIT-0079](../../research/citation-index.md#fnd-cit-0079). [DOI](https://doi.org/10.1016/S2215-0366(18)30051-8). |
-| <a id="citation-6"></a>**[6]** | Ercoli T, Defazio G, Geroin C, et al. Sudden onset, fixed dystonia and acute peripheral trauma as diagnostic clues for functional dystonia. *Movement Disorders Clinical Practice*. 2021;8(7):1107–1111. [FND-CIT-0136](../../research/citation-index.md#fnd-cit-0136). [DOI](https://doi.org/10.1002/mdc3.13322). |
-| <a id="citation-7"></a>**[7]** | Charney M, Foster S, Shukla V, et al. Neurometabolic alterations in children and adolescents with functional neurological disorder. *NeuroImage: Clinical*. 2024;41:103557. [FND-CIT-0044](../../research/citation-index.md#fnd-cit-0044). [DOI](https://doi.org/10.1016/j.nicl.2023.103557). |
+| Citation | Figure | Source |
+|---|---|---|
+| <a id="citation-1"></a>**[1]** | — | Bennett K, Diamond C, Hoeritzauer I, Gardiner P, McWhirter L, Carson A, Stone J. A practical review of functional neurological disorder (FND) for the general physician. *Clinical Medicine*. 2021;21(1):28–36. [FND-CIT-0001](../../research/citation-index.md#fnd-cit-0001). [DOI](https://doi.org/10.7861/clinmed.2020-0987). |
+| <a id="citation-2"></a>**[2]** | — | Espay AJ, Aybek S, Carson A, et al. Current concepts in diagnosis and treatment of functional neurological disorders. *JAMA Neurology*. 2018;75(9):1132–1141. [FND-CIT-0002](../../research/citation-index.md#fnd-cit-0002). [DOI](https://doi.org/10.1001/jamaneurol.2018.1264). |
+| <a id="citation-3"></a>**[3]** | — | Hallett M, Aybek S, Dworetzky BA, McWhirter L, Staab JP, Stone J. Functional neurological disorder: new subtypes and shared mechanisms. *The Lancet Neurology*. 2022;21(6):537–550. [FND-CIT-0003](../../research/citation-index.md#fnd-cit-0003). [DOI](https://doi.org/10.1016/S1474-4422(21)00422-1). |
+| <a id="citation-4"></a>**[4]** | Figure 1 | Stone J, Burton C, Carson A. Recognising and explaining functional neurological disorder. *BMJ*. 2020;371:m3745. [FND-CIT-0043](../../research/citation-index.md#fnd-cit-0043). [DOI](https://doi.org/10.1136/bmj.m3745). |
+| <a id="citation-5"></a>**[5]** | — | Ludwig L, Pasman JA, Nicholson T, et al. Stressful life events and maltreatment in conversion (functional neurological) disorder: systematic review and meta-analysis of case-control studies. *The Lancet Psychiatry*. 2018;5(4):307–320. [FND-CIT-0079](../../research/citation-index.md#fnd-cit-0079). [DOI](https://doi.org/10.1016/S2215-0366(18)30051-8). |
+| <a id="citation-6"></a>**[6]** | — | Ercoli T, Defazio G, Geroin C, et al. Sudden onset, fixed dystonia and acute peripheral trauma as diagnostic clues for functional dystonia. *Movement Disorders Clinical Practice*. 2021;8(7):1107–1111. [FND-CIT-0136](../../research/citation-index.md#fnd-cit-0136). [DOI](https://doi.org/10.1002/mdc3.13322). |
+| <a id="citation-7"></a>**[7]** | — | Charney M, Foster S, Shukla V, et al. Neurometabolic alterations in children and adolescents with functional neurological disorder. *NeuroImage: Clinical*. 2024;41:103557. [FND-CIT-0044](../../research/citation-index.md#fnd-cit-0044). [DOI](https://doi.org/10.1016/j.nicl.2023.103557). |
 
 *Targeted editorial and evidence review of refreshed Person and Supporter sections: December 17, 2026 · Working draft; clinical review pending.*

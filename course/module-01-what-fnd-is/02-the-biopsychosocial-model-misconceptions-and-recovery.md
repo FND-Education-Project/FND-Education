@@ -240,6 +240,8 @@ One person with FND shared this experience:
 
 > For the first few years, it was too triggering for me to attempt therapy but later, when I was ready, it proved helpful to work with some of my past traumas. The biggest thing I got from therapy was a better attitude towards my symptoms.
 
+*Figure 1. Project author’s experience.* (*citation* [10](#citation-10))
+
 — *Lived experience*
 
 Something that was too difficult at one stage of this person's life became valuable at another.
@@ -257,6 +259,8 @@ You might wonder whether any of it is really helping.
 Consider this experience from someone living with FND:
 
 > I also found it unhelpful when my support person's optimism was misplaced; all the many positive things they were doing for me made my life more comfortable, easier to adapt to, and made me feel safe. But, no matter what they did, FND was not going to go away. Our life had permanently changed.
+
+*Figure 2. Project author’s experience.* (*citation* [10](#citation-10))
 
 — *Lived experience*
 
@@ -385,6 +389,8 @@ One lived experience illustrates this concern:
 >
 > I had previously experienced genuine bowel and bladder problems from a T6–7 disc herniation, so the new symptoms could not simply be dismissed as FND. My experience shows why new symptoms must be investigated, but also why imaging should be interpreted alongside the clinical examination before deciding on treatment.
 
+*Figure 3. Project author’s experience.* (*citation* [10](#citation-10))
+
 — *Lived experience*
 
 *(This account illustrates the importance of correlating symptoms, examination findings and imaging. It does not establish the diagnosis of another patient with similar symptoms.)*
@@ -438,14 +444,15 @@ Clinical reviews, patient surveys, systematic reviews and personal experiences p
 
 ### Citation table
 
-| Citation | Source | Supports on this page |
-|---|---|---|
-| <a id="citation-1"></a>**[1]** | Hallett M, Aybek S, Dworetzky BA, McWhirter L, Staab JP, Stone J. Functional neurological disorder: new subtypes and shared mechanisms. *The Lancet Neurology*. 2022;21(6):537–550. [FND-CIT-0003](../../research/citation-index.md#fnd-cit-0003). [DOI](https://doi.org/10.1016/S1474-4422(21)00422-1). | Clinical review: varied presentations, psychological stress not required, and individualized care. |
-| <a id="citation-2"></a>**[2]** | Espay AJ, Aybek S, Carson A, et al. Current concepts in diagnosis and treatment of functional neurological disorders. *JAMA Neurology*. 2018;75(9):1132–1141. [FND-CIT-0002](../../research/citation-index.md#fnd-cit-0002). [DOI](https://doi.org/10.1001/jamaneurol.2018.1264). | Clinical review: positive diagnosis, causally neutral diagnostic criteria and coexisting conditions. |
-| <a id="citation-3"></a>**[3]** | Pick S, Goldstein LH, Perez DL, Nicholson TR. Emotional processing in functional neurological disorder: a review, biopsychosocial model and research agenda. *Journal of Neurology, Neurosurgery & Psychiatry*. 2019;90(6):704–711. [FND-CIT-0005](../../research/citation-index.md#fnd-cit-0005). [DOI](https://doi.org/10.1136/jnnp-2018-319201). | Review and proposed model: interactions between emotional, environmental and brain processes; not a universal cause. |
-| <a id="citation-4"></a>**[4]** | Dworetzky BA, Baslet G. Functional neurological disorder: Practical management. *Neurotherapeutics*. 2025;22(4):e00612. [FND-CIT-0013](../../research/citation-index.md#fnd-cit-0013). [DOI](https://doi.org/10.1016/j.neurot.2025.e00612). | Clinical review: selecting treatments, multidisciplinary care and shared decisions. |
-| <a id="citation-5"></a>**[5]** | Bennett K, Diamond C, Hoeritzauer I, Gardiner P, McWhirter L, Carson A, Stone J. A practical review of functional neurological disorder (FND) for the general physician. *Clinical Medicine*. 2021;21(1):28–36. [FND-CIT-0001](../../research/citation-index.md#fnd-cit-0001). [DOI](https://doi.org/10.7861/clinmed.2020-0987). | Clinical review: diagnosis, psychological and physical treatment, follow-up and avoiding diagnostic overshadowing. |
-| <a id="citation-6"></a>**[6]** | Butler M, Shipston-Sharman O, Seynaeve M, et al. International online survey of 1048 individuals with functional neurological disorder. *European Journal of Neurology*. 2021;28(11):3591–3602. [FND-CIT-0014](../../research/citation-index.md#fnd-cit-0014). [DOI](https://doi.org/10.1111/ene.15018). | Online survey: associated symptoms and respondents’ views; self-report does not establish causation or population prevalence. |
-| <a id="citation-7"></a>**[7]** | Steinruecke M, Mason I, Keen M, McWhirter L, Carson AJ, Stone J, Hoeritzauer I. Pain and functional neurological disorder: a systematic review and meta-analysis. *Journal of Neurology, Neurosurgery & Psychiatry*. 2024;95(9):874–885. [FND-CIT-0015](../../research/citation-index.md#fnd-cit-0015). [DOI](https://doi.org/10.1136/jnnp-2023-332810). | Systematic review and meta-analysis: pain and pain-related conditions alongside FND. |
-| <a id="citation-8"></a>**[8]** | Rutten S, Bradley-Westguard A, Nicholson TR, Pick S. Outcome measurement in functional neurological disorder: a qualitative study on the views of patients, caregivers and healthcare professionals. *Journal of Neurology*. 2025;272:189. [FND-CIT-0012](../../research/citation-index.md#fnd-cit-0012). [DOI](https://doi.org/10.1007/s00415-025-12912-9). | Qualitative study: patient, caregiver and clinician priorities beyond symptom counts; not a treatment-effect study. |
-| <a id="citation-9"></a>**[9]** | Sekine ER, Kanaan RA, McMillan J, Oxford S, Iles RA. Biopsychosocial prognostic indicators in Functional Neurological Disorder: a systematic review. *Journal of Psychosomatic Research*. 2025;195:112201. [FND-CIT-0017](../../research/citation-index.md#fnd-cit-0017). [DOI](https://doi.org/10.1016/j.jpsychores.2025.112201). | Systematic review: prognostic associations and the distinction between seizure frequency and participation. |
+| Citation | Figure | Source | Supports on this page |
+|---|---|---|---|
+| <a id="citation-1"></a>**[1]** | — | Hallett M, Aybek S, Dworetzky BA, McWhirter L, Staab JP, Stone J. Functional neurological disorder: new subtypes and shared mechanisms. *The Lancet Neurology*. 2022;21(6):537–550. [FND-CIT-0003](../../research/citation-index.md#fnd-cit-0003). [DOI](https://doi.org/10.1016/S1474-4422(21)00422-1). | Clinical review: varied presentations, psychological stress not required, and individualized care. |
+| <a id="citation-2"></a>**[2]** | — | Espay AJ, Aybek S, Carson A, et al. Current concepts in diagnosis and treatment of functional neurological disorders. *JAMA Neurology*. 2018;75(9):1132–1141. [FND-CIT-0002](../../research/citation-index.md#fnd-cit-0002). [DOI](https://doi.org/10.1001/jamaneurol.2018.1264). | Clinical review: positive diagnosis, causally neutral diagnostic criteria and coexisting conditions. |
+| <a id="citation-3"></a>**[3]** | — | Pick S, Goldstein LH, Perez DL, Nicholson TR. Emotional processing in functional neurological disorder: a review, biopsychosocial model and research agenda. *Journal of Neurology, Neurosurgery & Psychiatry*. 2019;90(6):704–711. [FND-CIT-0005](../../research/citation-index.md#fnd-cit-0005). [DOI](https://doi.org/10.1136/jnnp-2018-319201). | Review and proposed model: interactions between emotional, environmental and brain processes; not a universal cause. |
+| <a id="citation-4"></a>**[4]** | — | Dworetzky BA, Baslet G. Functional neurological disorder: Practical management. *Neurotherapeutics*. 2025;22(4):e00612. [FND-CIT-0013](../../research/citation-index.md#fnd-cit-0013). [DOI](https://doi.org/10.1016/j.neurot.2025.e00612). | Clinical review: selecting treatments, multidisciplinary care and shared decisions. |
+| <a id="citation-5"></a>**[5]** | — | Bennett K, Diamond C, Hoeritzauer I, Gardiner P, McWhirter L, Carson A, Stone J. A practical review of functional neurological disorder (FND) for the general physician. *Clinical Medicine*. 2021;21(1):28–36. [FND-CIT-0001](../../research/citation-index.md#fnd-cit-0001). [DOI](https://doi.org/10.7861/clinmed.2020-0987). | Clinical review: diagnosis, psychological and physical treatment, follow-up and avoiding diagnostic overshadowing. |
+| <a id="citation-6"></a>**[6]** | — | Butler M, Shipston-Sharman O, Seynaeve M, et al. International online survey of 1048 individuals with functional neurological disorder. *European Journal of Neurology*. 2021;28(11):3591–3602. [FND-CIT-0014](../../research/citation-index.md#fnd-cit-0014). [DOI](https://doi.org/10.1111/ene.15018). | Online survey: associated symptoms and respondents’ views; self-report does not establish causation or population prevalence. |
+| <a id="citation-7"></a>**[7]** | — | Steinruecke M, Mason I, Keen M, McWhirter L, Carson AJ, Stone J, Hoeritzauer I. Pain and functional neurological disorder: a systematic review and meta-analysis. *Journal of Neurology, Neurosurgery & Psychiatry*. 2024;95(9):874–885. [FND-CIT-0015](../../research/citation-index.md#fnd-cit-0015). [DOI](https://doi.org/10.1136/jnnp-2023-332810). | Systematic review and meta-analysis: pain and pain-related conditions alongside FND. |
+| <a id="citation-8"></a>**[8]** | — | Rutten S, Bradley-Westguard A, Nicholson TR, Pick S. Outcome measurement in functional neurological disorder: a qualitative study on the views of patients, caregivers and healthcare professionals. *Journal of Neurology*. 2025;272:189. [FND-CIT-0012](../../research/citation-index.md#fnd-cit-0012). [DOI](https://doi.org/10.1007/s00415-025-12912-9). | Qualitative study: patient, caregiver and clinician priorities beyond symptom counts; not a treatment-effect study. |
+| <a id="citation-9"></a>**[9]** | — | Sekine ER, Kanaan RA, McMillan J, Oxford S, Iles RA. Biopsychosocial prognostic indicators in Functional Neurological Disorder: a systematic review. *Journal of Psychosomatic Research*. 2025;195:112201. [FND-CIT-0017](../../research/citation-index.md#fnd-cit-0017). [DOI](https://doi.org/10.1016/j.jpsychores.2025.112201). | Systematic review: prognostic associations and the distinction between seizure frequency and participation. |
+| <a id="citation-10"></a>**[10]** | Figures 1–3 | Project author. Module 1 lived experiences, October 2026. [FND-CIT-0363](../../research/citation-index.md#fnd-cit-0363). | Individual experience only. |
