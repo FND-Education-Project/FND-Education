@@ -84,7 +84,7 @@ Here are two experiences shared by people with FND:
 
 *Figure 1. Personal account.* (*citation* [9](#citation-9))
 
-— *Lived experience:* a community member describing an attention-shifting cue suggested by a physiotherapist. [Read the public source](https://www.reddit.com/r/FND/comments/1nzuyuz/comment/ni918wf/).
+— *Lived experience:* a community member who asked others to pose a question after discussing attention with a physiotherapist. [Read the public source](https://www.reddit.com/r/FND/comments/1nzuyuz/comment/ni918wf/).
 
 > “She handed me a rainbow coloured dodgeball and asked me to rotate it ... And the tremors stopped.”
 
@@ -358,7 +358,7 @@ Bennett and Espay are clinical reviews that support an inclusionary, positive di
 | <a id="citation-6"></a>**[6]** | — | Nielsen G, Stone J, Matthews A, et al. Physiotherapy for functional motor disorders: a consensus recommendation. *Journal of Neurology, Neurosurgery & Psychiatry*. 2015;86(10):1113–1119. [https://doi.org/10.1136/jnnp-2014-309255](https://doi.org/10.1136/jnnp-2014-309255) [FND-CIT-0028](../../research/citation-index.md#fnd-cit-0028). | Physiotherapy consensus: explanation and individualized motor retraining. |
 | <a id="citation-7"></a>**[7]** | — | Ball HA, McWhirter L, Ballard C, et al. Functional cognitive disorder: dementia’s blind spot. *Brain*. 2020;143(10):2895–2903. [FND-CIT-0071](../../research/citation-index.md#fnd-cit-0071). [DOI](https://doi.org/10.1093/brain/awaa224). | Positive FCD formulation, internal inconsistency and consideration of alternative explanations. |
 | <a id="citation-8"></a>**[8]** | — | Malaty IA, Anderson S, Bennett SM, et al. Diagnosis and management of functional tic-like phenomena. *Journal of Clinical Medicine*. 2022;11(21):6470. [FND-CIT-0110](../../research/citation-index.md#fnd-cit-0110). [DOI](https://doi.org/10.3390/jcm11216470). | History and overall clinical pattern in tic assessment; attention-related changes can occur in functional and primary tic disorders. |
-| <a id="citation-9"></a>**[9]** | Figure 1 | [First-person account of a speaking task during physiotherapy](https://www.reddit.com/r/FND/comments/1nzuyuz/comment/ni918wf/). [FND-CIT-0310](../../research/citation-index.md#fnd-cit-0310). | Individual experience only. |
+| <a id="citation-9"></a>**[9]** | Figure 1 | [First-person account of answering a question](https://www.reddit.com/r/FND/comments/1nzuyuz/comment/ni918wf/). [FND-CIT-0310](../../research/citation-index.md#fnd-cit-0310). | Individual experience only. |
 | <a id="citation-10"></a>**[10]** | Figure 2 | [First-person account of a ball task during physiotherapy](https://www.reddit.com/r/FND/comments/1pslgkk/there_is_a_light_at_the_end_of_the_tunnel/). [FND-CIT-0337](../../research/citation-index.md#fnd-cit-0337). | Individual experience only. |
 
 This page still needs review by people with FND, supporters and clinicians, including a clinician experienced in neurological diagnosis.
