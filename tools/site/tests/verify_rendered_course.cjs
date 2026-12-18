@@ -28,7 +28,7 @@ process.on('exit', () => server.kill());
     for(const path of paths) {
       const response=await page.goto('http://127.0.0.1:4174'+path);
       if(response.status()!==200) throw new Error('Missing '+path);
-      const detail=await page.evaluate(()=>({title:document.querySelector('h1')?.textContent.trim(), width:innerWidth, scrollWidth:document.documentElement.scrollWidth, citations:document.querySelectorAll('[id^="citation-"]').length, context:document.querySelector('.page-context')?.textContent.replace(/\s+/g,' ').trim()}));
+      const detail=await page.evaluate(()=>({title:document.querySelector('h1')?.textContent.trim(), width:innerWidth, scrollWidth:document.documentElement.scrollWidth, citations:Array.from(document.querySelectorAll('[id^="citation-"]')).filter(el => /^citation-[0-9]+$/.test(el.id)).length, context:document.querySelector('.page-context')?.textContent.replace(/\s+/g,' ').trim()}));
       if(detail.scrollWidth>width+1) throw new Error('Horizontal page overflow: '+path+' '+JSON.stringify(detail));
       reports.push({path,width,...detail});
       // Reflection structure is checked on actual rendered HTML at both widths.
@@ -59,7 +59,8 @@ process.on('exit', () => server.kill());
         const valid = await page.evaluate(() => {
           const person = document.querySelector('#for-the-person-with-fnd');
           const supporter = document.querySelector('#for-family-friends-and-other-supporters');
-          const ids = [...document.querySelectorAll('[id^="citation-"]')];
+          // The section heading has id citation-table. Only numeric IDs are source rows.
+          const ids = [...document.querySelectorAll('[id^="citation-"]')].filter(el => /^citation-[0-9]+$/.test(el.id));
           return ids.length > 0 && ids.every((el,i) => el.closest('td') && el.id === 'citation-'+(i+1)) &&
             [...document.querySelectorAll('a[href^="#citation-"]')].every(a => document.getElementById(a.hash.slice(1))) &&
             [...document.querySelectorAll('figure')].every(f =>
