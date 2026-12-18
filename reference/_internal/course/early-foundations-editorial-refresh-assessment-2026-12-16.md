@@ -47,10 +47,18 @@ Reviewed PR #216 at `186a74944859635a423567e168c5b8ab2f6f162b` against main `ba1
 - D–E: Lesson 5 — restore the specific Hoover's sign comparison and clarify that variability alone is insufficient for a positive FND diagnosis. Preserve the scenario and professional-assessment boundaries.
 - F: Add missing Lesson 5 source-use mappings for FND-CIT-0071 and FND-CIT-0110, without renumbering or creating sources.
 - Optional 3C: Remove the duplicate sentence about the tremor returning after the ball task; keep the original excerpt and contextual attribution.
-- Review status: retain existing human/AI authorship distinctions and dated audit history; record the December 17 targeted review without claiming independent clinical sign-off. Lesson 8's clinician-section human review remains pending.
+- Review status: retain existing human/AI authorship distinctions and dated audit history; record the December 17 targeted review without claiming independent clinical sign-off. The December 18 confirmation below supersedes the earlier pending status for Lesson 8.
 
 **Project-lead decisions explicitly declined**
 - Optional 3A and 3B: project lead declined these enhancements; no edits to the approved Lesson 2 Supporter prose or Lesson 3 remission definitions.
 - No general editorial rewrite or changes to the approved Lesson 7 length.
 
 **Publication gate:** The reviewed head's [reflection inventory](https://github.com/FND-Education-Project/FND-Education/actions/runs/50052170097) passed. Its [Pages build](https://github.com/FND-Education-Project/FND-Education/actions/runs/50052169998) passed curriculum identity, generated-source validation, Jekyll and search indexing but failed built-artifact validation on the broken recovery anchor; browser rendering was skipped. The accepted B–F, optional 3C, and review-status repairs at `7fcd9694092e08625828433633c7061f2352428d` subsequently passed the [reflection inventory](https://github.com/FND-Education-Project/FND-Education/actions/runs/50081449965) and [Pages workflow](https://github.com/FND-Education-Project/FND-Education/actions/runs/50081450005), including built-artifact validation and automated desktop and mobile rendering. Recheck CI at the final cure-wording/policy commit; the final merge decision remains with the project lead. Do not claim independent clinical review or full assistive-technology acceptance.
+
+## December 18, 2026 — Audit 3 handoff for PR #216
+
+The project lead confirmed that all three Lesson 8 sections are human authored and complete. This supersedes the October 20 and December 17 authorship notes. The historical records describe earlier drafts. Independent clinical review and full assistive-technology acceptance remain pending.
+
+[Audit 2 findings and evidence](pr-216-work-audit-02-2026-12-18.md) cover Lessons 1, 2, 3, 5, 7 and 8. [PR #216](https://github.com/FND-Education-Project/FND-Education/pull/216) records the final commit, validation runs and files changed. The project lead deferred any changes to the diagram labels in Lessons 1 and 7. Keep the current formatting.
+
+For Audit 3, confirm the current head and CI, the six lessons’ authorship and review dates, the 57 numbered source rows, eight Person illustrations, 18 prompts, puzzle links and curriculum navigation. Verify that Lesson 3 retains the recovery anchor and approved cure wording and that Lesson 8 renders all 12 sources in one table. Reopen evidence only for changed claims, unresolved issues or new concerns. The lead retains the merge decision.
