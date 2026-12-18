@@ -18,6 +18,10 @@ Illness can change who does what, how people communicate and what closeness feel
 ## For the Person With FND
 {: #for-the-person-with-fnd .shareable }
 
+<!-- MODULE 14 EDITORIAL SEED — December 18 approved direction; not final reader-facing text. See reference/_internal/course/module-14-relationships-identity-grief-editorial-handoff-2026-12-17.md, Section 7.
+Person: approved continuing story about two sincere accounts of shared history, uncertainty when one person cannot recall, and disrupted access to discussion. End independently, then invite reader to the Supporter's continuation. No reveal adjudicating memory, no obligation to accept one account. Integrate privacy, emotional/physical intimacy, consent and symptom-related barriers where natural; no one owes closeness for care. Emotional permission, pause, support, optional THA; no forced disclosure or confrontation.
+Original generated draft retained pending section-level approval. -->
+
 ### Definition
 
 A **boundary** says what a person is and is not willing or able to do. **Intimacy** can mean emotional or physical closeness; it is wider than sex.
@@ -70,6 +74,10 @@ Choose a calm moment and finish: “When _____ happens, I need _____.” The oth
 ## For Family, Friends, and Other Supporters
 {: #for-family-friends-and-other-supporters .shareable }
 
+<!-- MODULE 14 EDITORIAL SEED — December 18 approved direction; not final reader-facing text. See reference/_internal/course/module-14-relationships-identity-grief-editorial-handoff-2026-12-17.md, Section 7.
+Supporter: begin with an advice-over-coffee principle, enough context to stand alone, then continue the same story rather than retelling it. Equal voice despite unequal access; small discussions over time, mutual concessions when freely chosen, optional agreed records, uncertainty about the past versus present decisions. No false equivalence in coercion or fear; outside independent help may be necessary. Supporter has choice to stop reading too. Verify community speaker/context before quotation and do not reuse a quote in 45.
+Original generated draft retained pending section-level approval. -->
+
 Ask before touching, moving, speaking for or helping with personal care. “I helped last time” is not consent this time. Keep affection and shared interests that are not about symptoms where both people want them.
 
 Your needs and boundaries also matter. State them without making care conditional on obedience or making the person responsible for managing all of your feelings.
@@ -83,6 +91,10 @@ Your needs and boundaries also matter. State them without making care conditiona
 
 ## For Clinicians and the Care Team
 {: #for-clinicians-and-the-care-team .shareable }
+
+<!-- MODULE 14 EDITORIAL SEED — December 18 approved direction; not final reader-facing text. See reference/_internal/course/module-14-relationships-identity-grief-editorial-handoff-2026-12-17.md, Section 7.
+Clinician: independent case; private accessible history, symptom evaluation, consent, clinical/safeguarding/sexual-health decisions and appropriate referral. Asadi-Pooya 2020 (cross-sectional marital status), Walther 2020 (partnerships formed and ended), LaFrance 2011 (family roles/QoL association), Green et al. 2017 (relationship/attachment models, tiny sample), Szasz/Gatherer (0080/0086). No FND-attributable divorce rate, generalizable intimacy statistics or claims that family difficulty causes FND. Handoff 7.4 gives DOIs, figures and caveats; recheck before using.
+Original generated draft retained pending section-level approval. -->
 
 ### Research quotations for review
 
