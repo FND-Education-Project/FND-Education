@@ -58,6 +58,8 @@ Imagine someone who has spent thirty years building furniture and now struggles 
 
 You may even find that other people begin describing you differently. Conversations that used to be about your interests, work or plans become conversations about your health. Sometimes you might wish someone would just ask you what you thought of the film you watched last night.
 
+Being reminded day after day of what has changed can gradually affect how we feel about ourselves. Sometimes, it's the accumulation of many small disappointments that wears away at our self-esteem.
+
 ![Three overlapping spaces show what changed, what remains and what may grow, with no demand to move in one direction.](../../assets/illustrations/module-18-page-1-grief-identity.svg)
 
 *Illustration: loss and growth can be present together. Growth is not required, and it does not cancel grief.*
