@@ -18,6 +18,10 @@ FND affects a network of people, but the person with FND and the supporter do no
 ## For the Person With FND
 {: #for-the-person-with-fnd .shareable }
 
+<!-- MODULE 14 EDITORIAL SEED — December 18 approved direction; not final reader-facing text. See reference/_internal/course/module-14-relationships-identity-grief-editorial-handoff-2026-12-17.md, Section 7.
+Person: show fear of being a burden as support needs and relationships change; a supporter's exhaustion does not erase someone's legitimate needs. Care recipient and supporter retain individual identity, voice and privacy. Include people without a dependable supporter; no forced gratitude, solitary self-sufficiency or refusal of needed support. Emotional permission, natural pause, support, optional THA independent of supporter availability. Include cumulative blows to self-esteem of repeated dependency and fear of being a burden without suggesting necessary care must be earned or declined. No assumed feelings or universal pathway.
+Original generated draft retained pending section-level approval. -->
+
 ### Definition
 
 **Supporter wellbeing** means that the family member, friend or partner also has rest, information, health care, boundaries and a life beyond supporting. A **shared boundary** is an agreement about what each person can do and what needs another source of help.
@@ -70,6 +74,10 @@ Agree one sentence for a difficult moment, such as: “Please sit nearby but do 
 ## For Family, Friends, and Other Supporters
 {: #for-family-friends-and-other-supporters .shareable }
 
+<!-- MODULE 14 EDITORIAL SEED — December 18 approved direction; not final reader-facing text. See reference/_internal/course/module-14-relationships-identity-grief-editorial-handoff-2026-12-17.md, Section 7.
+Supporter: distinct perspective on invisible vigilance, grief, sleep, time, limits, own health and role outside care. Practical access to external support when possible, without assuming funds, relatives or respite; no clinical monitoring expectation. Empathic conversational language and emotional permission. Candidate published care-partner story (FND Connect), date at home, limited housing, fear of being a burden; verify voice and context, no acute first-aid advice or quote reuse. Acknowledge supporter's own confidence and self-esteem as roles change; their worth does not depend on providing all assistance. Avoid remarks or excessive praise that inadvertently reduce the person to a care task.
+Original generated draft retained pending section-level approval. -->
+
 You may love the person and still be unable to provide every kind of care. Be specific: “I can drive on Tuesday, but I cannot lift you safely.” Ask clinicians for training and a written safety plan when the person consents.
 
 Keep your own medical care, sleep, relationships and time where possible. Seek support for your distress without making the person with FND the only place you can put it. In an emergency or unsafe situation, get appropriate outside help.
@@ -83,6 +91,10 @@ Keep your own medical care, sleep, relationships and time where possible. Seek s
 
 ## For Clinicians and the Care Team
 {: #for-clinicians-and-the-care-team .shareable }
+
+<!-- MODULE 14 EDITORIAL SEED — December 18 approved direction; not final reader-facing text. See reference/_internal/course/module-14-relationships-identity-grief-editorial-handoff-2026-12-17.md, Section 7.
+Clinician: assess actual care demands, safe and sustainable arrangements, consent and separate private consultation, practical training/respite/referrals. Tsamakis (0087) small FS caregiver screening study, Karakis 2014 caregiver QoL, Gill survey (0332 summary), Leochico (0082) qualitative two care partners; screening not diagnoses or prevalence, no causal intervention conclusions. Source details/caveats handoff 7.4. Do not imply one family member is the treatment. Individual enquiry into distress and cumulative loss of confidence, both person and supporter where appropriate; address practical support and autonomy without assuming psychological causation.
+Original generated draft retained pending section-level approval. -->
 
 ### Research quotations for review
 
