@@ -4,7 +4,20 @@
 
 ## Purpose
 
-Give readers one place to discover selected contributions relevant to life with functional neurological disorder (FND). The proposed top-level **Community** tab would bring together tools, lived-experience stories, art, and other contributed media such as audio or video.
+Give readers one place to discover and share material relevant to life with functional neurological disorder (FND). Include selected writings by Robert alongside contributions from the community.
+
+## Landing page and navigation
+
+Add a top-level **Community** tab. The landing page will open with a short introduction followed by cards that take readers to each area. Make a small, related update to the **Contact** page. When work resumes, confirm what the Contact page should point to for community questions and contributions.
+
+## Proposed areas
+
+- **Tools** — contributed tools with a short explanation of what each is for.
+- **Writings and stories** — selected writings by Robert and lived-experience stories contributed by others.
+- **Art and other media** — artwork, audio, video, and other contributed media.
+- **Forum** — likely Discord-powered. Decide how readers would reach it from the Community page.
+- **Surveys** — enable users to create surveys. Decide how surveys are submitted, reviewed, and shared, and who can see responses.
+- **Links** — a curated area for relevant links shared by the project or community members.
 
 ## Example to revisit
 
@@ -12,8 +25,9 @@ Give readers one place to discover selected contributions relevant to life with 
 
 ## Discuss when work resumes
 
-- Choose a small opening collection and decide how readers will suggest contributions. Decide whether the first version needs a submission form.
+- Choose an opening collection, confirm card labels and groupings, and decide how readers will suggest contributions. Decide whether a contribution form belongs in the first release.
 - Agree how contributions will be reviewed, credited, and updated or removed. For stories and media, discuss permission to publish, privacy, and whether contributors can choose a name or pseudonym.
 - Decide how to make each format accessible, including alt text for art and captions or transcripts for media. For tools, explain who they are intended for and any relevant evidence or safety limits.
+- Confirm the forum and survey approaches, including moderation, privacy, and the information the project would collect.
 
 Start by reviewing these choices with Robert before designing the page or adding it to site navigation.
