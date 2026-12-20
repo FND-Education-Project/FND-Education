@@ -23,6 +23,29 @@ process.on('exit', () => server.kill());
   for (const [module, count] of [[1,4],[2,2],[3,3],[4,2],[5,3]]) {
     for (let lesson=1; lesson<=count; lesson++) paths.push(`/course/m${module}/${lesson}/`);
   }
+  // Every lesson, including generated drafts, must show exactly one content date.
+  // Check the full course once; the existing paths below retain visual review.
+  const lessonCounts = [4,2,3,2,3,3,6,3,3,3,3,3,4,3,3,3,3,3,2];
+  for (const [index, count] of lessonCounts.entries()) {
+    for (let lesson = 1; lesson <= count; lesson++) {
+      const route = `/course/m${index + 1}/${lesson}/`;
+      const response = await page.goto('http://127.0.0.1:4174' + route);
+      if (response.status() !== 200) throw new Error('Missing ' + route);
+      const status = page.locator('.page-heading .page-status');
+      const dates = status.locator('time');
+      if (await dates.count() !== 1) throw new Error('Missing or duplicate update date: ' + route);
+      if (!/^\d{4}-\d{2}-\d{2}$/.test(await dates.getAttribute('datetime')) ||
+          !/^[A-Za-z]+ \d{1,2}, \d{4}$/.test((await dates.textContent()).trim()) ||
+          !(await status.textContent()).includes('Last updated:') ||
+          /Last reviewed:|Audit [123]|editorial(?:ly)? approved/i.test(await status.textContent())) {
+        throw new Error('Invalid or verbose lesson date: ' + route);
+      }
+      const description = await page.locator('.page-description').textContent();
+      if (/^(?:Last reviewed|Editorial Audit|Person section editorially approved|The Person section was human-authored)/i.test(description.trim())) {
+        throw new Error('Editorial history leaked into lesson description: ' + route);
+      }
+    }
+  }
   for(const width of [1280,360]) {
     await page.setViewportSize({width,height:900});
     for(const path of paths) {

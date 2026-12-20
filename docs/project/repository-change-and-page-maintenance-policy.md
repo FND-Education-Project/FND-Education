@@ -46,6 +46,10 @@ Use this checklist whenever a course or reference page is added, removed, rename
 
 </details>
 
+## Public lesson update dates
+
+Every lesson displays one **Last updated** date, determined from the most recent committed change to its reader-facing Markdown (including any audience section, introduction, figures/captions and Research and Sources). A review or authorship-status change alone does not advance that date, and neither does a site rebuild. Preserve detailed approval dates, audit findings and review chronology in internal handoffs or repository-only comments rather than public lesson headings. Keep clinical-review status and evidence limitations accurate; the date is not a claim of independent clinical approval. Website preparation requires a Git checkout with full history (`git fetch --unshallow` if necessary).
+
 ## Person lesson reflections and activities
 
 For **every newly authored or revised** `For the Person With FND` section, follow the [Thought, Heart, and Activity authoring standard](../../reference/_internal/course/thought-heart-activity-authoring-standard.md). Review the [course-wide inventory](../../reference/_internal/course/thought-heart-activity-inventory.md) for prior lessons so the new Thought, Heart and Activity reinforce the lesson's central learning without repeating generic questions.
