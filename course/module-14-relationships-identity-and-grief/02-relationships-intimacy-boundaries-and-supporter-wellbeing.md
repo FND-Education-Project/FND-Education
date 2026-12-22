@@ -4,7 +4,7 @@
 
 # Relationships, Intimacy, and Boundaries
 
-> **Editorial status:** The Person and Supporter sections, including the Person's Thought–Heart–Activity reflections, are project-lead-approved for editorial preservation. The Clinician section remains a working draft; evidence, clinical, safeguarding and accessibility review are pending.
+> **Editorial status:** All three audience sections, including the Person's Thought–Heart–Activity reflections, are project-lead-approved for editorial preservation. Evidence, clinical, safeguarding and accessibility review are pending.
 
 Illness can change who does what, how people communicate and what closeness feels possible. Love does not remove the need for consent or boundaries.
 
@@ -352,28 +352,111 @@ It was going to come, in part, from knowing that when their memories differed, h
 ## For Clinicians and the Care Team
 {: #for-clinicians-and-the-care-team .shareable }
 
-<!-- MODULE 14 EDITORIAL SEED — December 18 approved direction; not final reader-facing text. See reference/_internal/course/module-14-relationships-identity-grief-editorial-handoff-2026-12-17.md, Section 7.
-Clinician: independent case; private accessible history, symptom evaluation, consent, clinical/safeguarding/sexual-health decisions and appropriate referral. Asadi-Pooya 2020 (cross-sectional marital status), Walther 2020 (partnerships formed and ended), LaFrance 2011 (family roles/QoL association), Green et al. 2017 (relationship/attachment models, tiny sample), Szasz/Gatherer (0080/0086). No FND-attributable divorce rate, generalizable intimacy statistics or claims that family difficulty causes FND. Handoff 7.4 gives DOIs, figures and caveats; recheck before using. Independent case: prevent different recollections of recommendations from altering care through accessible history, consent and written clarification, respect private patient access and assess erosion of self-esteem as experience-informed concern; not etiologic or a diagnostic marker.
-Approved profession-specific lead (Dec 21): psychological/relationship therapists, with speech-language and neuropsychological colleagues where relevant. Explore an independent clinical case in which variable speech, memory or regulation alters reciprocal participation in therapy: the more articulate or apparently certain account is not necessarily the more accurate one. Consider accessible session structure, pauses, written/shared summaries with consent, independent private access, and safe separate assessment when coercion or other safeguarding concerns arise. No assumption of relationship pathology or etiology. Evidence leads: LaFrance et al. (2011), Green et al. (2017), Staton et al. (2024), doi:10.1111/papt.12504; handoff 7.11. Association/qualitative evidence does not establish FND-specific couples-therapy efficacy; clinical propositions need audit.
-Original generated draft retained pending section-level approval. -->
+### Two people, two accounts
 
-### Research quotations for review
+Daniel and Rachel have been married for twelve years. Since developing FND three years ago, Daniel has experienced difficulties with speech, concentration, fatigue and sensory sensitivity.
 
-**Option 1 — Szasz et al., 2025**
+They have approached a relationship therapist because they feel increasingly disconnected from one another.
 
-> “the importance of relatedness”
+For much of the first appointment, Daniel participates comfortably in the conversation. He describes their lives before FND, explains some of the difficulties they've encountered and occasionally makes Rachel laugh.
 
-**Option 2 — Gatherer and Garip, 2025**
+As the conversation turns to their relationship, Rachel explains that they have been sleeping in separate bedrooms for nearly a year. Initially, it had been a practical arrangement to accommodate Daniel's symptoms. However, they now spend surprisingly little time together, even when they're both at home.
 
-> “Navigating relationships with family and friends”
+"I sometimes feel more like his carer than his wife," Rachel explains. "And whenever I try to talk about it, the conversation ends."
 
-*Figure 1 — Research quotations offered for editorial selection. (*citations* [1](#citation-1), [2](#citation-2))*
+Daniel begins to respond but has difficulty getting his words out. Rachel waits for a moment before continuing.
 
-### Ask without assumptions
+"This is what happens at home, too."
 
-Offer private, inclusive questions about roles, safety, intimacy, sexual function and consent when relevant. Do not assume relationship status, gender, sexuality, trauma history or that a supporter is safe. Seek permission before bringing a supporter into the conversation.
+Over the next few minutes, Daniel contributes very little to the conversation. Rachel describes several occasions when she has tried to discuss their relationship, only for Daniel to leave the room or ask to continue the conversation another time.
 
-Consider pain, sensory loss, fatigue, autonomic symptoms, medication effects, pelvic health, mood, trauma-related needs and other diagnoses. Provide or refer for appropriate medical, sexual-health, pelvic-health, psychological or relationship support. Do not use couple conflict as a causal explanation of FND. The evidence base is mostly qualitative and small. (*citations* [1](#citation-1), [2](#citation-2))
+By the end of the appointment, the therapist has developed a reasonably detailed understanding of Rachel's experience. She has considerably less information about Daniel's.
+
+### Understanding the relationship
+
+There are good reasons for exploring the effects of FND on close relationships.
+
+In 2011, LaFrance and colleagues examined family functioning and health-related quality of life in 45 people with functional seizures and 32 people with epilepsy.
+
+Among participants with functional seizures, difficulties concerning family roles were associated with poorer quality of life, even after accounting for illness duration, seizure frequency and depression. (*citation* [1](#citation-1))
+
+Similarly, Green and colleagues' 2017 study found associations between aspects of attachment, relationship quality and psychological distress among 23 people with functional seizures. Interestingly, the researchers did not find significant correlations between the measured relationship variables and health-related quality of life in that group. (*citation* [2](#citation-2))
+
+Neither study establishes whether relationship difficulties preceded or resulted from illness, nor whether a particular relationship intervention would improve FND. They do, however, provide reasons to consider relationships as part of the person's broader wellbeing rather than concerning ourselves exclusively with their neurological symptoms.
+
+For Daniel and Rachel's therapist, there is also a more immediate clinical consideration: whether the process of assessing their relationship is giving both people an adequate opportunity to describe it.
+
+### When symptoms influence the assessment
+
+Relationship therapists are accustomed to observing how people interact during an appointment. Interruptions, withdrawal, changes in tone and difficulties responding to a partner can provide valuable information about patterns of communication.
+
+However, some of these observations may be particularly difficult to interpret when one person has FND.
+
+The variability of functional speech difficulties, including changes between spontaneous and more demanding communication, is recognised in the 2021 speech and language therapy consensus recommendations published by Baker and colleagues. (*citation* [3](#citation-3))
+
+Daniel's ability to engage comfortably during the earlier conversation does not establish that he remains equally capable of communicating throughout the appointment.
+
+His silence might reflect discomfort with the subject, frustration, a change in his neurological symptoms or some combination of these.
+
+Suppose the therapist interprets Daniel's diminishing participation as supporting Rachel's account of his tendency to withdraw from difficult conversations. An important part of the clinical formulation could then develop around Rachel's experience and an incomplete understanding of Daniel's.
+
+There is a further complication. Daniel may already have considerable doubts about his ability to remember events, express himself accurately and make reasonable judgments. He may be reluctant to challenge an interpretation offered by a professional, particularly when it agrees with his partner's.
+
+### Confidence and the therapeutic relationship
+
+In a 2024 qualitative study, Staton and colleagues interviewed 15 people with FND about their experiences of psychological services.
+
+Participants described questioning their own experiences, withholding information for fear of being judged, and sometimes feeling responsible for educating the professionals treating them.
+
+The researchers recommended greater practitioner training, including training developed and delivered with people who have lived experience of FND. They also identified the potential for positive therapeutic relationships to help address some of these difficulties. (*citation* [4](#citation-4))
+
+Although the study did not specifically examine relationship therapy, its findings have particular relevance to an appointment involving both the person with FND and their partner.
+
+Someone who has gradually lost confidence in their own judgment may become increasingly willing to defer to someone else's. That willingness may be interpreted as agreement, acknowledgement or insight when it represents something quite different.
+
+The therapist's observations remain valuable, but the conditions under which those observations were made also warrant consideration.
+
+### Changing the conditions of the conversation
+
+At their next appointment, the therapist invites Daniel to describe his experience of their evenings together before revisiting some of the more difficult subjects from the previous session.
+
+Daniel explains that he often looks forward to Rachel coming home from work. Unfortunately, this is also a time of day when he's particularly symptomatic.
+
+He has noticed that Rachel rarely sits with him in the mornings anymore, even on weekends when he usually feels considerably better.
+
+"I thought she'd stopped wanting to," he explains.
+
+Rachel is surprised. She had assumed Daniel preferred to have the mornings to himself.
+
+As their discussion progresses, another difficulty emerges. Daniel explains that when Rachel raises an important issue in the evening, he sometimes struggles to hold onto what he wants to say while also trying to follow what she is saying.
+
+By the time he's able to respond, the conversation has often moved on.
+
+The therapist now has additional information with which to consider the couple's communication difficulties. Some of their apparent differences may be more accurately understood by examining when and under what conditions each person is able to participate.
+
+This could also influence the design of subsequent appointments. Shorter sessions, appointments at a more suitable time of day, discussing fewer issues at once or allowing either person to provide written information might reveal aspects of the relationship that would otherwise remain unexplored.
+
+The purpose is not simply to make the appointments more comfortable. It is to improve the quality of the information informing the therapeutic process.
+
+### Preserving both people's needs
+
+Rachel's experience remains no less valid because Daniel has difficulty participating in certain conversations.
+
+Having repeatedly postponed important discussions, she may quite reasonably wonder when her concerns will receive attention. Recognising Daniel's limitations without establishing some way of returning to unresolved matters could unintentionally leave Rachel feeling that her needs are secondary to his symptoms.
+
+For this couple, part of the therapeutic work might involve finding a mutually acceptable way of postponing and subsequently resuming discussions. The arrangement needs to accommodate Daniel's variable abilities while providing Rachel with some confidence that the matter hasn't simply been abandoned.
+
+Other concerns may need a different approach. Changes in physical intimacy, for example, may involve pain, altered sensation, fatigue, medication effects or fears about symptoms, as well as changes in the relationship itself. Exploring these matters sensitively and privately, when appropriate, may identify reasons for involving another healthcare professional.
+
+Of course, the presence of FND should not lead a therapist to explain every disagreement or relationship difficulty in terms of neurological symptoms. Nor should adaptations to joint therapy take the place of private assessment where there are concerns about coercion, abuse or safety. Joint therapy may be inappropriate under those circumstances. (*citation* [5](#citation-5))
+
+### An opportunity to be heard
+
+Daniel and Rachel may have considerable work ahead of them. Some of their difficulties may be related to FND, others to the ways they've adapted to it, and still others to the ordinary complexities of a long-term relationship.
+
+Before those difficulties can be adequately explored, however, both need to be able to participate meaningfully in the therapeutic process.
+
+For Daniel, therapy may provide something he has gradually lost in other areas of his life: the opportunity to express his own understanding of an experience and have someone give it serious consideration.
 
 ***
 [For the Person With FND](#for-the-person-with-fnd)<br>
@@ -399,10 +482,13 @@ Consider pain, sensory loss, fatigue, autonomic symptoms, medication effects, pe
 
 ## Research and Sources
 
-| Citation | Figure | Full citation |
-|---|---|---|
-| <a id="citation-1"></a>**[1]** | Figure 1 | Szasz A, Korner A, McLean L. Qualitative systematic review on the lived experience of functional neurological disorder. *BMJ Neurology Open*. 2025;7(1):e000694. [FND-CIT-0080](../../research/citation-index.md#fnd-cit-0080). [https://doi.org/10.1136/bmjno-2024-000694](https://doi.org/10.1136/bmjno-2024-000694) |
-| <a id="citation-2"></a>**[2]** | Figure 1 | Gatherer C, Garip G. “Look for Glimmers Instead of Triggers”: An Exploration Into the Lived Experiences of Functional Neurological Disorder Using Interpretative Phenomenological Analysis. *Psychological Reports*. Published online June 15, 2025. [FND-CIT-0086](../../research/citation-index.md#fnd-cit-0086). [https://doi.org/10.1177/00332941251351234](https://doi.org/10.1177/00332941251351234) |
+| Citation | Full citation |
+|---|---|
+| <a id="citation-1"></a>**[1]** | LaFrance WC Jr, Alosco ML, Davis JD, et al. Impact of family functioning on quality of life in patients with psychogenic nonepileptic seizures versus epilepsy. *Epilepsia*. 2011;52(2):292–300. [FND-CIT-0368](../../research/citation-index.md#fnd-cit-0368). [https://doi.org/10.1111/j.1528-1167.2010.02765.x](https://doi.org/10.1111/j.1528-1167.2010.02765.x) |
+| <a id="citation-2"></a>**[2]** | Green B, Norman P, Reuber M. Attachment style, relationship quality, and psychological distress in patients with psychogenic non-epileptic seizures versus epilepsy. *Epilepsy & Behavior*. 2017;66:120–126. [FND-CIT-0369](../../research/citation-index.md#fnd-cit-0369). [https://doi.org/10.1016/j.yebeh.2016.10.015](https://doi.org/10.1016/j.yebeh.2016.10.015) |
+| <a id="citation-3"></a>**[3]** | Baker J, Barnett C, Cavalli L, et al. Management of functional communication, swallowing, cough and related disorders: consensus recommendations for speech and language therapy. *Journal of Neurology, Neurosurgery & Psychiatry*. 2021;92(10):1112–1125. [FND-CIT-0025](../../research/citation-index.md#fnd-cit-0025). [https://doi.org/10.1136/jnnp-2021-326767](https://doi.org/10.1136/jnnp-2021-326767) |
+| <a id="citation-4"></a>**[4]** | Staton A, Dawson D, Merdian H, Tickle A, Walker T. Functional neurological disorder: A qualitative study exploring individuals' experiences of psychological services. *Psychology and Psychotherapy: Theory, Research and Practice*. 2024;97(1):138–156. [FND-CIT-0370](../../research/citation-index.md#fnd-cit-0370). [https://doi.org/10.1111/papt.12504](https://doi.org/10.1111/papt.12504) |
+| <a id="citation-5"></a>**[5]** | Keilholtz BM, Spencer CM. Couples therapy and intimate partner violence: Considerations, assessment, and treatment modalities. *Practice Innovations*. 2022;7(2):124–137. [FND-CIT-0371](../../research/citation-index.md#fnd-cit-0371). [https://doi.org/10.1037/pri0000176](https://doi.org/10.1037/pri0000176) |
 
 This page still needs review by people with FND, partners, sexual-health clinicians, safeguarding specialists and relationship counsellors.
 
