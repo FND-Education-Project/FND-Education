@@ -4,7 +4,7 @@
 
 # Grief, Identity, Purpose, and Social Isolation
 
-> **Editorial status:** The Person section, including its Thought–Heart–Activity reflections, is project-lead-approved for editorial preservation. Supporter and Clinician sections remain working drafts; evidence, clinical and accessibility review are pending.
+> **Editorial status:** The Person section, including its Thought–Heart–Activity reflections, and the Clinician section are project-lead-approved for editorial preservation. The Supporter section remains a working draft; evidence, clinical and accessibility review are pending.
 
 FND may interrupt work, study, parenting, friendships, independence and plans. Grieving those changes does not mean you caused them or failed to adapt.
 
@@ -172,7 +172,6 @@ You can also leave these three reflections for another time.
 
 <!-- MODULE 14 EDITORIAL SEED — December 18 approved direction; not final reader-facing text. See reference/_internal/course/module-14-relationships-identity-grief-editorial-handoff-2026-12-17.md, Section 7.
 Supporter: acknowledge what mattered before suggesting solutions; invitations and ordinary connection versus assumptions about rejection. Show practical access without redoing Module 13; no requirement that a friendship resume unchanged. Approved addition: friends can genuinely want to visit yet fear triggering an episode, especially after witnessing severe symptoms or repeatedly finding the person unavailable. Their understandable caution can persist after capacity changes; distinguish this fear from disinterest, and show how low-pressure invitations, agreed timing, a simple mutually understood plan and ordinary connection may help. Do not make friends responsible for preventing every symptom or require the person to deliver an exhaustive health briefing. Avoid generic seizure instructions and reinforce individualized safety guidance where relevant. Additional module theme (7.8): repeated perceived losses of usefulness, ordinary connection or social confidence may erode self-esteem; acknowledge loss, respect ordinary adult/peer relationships, avoid pity/overpraise. Preserve approved Person prose.
-Approved profession-specific lead (Dec 21): occupational therapy, with social work and psychological care as relevant. An independent clinical case should explore what is missed when initial self-care/independence goals are met but a valued social role remains inaccessible, including changed invitations, other people's fears, loss of confidence, and differing priorities. Avoid repeating Module 13's daily-capacity/ADL case or teaching routine OT practice as if novel. Revisit patient-chosen participation goals and the interaction of person, occupation and social environment; monitor meaningful participation and satisfaction alongside symptoms and function. Evidence leads: Rutten et al. (2025), doi:10.1007/s00415-025-12912-9; Nicholson et al. (2026), doi:10.3389/fneur.2026.1926640; McLoughlin et al. (2026), doi:10.1016/j.jpsychores.2026.112550; see handoff 7.11. Neither role-specific treatment efficacy nor causal effects of stigma are established by those designs. Individualized care, consent, and service scope remain central.
 Original generated draft retained pending section-level approval. -->
 
 Witnessing loss can help more than immediate encouragement. Try: “I can see how much that mattered.” Keep inviting the person in ways that allow cancellation, shorter visits, quiet space, mobility access or remote participation.
@@ -189,27 +188,106 @@ Do not demand gratitude, acceptance or optimism. Also do not assume a person has
 ## For Clinicians and the Care Team
 {: #for-clinicians-and-the-care-team .shareable }
 
-<!-- MODULE 14 EDITORIAL SEED — December 18 approved direction; not final reader-facing text. See reference/_internal/course/module-14-relationships-identity-grief-editorial-handoff-2026-12-17.md, Section 7.
-Clinician: distinguish grief, other distress and functional access; ask actual loss and desired outcomes. Candidate research: Gill Australian consumer survey (FND-CIT-0332 summary), Anderson (0046), Moss (0090), Jones (0048), Lauer 2026, NHS service evaluation 2021, Pick (0067), McLoughlin stigma review, existing lived-experience citations (0080/0086). Selected cohorts and correlations are not prevalence/causation; SF-36 scores not percentages. Verify original denominators, measures, applicability and prior duplication before selecting claims; see handoff 7.4. Approved additional clinical inquiry: social isolation may persist as functional access improves because others' fear and beliefs about symptom triggers or earlier availability have not changed. Ask about barriers to receiving visitors, repeated symptom explanations and whether a consent-based accessible communication or visit plan would help; treat as experience-informed questions, not a prevalence or causal claim. Additional inquiry: ask about cumulative effects of role loss, exclusion and changed social confidence; assess relevant distress and access without assuming poor self-esteem causes FND.
-Original generated draft retained pending section-level approval. -->
+### When independence isn't everything
 
-### Research quotations for review
+Martin is forty-eight and has lived with FND for three years. He experiences functional seizures, fatigue and periods of difficulty concentrating. Over the past several months, he has made considerable progress with occupational therapy.
 
-**Option 1 — Szasz et al., 2025**
+At his latest review, Martin and his therapist revisit the goals they established at the beginning of treatment. He is now preparing his own meals, managing most of his personal care and participating in more household activities. These were significant achievements, particularly given how dependent he had become following the onset of FND.
 
-> “the burden and losses of the illness”
+His therapist asks him how he feels about his progress.
 
-**Option 2 — Gatherer and Garip, 2025**
+"I'm pleased with what I can do now," Martin says. "But I don't really have much of a life."
 
-> “Finding meaning and purpose”
+Before developing FND, Martin had volunteered at his local football club. He helped organise events, knew most of the players and spent Saturday afternoons with friends watching matches.
 
-*Figure 1 — Research quotations offered for editorial selection. (*citations* [1](#citation-1), [2](#citation-2))*
+He hasn't been to the club in nearly two years.
 
-### Ask about loss without inventing cause
+His therapist asks whether returning to his voluntary work might be something he would like to work towards.
 
-Assess mood, anxiety, trauma when relevant, suicidality, isolation, role loss, finances, stigma, communication and access. Do not treat grief, distress or trauma as proof of why FND developed. Explore what the person wants supported now.
+"Not particularly," Martin replies. "I'd just like someone to ask if I'm coming on Saturday."
 
-Offer psychological care for chosen goals such as grief, adjustment, anxiety or relationships, with the same consent and diagnostic care used elsewhere. Social work, occupational therapy, peer support and practical access may address burdens that therapy alone cannot. Small qualitative studies illuminate experience but do not establish a required route from grief to acceptance. (*citations* [1](#citation-1), [2](#citation-2))
+### What are we measuring?
+
+The goals established at the beginning of Martin's rehabilitation were entirely appropriate. His independence had been severely affected, and regaining some of it mattered greatly to him.
+
+However, the circumstances under which people establish rehabilitation goals can influence what they identify as priorities. Someone who currently needs assistance getting dressed may give little thought to how they might resume friendships or participate in community life a year later.
+
+Rutten and colleagues explored this broader question in 2025 through interviews with 22 people with FND, 18 caregivers and 21 healthcare professionals.
+
+Although symptom improvement was valued across all three groups, the people with FND most frequently identified improved mental health and wellbeing as a treatment goal. Caregivers and healthcare professionals more frequently identified symptom improvement or resolution than patients did.
+
+The researchers emphasised the need for patient-centred outcome measures that could capture improvements across several areas of life, alongside clinical assessments. (*citation* [1](#citation-1))
+
+For occupational therapists, this also presents an interesting question about the timing of goal selection. Have the person's priorities changed as their circumstances have changed?
+
+Martin's original goals remain meaningful achievements, but they no longer encompass everything he hopes to gain from rehabilitation.
+
+### Understanding the loss of a social role
+
+As Martin and his therapist explore his previous involvement with the football club, several difficulties emerge.
+
+His friends had witnessed a functional seizure during one of his last visits. Initially, they had continued inviting him, but Martin had declined so often that the invitations gradually stopped. One friend later admitted that several members were worried about inadvertently triggering another seizure.
+
+Martin still considers them his friends, although he is increasingly uncertain whether they feel the same way about him.
+
+He's also become uncomfortable with the prospect of returning. He imagines people watching him for signs of a seizure, asking how he's doing or offering assistance he no longer needs.
+
+There is an interesting interaction here between Martin's functional abilities, his perception of himself and the responses of his social environment. His ability to participate has changed, but the expectations of those around him may not have changed with it.
+
+In a 2026 longitudinal study of stigma in FND, McLoughlin and colleagues found that:
+
+- 42 of 94 respondents (45%) frequently or always experienced embarrassment about their symptoms.
+- 42 of 94 respondents (45%) frequently or always felt excluded because of their symptoms.
+
+Measures of stigma did not improve significantly across the cohort over an average follow-up of seven months. (*citation* [2](#citation-2))
+
+The researchers identified the need to address stigma beyond healthcare settings.
+
+For Martin, understanding the nature of his social difficulties could substantially influence the direction of further rehabilitation. Working on his confidence, for example, may be helpful, but it would not necessarily resolve his friends' concerns about inviting him.
+
+Similarly, the presence of genuine social barriers should not prevent an assessment of depression, anxiety or other distress that might warrant additional psychological support.
+
+### Returning to a role, or finding a different one?
+
+Returning to valued occupations does not necessarily mean resuming them in their previous form.
+
+Martin's voluntary responsibilities had provided him with purpose and a sense of contribution. They had also provided something less easily measured: regular contact with people whose company he enjoyed.
+
+His therapist might initially have understood returning to the club as a progression towards resuming his former responsibilities. Martin, however, is primarily interested in recovering the social experience.
+
+Together, they consider what visiting the club would involve and whether a shorter, less demanding visit might be feasible. Martin identifies one friend with whom he would feel comfortable discussing his current abilities, limitations and concerns about attending.
+
+He may choose to explain how his symptoms have changed and what assistance, if any, he might need. His existing individual seizure safety plan can help inform that conversation without making his friends responsible for preventing his seizures.
+
+The therapist can explore with Martin whether this is an achievable occupational goal and which barriers might be addressed through further therapy, practical assistance or involvement from other professionals.
+
+Martin may ultimately decide that he would prefer a different activity or social environment. However, suggesting an alternative before understanding what he valued about his former role risks overlooking the very thing he has been grieving.
+
+### Capturing meaningful change
+
+A 2026 scoping review by Nicholson and colleagues examined 41 studies involving 1,284 adults receiving rehabilitation that included occupational therapy for FND.
+
+Although improvements were reported across several areas, the studies rarely used occupational therapy-specific outcome measures. The Canadian Occupational Performance Measure (COPM), the most frequently reported of these instruments, appeared in only eight studies.
+
+The researchers also identified difficulties in establishing the particular contribution of occupational therapy within multidisciplinary rehabilitation. Only one included study was randomised. (*citation* [3](#citation-3))
+
+For Martin, an individualised measure such as the COPM could help explore his perceived performance and satisfaction in occupations he now identifies as priorities. Although not specifically validated for FND, it offers a way of capturing aspects of his experience that symptom frequency and functional independence measures may not adequately represent.
+
+Consider two possible outcomes from further rehabilitation.
+
+In the first, Martin experiences fewer functional seizures and becomes increasingly independent at home, but remains socially isolated.
+
+In the second, his seizure frequency remains largely unchanged, but he begins spending Saturday afternoons with his friends again and occasionally helps organise club events when he feels able.
+
+Both represent potentially meaningful improvements, though different aspects of his life have benefited. Documenting them separately allows the care team to recognise what has been achieved and what difficulties may remain.
+
+### Beyond independence
+
+Occupational therapy has already helped Martin recover abilities that matter to him. His remaining difficulties do not diminish those achievements, nor do they necessarily require further occupational therapy alone.
+
+However, an assessment of his recovery that ends with his ability to care for himself would miss a substantial part of his experience of disability.
+
+Martin wants more than the ability to manage his life. He wants to have a life that he enjoys living.
 
 ***
 [For the Person With FND](#for-the-person-with-fnd)<br>
@@ -235,10 +313,11 @@ Offer psychological care for chosen goals such as grief, adjustment, anxiety or 
 
 ## Research and Sources
 
-| Citation | Figure | Full citation |
-|---|---|---|
-| <a id="citation-1"></a>**[1]** | Figure 1 | Szasz A, Korner A, McLean L. Qualitative systematic review on the lived experience of functional neurological disorder. *BMJ Neurology Open*. 2025;7(1):e000694. [FND-CIT-0080](../../research/citation-index.md#fnd-cit-0080). [https://doi.org/10.1136/bmjno-2024-000694](https://doi.org/10.1136/bmjno-2024-000694) |
-| <a id="citation-2"></a>**[2]** | Figure 1 | Gatherer C, Garip G. “Look for Glimmers Instead of Triggers”: An Exploration Into the Lived Experiences of Functional Neurological Disorder Using Interpretative Phenomenological Analysis. *Psychological Reports*. Published online June 15, 2025. [FND-CIT-0086](../../research/citation-index.md#fnd-cit-0086). [https://doi.org/10.1177/00332941251351234](https://doi.org/10.1177/00332941251351234) |
+| Citation | Full citation |
+|---|---|
+| <a id="citation-1"></a>**[1]** | Rutten S, Bradley-Westguard A, Nicholson TR, Pick S. Outcome measurement in functional neurological disorder: A qualitative study on the views of patients, caregivers and healthcare professionals. *Journal of Neurology*. 2025;272:189. [FND-CIT-0012](../../research/citation-index.md#fnd-cit-0012). [https://doi.org/10.1007/s00415-025-12912-9](https://doi.org/10.1007/s00415-025-12912-9) |
+| <a id="citation-2"></a>**[2]** | McLoughlin C, Ramsay N, Tak L, Carson A, Stone J. Stigma in functional neurological disorder; a longitudinal study. *Journal of Psychosomatic Research*. 2026;203:112550. [FND-CIT-0089](../../research/citation-index.md#fnd-cit-0089). [https://doi.org/10.1016/j.jpsychores.2026.112550](https://doi.org/10.1016/j.jpsychores.2026.112550) |
+| <a id="citation-3"></a>**[3]** | Nicholson C, Lorencatto F, Yogarajah M, Nielsen G. Occupational therapy interventions for functional neurological disorder: a scoping review. *Frontiers in Neurology*. 2026;17:1926640. [FND-CIT-0367](../../research/citation-index.md#fnd-cit-0367). [https://doi.org/10.3389/fneur.2026.1926640](https://doi.org/10.3389/fneur.2026.1926640) |
 
 This page still needs review by people with persistent or variable FND, grief specialists and suicide-safety reviewers.
 
