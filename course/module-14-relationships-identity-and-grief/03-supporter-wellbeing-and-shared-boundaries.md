@@ -4,7 +4,7 @@
 
 # Supporter Wellbeing and Shared Boundaries
 
-> **Editorial status:** The Person section, including its Thought–Heart–Activity reflections, is project-lead-approved for editorial preservation. Supporter and Clinician sections remain working drafts; evidence, clinical, safeguarding and accessibility review are pending.
+> **Editorial status:** The Person section, including its Thought–Heart–Activity reflections, and the Clinician section are project-lead-approved for editorial preservation. The Supporter section remains a working draft; evidence, clinical, safeguarding and accessibility review are pending.
 
 FND affects a network of people, but the person with FND and the supporter do not have the same illness or the same responsibilities.
 
@@ -242,7 +242,6 @@ A simple phrase such as *"Whenever you get a chance, please"* might make it a li
 
 <!-- MODULE 14 EDITORIAL SEED — December 18 approved direction; not final reader-facing text. See reference/_internal/course/module-14-relationships-identity-grief-editorial-handoff-2026-12-17.md, Section 7.
 Supporter: distinct perspective on invisible vigilance, grief, sleep, time, limits, own health and role outside care. Practical access to external support when possible, without assuming funds, relatives or respite; no clinical monitoring expectation. Empathic conversational language and emotional permission. Candidate published care-partner story (FND Connect), date at home, limited housing, fear of being a burden; verify voice and context, no acute first-aid advice or quote reuse. Acknowledge supporter's own confidence and self-esteem as roles change; their worth does not depend on providing all assistance. Avoid remarks or excessive praise that inadvertently reduce the person to a care task. Approved Person case: Owen has long noticed Natalie's sacrifices; guilt prompts him to exceed available capacity, especially for nonessential requests; distinguish time-sensitive versus flexible requests, legitimate convenience and mutual boundaries. Natalie becomes ill with flu; the care arrangement fails and both need help. Use a distinct supporter perspective on fatigue, frustration, interruptions, uncertainty, backup arrangements and quality of life without requiring the person to manage the supporter's wellbeing.
-Approved profession-specific lead (Dec 21): social work, with occupational therapy/clinical coordination as relevant. Assess assistance actually provided and required, unpredictable on-call time, hidden under-requesting, support for participation as well as essential care, caregiver capacity and contingency when the usual supporter is suddenly unavailable. Family availability is not evidence that needs are adequately met. Include unsupported people and assess realistic resources without assuming entitlement or service availability. Evidence leads: Tsamakis et al. (2023), doi:10.1002/epd2.20014; Jennum et al. (2019), doi:10.1016/j.yebeh.2019.06.024; Leochico et al. (2026), doi:10.1017/cjn.2026.10629; handoff 7.11. Keep separate screening from diagnoses, economic system estimates from personal burden, and qualitative recommendations from intervention effects.
 Original generated draft retained pending section-level approval. -->
 
 You may love the person and still be unable to provide every kind of care. Be specific: “I can drive on Tuesday, but I cannot lift you safely.” Ask clinicians for training and a written safety plan when the person consents.
@@ -259,27 +258,125 @@ Keep your own medical care, sleep, relationships and time where possible. Seek s
 ## For Clinicians and the Care Team
 {: #for-clinicians-and-the-care-team .shareable }
 
-<!-- MODULE 14 EDITORIAL SEED — December 18 approved direction; not final reader-facing text. See reference/_internal/course/module-14-relationships-identity-grief-editorial-handoff-2026-12-17.md, Section 7.
-Clinician: assess actual care demands, safe and sustainable arrangements, consent and separate private consultation, practical training/respite/referrals. Tsamakis (0087) small FS caregiver screening study, Karakis 2014 caregiver QoL, Gill survey (0332 summary), Leochico (0082) qualitative two care partners; screening not diagnoses or prevalence, no causal intervention conclusions. Source details/caveats handoff 7.4. Do not imply one family member is the treatment. Individual enquiry into distress and cumulative loss of confidence, both person and supporter where appropriate; address practical support and autonomy without assuming psychological causation. Approved Person case suggests inquiry into guilt-related under-requesting, actual available capacity, nonessential participation/quality of life, caregiver availability and contingencies when support is unexpectedly absent; do not infer causation from the fictional sequence. See handoff 7.10 for crisis-safety source lead; do not treat burden-related thoughts as a diagnostic criterion or proof of acute risk.
-Original generated draft retained pending section-level approval. -->
+### An hour of care
 
-### Research quotations for review
+Maeve is forty-three and lives with her husband, Simon. She experiences functional seizures, difficulties with walking and considerable fluctuations in her ability to manage everyday activities.
 
-**Option 1 — Tsamakis et al., 2023**
+Simon works from home and has been able to arrange much of his working day around Maeve's needs. However, his employer has recently asked him to return to the office three days a week.
 
-> “high rates of anxiety and depression”
+Maeve and Simon have approached a social worker to explore what additional assistance might be available.
 
-**Option 2 — Leochico et al., 2026**
+During the assessment, the social worker asks approximately how much time Simon spends assisting Maeve each day.
 
-> “persons with FND and their care partners”
+They consider the question together. On a relatively good day, they estimate that he might spend an hour providing assistance. On other days, particularly when Maeve experiences functional seizures, it might be considerably more.
 
-*Figure 1 — Research quotations offered for editorial selection. (*citations* [1](#citation-1), [2](#citation-2))*
+The social worker then asks Simon how long he would ordinarily feel comfortable being away from home.
 
-### Include supporters without displacing the patient
+"That depends," he replies. "Sometimes I can go out for a couple of hours. Other times, I don't even think about leaving."
 
-With consent, ask what the supporter actually does, what training they have, what feels unsafe and what respite or practical help exists. Speak to the person with FND directly and preserve private consultation time. Do not recruit relatives as unpaid therapists or adherence monitors.
+Although Simon may spend relatively little time actively providing care on some days, his ability to leave the house remains considerably restricted.
 
-Care-partner evidence in FND is very limited: the functional-seizure survey had 29 pairs, and the 2026 Ontario focus groups included only two care partners. Use these studies to justify asking, not to assume burden or prescribe one family arrangement. Address lifting, episode response, sleep, finances, safeguarding and access to social or caregiver services according to need. (*citations* [1](#citation-1), [2](#citation-2))
+### Measuring the demands of care
+
+Assessments of care needs often involve identifying activities with which someone requires assistance, how frequently assistance is needed and how long it takes to provide.
+
+However, the variable presentation of FND introduces another consideration: how predictable are those needs?
+
+Consider two people who each require approximately one hour of assistance during the day. One requires assistance with dressing and personal care each morning. The other may require assistance at several unpredictable times throughout the day.
+
+Although the total time spent providing care might be similar, the arrangements needed to meet those needs could be quite different.
+
+For Simon, much of his responsibility involves remaining available. He frequently checks whether Maeve is managing, considers her current abilities before starting another activity and sometimes rearranges meetings or delays leaving the house.
+
+This aspect of caregiving may be poorly represented by a conventional estimate of the hours of assistance he provides.
+
+It can also be difficult to appreciate the demands of an arrangement that appears to be working reasonably well, particularly when its success depends on someone continually adjusting their own life.
+
+In 2023, Tsamakis and colleagues studied 29 people with functional seizures and their caregivers. They found that 59% of the caregivers reported symptoms of depression, anxiety or both on the screening measures used. Higher caregiver burden was also associated with these difficulties.
+
+Although this was a small study and screening results do not establish psychiatric diagnoses, the authors identified several factors that could potentially be addressed in supporting caregivers. (*citation* [1](#citation-1))
+
+Understanding the nature of the responsibilities involved may help identify which aspects of a person's caregiving arrangement are contributing most to their difficulties.
+
+### The assistance that isn't being requested
+
+As the social worker explores Maeve's daily routine, she learns that some of Maeve's needs aren't reflected in Simon's account of the assistance he provides.
+
+When Simon is particularly busy, Maeve tends to attempt more activities independently. Occasionally, she postpones eating lunch because preparing something for herself feels too demanding and she doesn't want to interrupt him.
+
+Simon wasn't aware of how often this happened.
+
+Maeve explains that she already feels uncomfortable about how much his working arrangements have changed. Asking him to do something else can feel like contributing further to a problem that she already feels responsible for.
+
+The assistance someone receives, therefore, may not accurately represent the assistance they need.
+
+A person who is reluctant to request help may appear to require less assistance than someone who feels comfortable asking for it. Similarly, someone living alone may report managing independently when, in reality, certain activities are being postponed, abandoned or performed at considerable personal cost.
+
+For the social worker, exploring what happens when assistance isn't available can be as informative as documenting the assistance currently being provided.
+
+This does not require someone to demonstrate that they can manage without help. A careful account of their experiences, informed where appropriate by occupational therapy and other clinical assessments, may provide a much clearer understanding of their needs.
+
+### When an arrangement begins to change
+
+Simon and Maeve's circumstances illustrate how a change unrelated to the person's health can substantially alter their experience of disability.
+
+Maeve's symptoms haven't necessarily become more severe. Simon's availability is about to change.
+
+A scheduled morning care visit might address some of Maeve's personal care needs. However, it would not necessarily address difficulties that arise unexpectedly later in the day.
+
+The social worker may need to explore which activities can reasonably be arranged around scheduled assistance, which requests can safely wait, and which situations require more timely access to help. This may involve consultation with Maeve's care team about her functional abilities, seizure safety arrangements and communication needs.
+
+The answers could substantially influence which services are appropriate.
+
+They may also reveal gaps between the assistance someone requires and the services currently available to them. Recognising that these gaps exist is valuable even when the social worker cannot immediately resolve them.
+
+### The wider cost of an arrangement
+
+In 2019, Jennum and colleagues examined the socioeconomic consequences of functional seizures using Danish national registry data.
+
+Their study included 1,057 people diagnosed with functional seizures and 239 of their partners, alongside matched comparison groups.
+
+The researchers found that the combined annual economic costs for partners of people with functional seizures were, on average, €15,121 higher than those for the matched comparison group. These costs included healthcare expenses, reduced employment income and government benefit payments.
+
+This reflects the wider economic consequences of the illness rather than expenses paid directly by individual families. (*citation* [2](#citation-2))
+
+While those figures cannot be readily transferred to other countries or individual households, the research brings attention to consequences that extend beyond the person receiving care.
+
+Reduced working hours, changes in employment, missed appointments and the loss of opportunities for rest or recreation may all be relevant when considering the sustainability of an arrangement.
+
+Simon wants to continue supporting Maeve. However, his willingness to provide assistance and his ability to continue providing it under changing circumstances are two separate matters.
+
+### Developing sustainable arrangements
+
+Simon and Maeve may benefit from opportunities to discuss their experiences separately, as well as together. There may be concerns that neither feels comfortable expressing in front of the other.
+
+Maeve may worry that Simon feels trapped. Simon may be reluctant to acknowledge his frustrations because he knows how much Maeve already struggles with feelings of guilt.
+
+Understanding these concerns could help the social worker identify additional psychological, practical or social support that might be appropriate for either person.
+
+In a 2026 qualitative study conducted in Ontario, Canada, Leochico and colleagues explored the experiences of 11 people with FND and two care partners. Participants recommended better professional education, more integrated services, sustainable funding and greater involvement of people with lived experience in developing those services. (*citation* [3](#citation-3))
+
+Their recommendations also highlight difficulties that cannot be resolved solely through better communication within a family.
+
+For Simon and Maeve, a sustainable arrangement may involve several sources of assistance rather than transferring all of Simon's responsibilities to another individual. It might also include opportunities for Maeve to participate in activities she enjoys and for Simon to pursue interests unrelated to caregiving.
+
+Even where resources are limited, these remain legitimate goals when assessing people's needs and advocating for appropriate services.
+
+### Looking beyond the existing arrangement
+
+A family member's ability to meet someone's needs today can sometimes conceal the extent of those needs from the professionals involved in their care.
+
+In Maeve's case, Simon's availability has allowed her to manage at home. It has not necessarily reduced her need for assistance.
+
+An effective assessment should help make those needs visible without requiring either person to reach a point where their existing arrangement can no longer cope.
+
+### Looking back and moving forward
+
+Throughout this module, we've explored some of the less visible consequences of living with FND. Improvements in functional abilities may coexist with profound losses of identity and purpose. Changes in memory and communication may gradually undermine a person's confidence in their own judgment. Successful family care arrangements may conceal both unmet needs and considerable demands on those providing assistance.
+
+These difficulties can also influence the person's interactions with healthcare professionals.
+
+In our next module, we'll explore how healthcare teams can facilitate meaningful patient participation, particularly when the very symptoms for which someone is seeking care make it difficult for them to communicate, remember information or advocate for themselves.
 
 ***
 [For the Person With FND](#for-the-person-with-fnd)<br>
@@ -305,10 +402,11 @@ Care-partner evidence in FND is very limited: the functional-seizure survey had 
 
 ## Research and Sources
 
-| Citation | Figure | Full citation |
-|---|---|---|
-| <a id="citation-1"></a>**[1]** | Figure 1 | Tsamakis K, Teagarden DL, Villarreal HK, et al. Depression and anxiety in caregivers of patients with functional seizures. *Epileptic Disorders*. 2023;25(2):200–208. [FND-CIT-0087](../../research/citation-index.md#fnd-cit-0087). [https://doi.org/10.1002/epd2.20014](https://doi.org/10.1002/epd2.20014) |
-| <a id="citation-2"></a>**[2]** | Figure 1 | Leochico CFG, Kashif D, Bhatt H, et al. Challenges and care recommendations of persons with functional neurological disorder and care partners: a qualitative study. *Canadian Journal of Neurological Sciences*. Published online July 23, 2026:1–12. [FND-CIT-0082](../../research/citation-index.md#fnd-cit-0082). [https://doi.org/10.1017/cjn.2026.10629](https://doi.org/10.1017/cjn.2026.10629) |
+| Citation | Full citation |
+|---|---|
+| <a id="citation-1"></a>**[1]** | Tsamakis K, Teagarden DL, Villarreal HK, et al. Depression and anxiety in caregivers of patients with functional seizures. *Epileptic Disorders*. 2023;25(2):200–208. [FND-CIT-0087](../../research/citation-index.md#fnd-cit-0087). [https://doi.org/10.1002/epd2.20014](https://doi.org/10.1002/epd2.20014) |
+| <a id="citation-2"></a>**[2]** | Jennum P, Ibsen R, Kjellberg J. Welfare consequences for people diagnosed with nonepileptic seizures: A matched nationwide study in Denmark. *Epilepsy & Behavior*. 2019;98:59–65. [FND-CIT-0372](../../research/citation-index.md#fnd-cit-0372). [https://doi.org/10.1016/j.yebeh.2019.06.024](https://doi.org/10.1016/j.yebeh.2019.06.024) |
+| <a id="citation-3"></a>**[3]** | Leochico CFG, Kashif D, Bhatt H, et al. Challenges and care recommendations of persons with functional neurological disorder and care partners: a qualitative study. *Canadian Journal of Neurological Sciences*. Published online July 23, 2026:1–12. [FND-CIT-0082](../../research/citation-index.md#fnd-cit-0082). [https://doi.org/10.1017/cjn.2026.10629](https://doi.org/10.1017/cjn.2026.10629) |
 
 This page still needs review by people with FND, unpaid supporters, carer organisations, social workers and safeguarding specialists.
 
