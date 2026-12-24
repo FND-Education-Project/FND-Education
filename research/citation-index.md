@@ -93,7 +93,7 @@ This table gives every source a stable project ID. Course pages repeat a compact
 | [FND-CIT-0083](#fnd-cit-0083) | Silva & Silva, 2026 | Systematic review and meta-analysis | diagnostic communication, understanding, written information | [Module 19 overview](../course/part-5-living-with-fnd/module-19-healthcare-communication-and-self-advocacy/README.md); [appointments](../course/part-5-living-with-fnd/module-19-healthcare-communication-and-self-advocacy/01-preparing-for-and-communicating-during-appointments.md); [records](../course/part-5-living-with-fnd/module-19-healthcare-communication-and-self-advocacy/02-records-written-plans-second-opinions-and-follow-up.md); [communication breakdown](../course/part-5-living-with-fnd/module-19-healthcare-communication-and-self-advocacy/03-when-healthcare-communication-breaks-down.md); [handbook contents](../course/part-6-long-term-management/module-22-building-your-personal-fnd-handbook/01-what-belongs-in-the-personal-fnd-handbook.md); [safety summary](../course/part-6-long-term-management/module-22-building-your-personal-fnd-handbook/02-building-using-and-reviewing-the-handbook.md); [handbook review](../course/part-6-long-term-management/module-22-building-your-personal-fnd-handbook/03-using-protecting-and-updating-the-handbook.md); [History of FND](../reference/history-of-fnd.md); [Professional roles](../reference/professional-roles-in-fnd-care.md); [Finding Your Way Through the Reference Library](../course/module-08-recognizing-symptoms-and-finding-information/03-finding-your-way-through-the-reference-library.md) |
 | [FND-CIT-0084](#fnd-cit-0084) | Woodward et al., 2023 | Online survey study | functional seizures, work difficulties, restrictions, benefits | [Module 20 overview](../course/part-5-living-with-fnd/module-20-work-disability-and-community-participation/README.md); [work and school](../course/part-5-living-with-fnd/module-20-work-disability-and-community-participation/01-work-school-disability-and-accommodations.md) |
 | [FND-CIT-0085](#fnd-cit-0085) | Mohammadi et al., 2026 | Cross-sectional tertiary-clinic study | falls, injuries, multidimensional assessment | [Module 17 overview](../course/part-5-living-with-fnd/module-17-daily-living-accessibility-and-equipment/README.md); [mobility and falls](../course/part-5-living-with-fnd/module-17-daily-living-accessibility-and-equipment/02-mobility-aids-wheelchairs-seating-and-fall-safety.md); [functional-gait equipment and fall planning](../reference/recovery-techniques/functional_gait_disorder/12-mobility-aids-guarding-and-fall-planning.md) |
-| [FND-CIT-0086](#fnd-cit-0086) | Gatherer & Garip, 2025 | Qualitative interview study | isolation, grief, peer support, hope and purpose | [Module 18 overview](../course/part-5-living-with-fnd/module-18-relationships-identity-and-grief/README.md); [grief and identity](../course/part-5-living-with-fnd/module-18-relationships-identity-and-grief/01-grief-identity-purpose-and-social-isolation.md); [relationships](../course/part-5-living-with-fnd/module-18-relationships-identity-and-grief/02-relationships-intimacy-boundaries-and-supporter-wellbeing.md); [community participation](../course/part-5-living-with-fnd/module-20-work-disability-and-community-participation/02-community-participation-meaningful-roles-and-variable-capacity.md); [guilt and receiving help](../reference/biopsychosocial-experiences/04-guilt-dependence-and-receiving-help.md); [unpredictability and overload](../reference/biopsychosocial-experiences/05-unpredictability-overload-and-trusting-your-body.md) |
+| [FND-CIT-0086](#fnd-cit-0086) | Gatherer & Garip, 2025 | Qualitative interview study | isolation, grief, peer support, hope and purpose | [Module 18 overview](../course/part-5-living-with-fnd/module-18-relationships-identity-and-grief/README.md); [grief and identity](../course/part-5-living-with-fnd/module-18-relationships-identity-and-grief/01-grief-identity-purpose-and-social-isolation.md); [relationships](../course/part-5-living-with-fnd/module-18-relationships-identity-and-grief/02-relationships-intimacy-boundaries-and-supporter-wellbeing.md); [community participation](../course/part-5-living-with-fnd/module-20-work-disability-and-community-participation/02-community-participation-meaningful-roles-and-variable-capacity.md); [guilt and receiving help](../reference/biopsychosocial-experiences/04-guilt-dependence-and-receiving-help.md); [unpredictability and overload](../reference/biopsychosocial-experiences/05-unpredictability-overload-and-trusting-your-body.md); [Lesson 43](../course/module-14-relationships-identity-and-grief/01-grief-identity-purpose-and-social-isolation.md); [Lesson 44](../course/module-14-relationships-identity-and-grief/02-relationships-intimacy-boundaries-and-supporter-wellbeing.md) |
 | [FND-CIT-0087](#fnd-cit-0087) | Tsamakis et al., 2023 | Cross-sectional caregiver study | functional seizures, caregiver wellbeing | [supporter wellbeing](../course/part-5-living-with-fnd/module-18-relationships-identity-and-grief/03-supporter-wellbeing-and-shared-boundaries.md); [guilt and receiving help](../reference/biopsychosocial-experiences/04-guilt-dependence-and-receiving-help.md); [Lesson 45](../course/module-14-relationships-identity-and-grief/03-supporter-wellbeing-and-shared-boundaries.md) |
 | [FND-CIT-0088](#fnd-cit-0088) | Pritomanova et al., 2026 | Qualitative interview study | diagnosis, care, agency, day-to-day burden and hope | [community participation](../course/part-5-living-with-fnd/module-20-work-disability-and-community-participation/02-community-participation-meaningful-roles-and-variable-capacity.md); [unpredictability and overload](../reference/biopsychosocial-experiences/05-unpredictability-overload-and-trusting-your-body.md) |
 | [FND-CIT-0089](#fnd-cit-0089) | Mcloughlin et al., 2026 | Longitudinal observational study | stigma, healthcare and work concerns | [work and school](../course/part-5-living-with-fnd/module-20-work-disability-and-community-participation/01-work-school-disability-and-accommodations.md); [self-doubt and variable disability](../reference/biopsychosocial-experiences/03-self-doubt-legitimacy-and-dignity-in-variable-disability.md); [Lesson 43](../course/module-14-relationships-identity-and-grief/01-grief-identity-purpose-and-social-isolation.md) |
@@ -215,6 +215,10 @@ This table gives every source a stable project ID. Course pages repeat a compact
 | [FND-CIT-0370](#fnd-cit-0370) | Staton et al., 2024 | Qualitative interview study | FND, psychological services, stigma, disclosure, therapeutic trust | [Lesson 44](../course/module-14-relationships-identity-and-grief/02-relationships-intimacy-boundaries-and-supporter-wellbeing.md) |
 | [FND-CIT-0371](#fnd-cit-0371) | Keilholtz and Spencer, 2022 | Clinical practice review | intimate partner violence, private assessment, safety of joint therapy | [Lesson 44](../course/module-14-relationships-identity-and-grief/02-relationships-intimacy-boundaries-and-supporter-wellbeing.md) |
 | [FND-CIT-0372](#fnd-cit-0372) | Jennum et al., 2019 | Matched nationwide observational registry study | functional seizures, partner socioeconomic impact, welfare and healthcare costs | [Lesson 45](../course/module-14-relationships-identity-and-grief/03-supporter-wellbeing-and-shared-boundaries.md) |
+| [FND-CIT-0373](#fnd-cit-0373) | Robinson, 2026 | Published first-person community account | identity, grief, continuing interests | [Lesson 43](../course/module-14-relationships-identity-and-grief/01-grief-identity-purpose-and-social-isolation.md) |
+| [FND-CIT-0374](#fnd-cit-0374) | Rawlings et al., 2017 | Qualitative analysis of written participant accounts | functional seizures, self-worth, family and parenting roles | [Lesson 45](../course/module-14-relationships-identity-and-grief/03-supporter-wellbeing-and-shared-boundaries.md) |
+| [FND-CIT-0375](#fnd-cit-0375) | Matthew, 2026 | Published caregiver community account | caregiver self-worth, respite, relationships, limits | [Lesson 45](../course/module-14-relationships-identity-and-grief/03-supporter-wellbeing-and-shared-boundaries.md) |
+| [FND-CIT-0376](#fnd-cit-0376) | NHS | Authoritative UK public guidance | young carers, education, friendships, adult care responsibilities | [Lesson 45](../course/module-14-relationships-identity-and-grief/03-supporter-wellbeing-and-shared-boundaries.md) |
 
 ## Functional speech and voice detailed-page citation use map
 
@@ -1167,6 +1171,8 @@ Use this cross-sectional tertiary-clinic study of 100 people with motor FND for 
 Gatherer C, Garip G. “Look for Glimmers Instead of Triggers”: An Exploration Into the Lived Experiences of Functional Neurological Disorder Using Interpretative Phenomenological Analysis. *Psychological Reports*. Published online June 15, 2025. [https://doi.org/10.1177/00332941251351234](https://doi.org/10.1177/00332941251351234)
 
 Use this interview study of 12 adults recruited through a UK charity's social media for accounts of isolation, stigma, family, peer support, grief, acceptance, hope and purpose. It is a small, self-selected qualitative sample and does not show one required emotional path or treatment.
+
+**Additional current use:** [Lesson 43](../course/module-14-relationships-identity-and-grief/01-grief-identity-purpose-and-social-isolation.md); [Lesson 44](../course/module-14-relationships-identity-and-grief/02-relationships-intimacy-boundaries-and-supporter-wellbeing.md).
 
 ## FND-CIT-0087
 
@@ -3719,5 +3725,40 @@ Keilholtz BM, Spencer CM. Couples therapy and intimate partner violence: Conside
 Jennum P, Ibsen R, Kjellberg J. Welfare consequences for people diagnosed with nonepileptic seizures: A matched nationwide study in Denmark. *Epilepsy & Behavior*. 2019;98:59–65. [https://doi.org/10.1016/j.yebeh.2019.06.024](https://doi.org/10.1016/j.yebeh.2019.06.024).
 
 **Evidence type:** Danish registry study (2011–2016): 1,057 patients and 2,113 matched controls; 239 adult partners and 471 matched control partners. Additional annual combined direct and indirect costs including public transfers estimated at EUR 15,121 for partners compared with controls. Not an estimate of family out-of-pocket expenses, personal financial loss, current prices or universal costs. Association and system-specific data, not evidence of causation or intervention efficacy.
+
+**Current use:** [Lesson 45](../course/module-14-relationships-identity-and-grief/03-supporter-wellbeing-and-shared-boundaries.md).
+
+## FND-CIT-0373
+
+Robinson T. Life isn’t over just different now. *FND Connect*. September 8, 2026. [https://fndconnect.org.uk/stories/life-isn-t-over-just-different-now/](https://fndconnect.org.uk/stories/life-isn-t-over-just-different-now/).
+
+**Evidence type:** Individual public account of living with FND and retaining the importance of outdoor activities; not scientific evidence or a prediction of recovery.
+
+**Current use:** [Lesson 43](../course/module-14-relationships-identity-and-grief/01-grief-identity-purpose-and-social-isolation.md).
+
+
+## FND-CIT-0374
+
+Rawlings GH, Brown I, Stone B, Reuber M. Written accounts of living with psychogenic nonepileptic seizures: A thematic analysis. *Seizure*. 2017;50:83–91. [https://doi.org/10.1016/j.seizure.2017.06.006](https://doi.org/10.1016/j.seizure.2017.06.006).
+
+**Evidence type:** 19 participants with functional seizures wrote accounts; Table 3 Q7 provides an individual account of changed identity as a husband and father. This is qualitative experience, not a prevalence estimate.
+
+**Current use:** [Lesson 45](../course/module-14-relationships-identity-and-grief/03-supporter-wellbeing-and-shared-boundaries.md).
+
+
+## FND-CIT-0375
+
+Matthew. I didn't have FND — but it rewired my whole life. *FND Connect*. July 27, 2026. [https://fndconnect.org.uk/stories/i-didn-t-have-fnd-but-it-rewired-my-whole-life/](https://fndconnect.org.uk/stories/i-didn-t-have-fnd-but-it-rewired-my-whole-life/).
+
+**Evidence type:** Public care-partner account quoted only for the experience of needing rest and remaining committed. Do not use other passages as clinical or first-aid guidance; the quotation makes no clinical claim.
+
+**Current use:** [Lesson 45](../course/module-14-relationships-identity-and-grief/03-supporter-wellbeing-and-shared-boundaries.md).
+
+
+## FND-CIT-0376
+
+NHS. Being a young carer: your rights. UK guidance. [https://www.nhs.uk/social-care-and-support/support-and-benefits-for-carers/being-a-young-carer-your-rights/](https://www.nhs.uk/social-care-and-support/support-and-benefits-for-carers/being-a-young-carer-your-rights/).
+
+**Evidence type:** General safeguarding and age-appropriate caregiving guidance; UK legal rights and service entitlements are jurisdiction-specific and are not asserted as universally applicable.
 
 **Current use:** [Lesson 45](../course/module-14-relationships-identity-and-grief/03-supporter-wellbeing-and-shared-boundaries.md).
