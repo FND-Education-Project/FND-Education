@@ -4,7 +4,7 @@
 
 # Supporter Wellbeing and Shared Boundaries
 
-> **Editorial status:** The Person section, including its Thought–Heart–Activity reflections, and the Clinician section are project-lead-approved for editorial preservation. The Supporter section remains a working draft; evidence, clinical, safeguarding and accessibility review are pending.
+> **Editorial status:** All three audience sections, including the Person's Thought–Heart–Activity reflections, are project-lead-approved for editorial preservation. Evidence, clinical, safeguarding and accessibility review are pending.
 
 FND affects a network of people, but the person with FND and the supporter do not have the same illness or the same responsibilities.
 
@@ -172,6 +172,10 @@ But a relationship isn't an account in which every act of kindness needs to be r
 
 You need not earn the assistance you require by finding ways to make yourself useful to the person providing it. Nor do you need to wait until you are experiencing particularly severe symptoms before feeling entitled to ask for something that might make your day a little more enjoyable.
 
+If you are a parent, needing more assistance yourself may change some of the things you are able to do with your children. One father with functional seizures described how those changes affected how he saw himself:
+
+> “I don't feel like the husband and father I use to be.” (*citation* [4](#citation-4))
+
 ### Still my sister
 
 Owen had noticed something else about their relationship.
@@ -230,6 +234,14 @@ Consider how you might distinguish between asking for something you need immedia
 
 A simple phrase such as *"Whenever you get a chance, please"* might make it a little easier to ask for things you would otherwise be reluctant to ask for.
 
+### Looking back and moving forward
+
+Throughout this module, we've explored how FND can change our friendships, relationships and the way we see ourselves. We may have lost abilities, interests or responsibilities that once meant a great deal to us. We may also find ourselves needing more help than we ever imagined.
+
+Through all these changes, our thoughts, wishes and needs continue to matter.
+
+In our next module, we'll look at how we can make ourselves heard when meeting with healthcare professionals, even when our symptoms make communicating and remembering information particularly difficult.
+
 ***
 [For the Person With FND](#for-the-person-with-fnd)<br>
 [For Family, Friends, and Other Supporters](#for-family-friends-and-other-supporters)<br>
@@ -240,14 +252,149 @@ A simple phrase such as *"Whenever you get a chance, please"* might make it a li
 ## For Family, Friends, and Other Supporters
 {: #for-family-friends-and-other-supporters .shareable }
 
-<!-- MODULE 14 EDITORIAL SEED — December 18 approved direction; not final reader-facing text. See reference/_internal/course/module-14-relationships-identity-grief-editorial-handoff-2026-12-17.md, Section 7.
-Supporter: distinct perspective on invisible vigilance, grief, sleep, time, limits, own health and role outside care. Practical access to external support when possible, without assuming funds, relatives or respite; no clinical monitoring expectation. Empathic conversational language and emotional permission. Candidate published care-partner story (FND Connect), date at home, limited housing, fear of being a burden; verify voice and context, no acute first-aid advice or quote reuse. Acknowledge supporter's own confidence and self-esteem as roles change; their worth does not depend on providing all assistance. Avoid remarks or excessive praise that inadvertently reduce the person to a care task. Approved Person case: Owen has long noticed Natalie's sacrifices; guilt prompts him to exceed available capacity, especially for nonessential requests; distinguish time-sensitive versus flexible requests, legitimate convenience and mutual boundaries. Natalie becomes ill with flu; the care arrangement fails and both need help. Use a distinct supporter perspective on fatigue, frustration, interruptions, uncertainty, backup arrangements and quality of life without requiring the person to manage the supporter's wellbeing.
-December 24 direction approved: invite friends of caregivers to occasionally take on one ordinary responsibility (without needing training in FND care); include a family with a parent who has FND and both a young and teenage child, addressing the parental role, children’s experiences, and adult responsibility for care and safety. See handoff 7.15. Preserve existing approved Person and Clinician sections.
-Original generated draft retained pending section-level approval. -->
+### Being available
 
-You may love the person and still be unable to provide every kind of care. Be specific: “I can drive on Tuesday, but I cannot lift you safely.” Ask clinicians for training and a written safety plan when the person consents.
+Supporting someone with FND can involve considerably more than providing assistance with everyday activities.
 
-Keep your own medical care, sleep, relationships and time where possible. Seek support for your distress without making the person with FND the only place you can put it. In an emergency or unsafe situation, get appropriate outside help.
+There may be mornings when the person needs relatively little from you. You might spend much of that time reading, working or doing things around the house. Nevertheless, you're aware that their circumstances could change quite quickly.
+
+Perhaps you've become accustomed to listening for changes in the way they're walking, noticing when they're having difficulty speaking or checking how they're managing before deciding whether to go out.
+
+Even when you're not providing assistance, some of your attention may still be occupied by the responsibilities of caring for someone.
+
+Having two hours during which nobody needs your help isn't necessarily the same as having two hours to yourself.
+
+### Can you give me a minute?
+
+When Natalie first began supporting Owen, she was surprised by how often she was interrupted while doing ordinary things.
+
+Sometimes she'd just sat down with a cup of coffee. Other times she'd been in the middle of a telephone conversation or trying to finish something she'd started earlier that morning.
+
+On one occasion, she'd barely returned from getting something for Owen when he called her again.
+
+"What now?" she replied, rather more impatiently than she'd intended.
+
+Owen apologised.
+
+Natalie immediately felt guilty. She knew he hadn't chosen to need her assistance.
+
+If you've been supporting someone for some time, you may recognise both of those feelings. It is quite possible to understand someone's need for assistance while feeling frustrated by the number of occasions on which you're called upon to provide it.
+
+Being able to discuss when assistance is needed, what can wait and how you might arrange things differently can make some of these experiences easier for both of you.
+
+However, there may also be times when your frustration is telling you something about how much you're trying to manage.
+
+Matthew, a partner and caregiver, described the guilt that can accompany wanting some time to yourself:
+
+> “Wanting rest is not the same as wanting out.” (*citation* [5](#citation-5))
+
+### Who looks after you?
+
+When Natalie became ill with the flu, one of the things she worried about was how Owen would manage while she recovered.
+
+She hadn't really considered how she would manage.
+
+You may have become so accustomed to arranging your life around another person's needs that you find yourself postponing your own medical appointments, overlooking difficulties you're experiencing or simply accepting that there are things you no longer have much opportunity to do.
+
+Perhaps other people frequently tell you how wonderful you are for everything you do.
+
+While that's certainly nice to hear, it may also make it a little more difficult to admit that you're struggling.
+
+In a 2023 study involving 29 people with functional seizures and their caregivers, researchers found that 59% of the caregivers reported symptoms of anxiety, depression or both on screening questionnaires.
+
+Although this was a small study, it gives us another reason to take seriously the difficulties we may be experiencing ourselves. (*citation* [1](#citation-1))
+
+You need not wait until you're unable to continue providing care before considering whether some additional assistance might be helpful.
+
+Looking after someone you love doesn't require you to become less important.
+
+### When a parent has FND
+
+Some of the challenges we've been discussing can become particularly complicated when there are children in the household.
+
+Hannah has FND and lives with her husband, Mark, and their two children, seven-year-old Sophie and fifteen-year-old Oliver.
+
+One Saturday afternoon, Mark overheard Oliver telling a friend that he couldn't come over.
+
+"Mum's having a bad day, so I'd better stay home."
+
+Mark hadn't asked Oliver to stay. In fact, he'd arranged his afternoon so that he could be at home with Hannah.
+
+It made him wonder how many other occasions Oliver had decided not to do something because he was worried about his mother.
+
+Meanwhile, Sophie had begun asking whether her mum was feeling poorly because she'd been too noisy.
+
+Both children were trying to make sense of what was happening in their family, but in quite different ways.
+
+Younger children may need relatively simple explanations of what is happening to their parent, along with opportunities to ask questions. Older children may understand considerably more about FND while quietly taking on responsibilities that the adults haven't asked them to assume.
+
+It's quite reasonable for children to help around the house. However, they should not become responsible for managing a parent's symptoms or providing care that requires an adult.
+
+They also need opportunities to enjoy their friendships, attend school and pursue their own interests without feeling guilty about leaving their parent at home. (*citation* [6](#citation-6))
+
+Where a parent needs assistance caring for younger children or circumstances leave an older child assuming considerable caregiving responsibilities, it may be worth discussing the family's needs with the care team or a social worker.
+
+### Still their mum
+
+There was another aspect of their changing family life that Mark hadn't fully appreciated.
+
+Hannah missed collecting Sophie from school and hearing all about her day on the journey home. She missed taking Oliver shopping, even though he'd always been remarkably reluctant to be seen shopping with his mother.
+
+She also missed being the person her children came to when something was wrong.
+
+As Mark had assumed more of the household responsibilities, the children had increasingly begun approaching him about things that had very little to do with Hannah's illness.
+
+If you're supporting a parent with FND, consider which aspects of parenting particularly matter to them and how you might help preserve those opportunities.
+
+Perhaps you can take care of preparing dinner while they help their child with a school project. You might bring the family together somewhere comfortable for a conversation or find another way for them to participate in an important family occasion.
+
+Having difficulty carrying out some parental responsibilities doesn't mean someone has lost their ability to be a parent.
+
+### Just one thing
+
+If you have a friend who provides regular care for someone with FND, you might occasionally find yourself wondering what you could do to help.
+
+You need not be familiar with their care arrangements or know very much about FND.
+
+Perhaps you're going grocery shopping and could collect a few things for them. Maybe you could mow their lawn, prepare an extra portion of dinner or take their children to a weekend activity, with their parents' agreement.
+
+You might simply offer to do one of these things once in a while.
+
+Someone who spends much of their day caring for another person may particularly appreciate having one less thing to think about.
+
+And if you're the person receiving such an offer, it's okay to accept it.
+
+### Making room for your own life
+
+There may be things you particularly miss doing since you began supporting someone with FND.
+
+Perhaps you've always enjoyed working in your garden, meeting friends for coffee or spending an afternoon doing absolutely nothing of any consequence.
+
+Having some time for yourself isn't something you need to justify by explaining how it will make you a better caregiver. These things were part of your life before you began providing care, and they can remain important to you.
+
+Finding opportunities to pursue them may require additional help or changes to your existing arrangements. Such assistance isn't always readily available, and finding it can be frustrating in itself.
+
+Nevertheless, your needs deserve consideration, including when you're discussing care arrangements with healthcare professionals.
+
+### Something other than care
+
+There was something Natalie particularly enjoyed about watching television with Owen.
+
+Her brother had always been very competitive when it came to quiz shows. He was also spectacularly wrong on a remarkably regular basis.
+
+For a little while, she could simply enjoy teasing him about it.
+
+Hopefully, there will continue to be moments in your relationship when neither of you is particularly occupied by the other's health or needs.
+
+After all, there was probably a time when you'd have described your relationship with this person without mentioning caregiving at all.
+
+That relationship still matters.
+
+### Looking back and moving forward
+
+Throughout this module, we've looked at some of the less visible losses experienced by people with FND and those who support them. We've considered how relationships can change and how we can continue to recognise each other's needs without losing sight of the people we care about.
+
+In our next module, we'll explore how you can help someone communicate with their healthcare team, while ensuring that their own voice continues to be heard.
 
 ***
 [For the Person With FND](#for-the-person-with-fnd)<br>
@@ -408,6 +555,9 @@ In our next module, we'll explore how healthcare teams can facilitate meaningful
 | <a id="citation-1"></a>**[1]** | Tsamakis K, Teagarden DL, Villarreal HK, et al. Depression and anxiety in caregivers of patients with functional seizures. *Epileptic Disorders*. 2023;25(2):200–208. [FND-CIT-0087](../../research/citation-index.md#fnd-cit-0087). [https://doi.org/10.1002/epd2.20014](https://doi.org/10.1002/epd2.20014) |
 | <a id="citation-2"></a>**[2]** | Jennum P, Ibsen R, Kjellberg J. Welfare consequences for people diagnosed with nonepileptic seizures: A matched nationwide study in Denmark. *Epilepsy & Behavior*. 2019;98:59–65. [FND-CIT-0372](../../research/citation-index.md#fnd-cit-0372). [https://doi.org/10.1016/j.yebeh.2019.06.024](https://doi.org/10.1016/j.yebeh.2019.06.024) |
 | <a id="citation-3"></a>**[3]** | Leochico CFG, Kashif D, Bhatt H, et al. Challenges and care recommendations of persons with functional neurological disorder and care partners: a qualitative study. *Canadian Journal of Neurological Sciences*. Published online July 23, 2026:1–12. [FND-CIT-0082](../../research/citation-index.md#fnd-cit-0082). [https://doi.org/10.1017/cjn.2026.10629](https://doi.org/10.1017/cjn.2026.10629) |
+| <a id="citation-4"></a>**[4]** | Rawlings GH, Brown I, Stone B, Reuber M. Written accounts of living with psychogenic nonepileptic seizures: A thematic analysis. *Seizure*. 2017;50:83–91. [FND-CIT-0374](../../research/citation-index.md#fnd-cit-0374). [https://doi.org/10.1016/j.seizure.2017.06.006](https://doi.org/10.1016/j.seizure.2017.06.006) |
+| <a id="citation-5"></a>**[5]** | Matthew. I didn't have FND — but it rewired my whole life. *FND Connect*. July 27, 2026. [FND-CIT-0375](../../research/citation-index.md#fnd-cit-0375). [https://fndconnect.org.uk/stories/i-didn-t-have-fnd-but-it-rewired-my-whole-life/](https://fndconnect.org.uk/stories/i-didn-t-have-fnd-but-it-rewired-my-whole-life/). Lived experience only; not clinical or first-aid guidance. |
+| <a id="citation-6"></a>**[6]** | NHS. Being a young carer: your rights. UK guidance. [FND-CIT-0376](../../research/citation-index.md#fnd-cit-0376). [https://www.nhs.uk/social-care-and-support/support-and-benefits-for-carers/being-a-young-carer-your-rights/](https://www.nhs.uk/social-care-and-support/support-and-benefits-for-carers/being-a-young-carer-your-rights/). Jurisdiction-specific rights are not generalized. |
 
 This page still needs review by people with FND, unpaid supporters, carer organisations, social workers and safeguarding specialists.
 
