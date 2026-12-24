@@ -124,6 +124,10 @@ Perhaps you are someone who loves making people laugh, enjoys learning about his
 
 You might find ways to be involved with something you enjoy that weren't available to you before. However, your interests don't have to result in an achievement, a project or even an activity.
 
+Tiffany, who has FND, described how important it was to her that she could still enjoy being outdoors:
+
+> “it’s a part of me that hasn’t been taken away from me” (*citation* [4](#citation-4))
+
 You are allowed to enjoy music without making music. And your worth as a person doesn't depend on how useful you are to other people.
 
 ### Still one of the gang
@@ -219,6 +223,14 @@ Consider what it might be like to meet someone new when you have FND.
 You're enjoying a conversation, discovering that you have some interests in common and perhaps thinking that you've made a new friend. Then comes the prospect of having to explain your limitations, your symptoms and the arrangements that might need to be made before you can spend time together.
 
 For some people with FND, maintaining friendships can begin to feel like quite a lot of work.
+
+In 2025, researchers Gatherer and Garip interviewed twelve people with FND about their experiences. Some described becoming so exhausted by repeatedly explaining their illness that they found it easier to stop seeing certain people.
+
+As one participant put it:
+
+> “You get exhausted from explaining yourself…” (*citation* [5](#citation-5))
+
+Perhaps this gives us another reason to consider why a friend might not be getting in touch as often as they once did.
 
 If you're already familiar with someone's needs, there may be things you can do to make spending time together a little easier. Even something as simple as remembering that mornings are generally better for them can spare them another explanation.
 
@@ -416,6 +428,8 @@ Martin wants more than the ability to manage his life. He wants to have a life t
 | <a id="citation-1"></a>**[1]** | Rutten S, Bradley-Westguard A, Nicholson TR, Pick S. Outcome measurement in functional neurological disorder: A qualitative study on the views of patients, caregivers and healthcare professionals. *Journal of Neurology*. 2025;272:189. [FND-CIT-0012](../../research/citation-index.md#fnd-cit-0012). [https://doi.org/10.1007/s00415-025-12912-9](https://doi.org/10.1007/s00415-025-12912-9) |
 | <a id="citation-2"></a>**[2]** | McLoughlin C, Ramsay N, Tak L, Carson A, Stone J. Stigma in functional neurological disorder; a longitudinal study. *Journal of Psychosomatic Research*. 2026;203:112550. [FND-CIT-0089](../../research/citation-index.md#fnd-cit-0089). [https://doi.org/10.1016/j.jpsychores.2026.112550](https://doi.org/10.1016/j.jpsychores.2026.112550) |
 | <a id="citation-3"></a>**[3]** | Nicholson C, Lorencatto F, Yogarajah M, Nielsen G. Occupational therapy interventions for functional neurological disorder: a scoping review. *Frontiers in Neurology*. 2026;17:1926640. [FND-CIT-0367](../../research/citation-index.md#fnd-cit-0367). [https://doi.org/10.3389/fneur.2026.1926640](https://doi.org/10.3389/fneur.2026.1926640) |
+| <a id="citation-4"></a>**[4]** | Robinson T. Life isn’t over just different now. *FND Connect*. September 8, 2026. [FND-CIT-0373](../../research/citation-index.md#fnd-cit-0373). [https://fndconnect.org.uk/stories/life-isn-t-over-just-different-now/](https://fndconnect.org.uk/stories/life-isn-t-over-just-different-now/). Lived-experience account. |
+| <a id="citation-5"></a>**[5]** | Gatherer C, Garip G. “Look for Glimmers Instead of Triggers”: An Exploration Into the Lived Experiences of Functional Neurological Disorder Using Interpretative Phenomenological Analysis. *Psychological Reports*. Published online June 15, 2025. [FND-CIT-0086](../../research/citation-index.md#fnd-cit-0086). [https://doi.org/10.1177/00332941251351234](https://doi.org/10.1177/00332941251351234) |
 
 This page still needs review by people with persistent or variable FND, grief specialists and suicide-safety reviewers.
 
