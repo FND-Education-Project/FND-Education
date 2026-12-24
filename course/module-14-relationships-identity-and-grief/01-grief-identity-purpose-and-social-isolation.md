@@ -4,7 +4,7 @@
 
 # Grief, Identity, Purpose, and Social Isolation
 
-> **Editorial status:** The Person section, including its Thought–Heart–Activity reflections, and the Clinician section are project-lead-approved for editorial preservation. The Supporter section remains a working draft; evidence, clinical and accessibility review are pending.
+> **Editorial status:** All three audience sections, including the Person's Thought–Heart–Activity reflections, are project-lead-approved for editorial preservation. Evidence, clinical and accessibility review are pending.
 
 FND may interrupt work, study, parenting, friendships, independence and plans. Grieving those changes does not mean you caused them or failed to adapt.
 
@@ -170,13 +170,111 @@ You can also leave these three reflections for another time.
 ## For Family, Friends, and Other Supporters
 {: #for-family-friends-and-other-supporters .shareable }
 
-<!-- MODULE 14 EDITORIAL SEED — December 18 approved direction; not final reader-facing text. See reference/_internal/course/module-14-relationships-identity-grief-editorial-handoff-2026-12-17.md, Section 7.
-Supporter: acknowledge what mattered before suggesting solutions; invitations and ordinary connection versus assumptions about rejection. Show practical access without redoing Module 13; no requirement that a friendship resume unchanged. Approved addition: friends can genuinely want to visit yet fear triggering an episode, especially after witnessing severe symptoms or repeatedly finding the person unavailable. Their understandable caution can persist after capacity changes; distinguish this fear from disinterest, and show how low-pressure invitations, agreed timing, a simple mutually understood plan and ordinary connection may help. Do not make friends responsible for preventing every symptom or require the person to deliver an exhaustive health briefing. Avoid generic seizure instructions and reinforce individualized safety guidance where relevant. Additional module theme (7.8): repeated perceived losses of usefulness, ordinary connection or social confidence may erode self-esteem; acknowledge loss, respect ordinary adult/peer relationships, avoid pity/overpraise. Preserve approved Person prose.
-Original generated draft retained pending section-level approval. -->
+### Letting someone grieve
 
-Witnessing loss can help more than immediate encouragement. Try: “I can see how much that mattered.” Keep inviting the person in ways that allow cancellation, shorter visits, quiet space, mobility access or remote participation.
+When someone you care about has lost something that matters to them, it's quite natural to want to help them feel better. You might encourage them to look for new interests, recognise the things they're still able to do or look forward to what they might regain through rehabilitation.
 
-Do not demand gratitude, acceptance or optimism. Also do not assume a person has stopped caring because they cannot reply or attend reliably.
+Before doing any of those things, though, it may help to understand a little more about what they've lost.
+
+Imagine a friend telling you how much they miss going to work. You might assume that they miss their profession, when what they particularly miss is having lunch with their colleagues, being asked for their advice or having something to tell their family about when they get home.
+
+Finding another activity might give them something enjoyable to do, but it wouldn't necessarily give them back what they're missing.
+
+Sometimes, the most helpful thing you can offer is a conversation in which they can talk about those losses without feeling that they need to end the conversation on a positive note.
+
+### We thought we were helping
+
+After visiting Jules, Imogen spoke to the other members of the band.
+
+"She actually wants to hear about rehearsals," she told them. "I think we've been upsetting her more by not telling her anything."
+
+One of the others admitted that he'd been considering visiting Jules for some time. However, the last time they'd spent an afternoon together, her symptoms had become quite pronounced.
+
+"I'd feel terrible if I went over there and made her ill again."
+
+Imogen understood his concern. She'd had similar thoughts herself.
+
+The funny thing was that Jules would probably have been quite pleased to learn that her friends had been thinking about visiting her. Instead, she'd been left wondering whether they were still interested in her friendship.
+
+### Are you still up for visitors?
+
+Perhaps you've had experiences similar to those of Jules's friends. You may have called several times, only to discover that the person wasn't feeling well enough to talk. You might have visited them and witnessed something that frightened you.
+
+Those experiences can influence your willingness to visit long afterwards, even if the person's circumstances have changed considerably in the meantime.
+
+One of the simplest ways of addressing this is to talk to your friend about it.
+
+"I've been wanting to come over for a while, but I'm not quite sure when would be a good time for you."
+
+You may discover that they've become considerably better at recognising their limitations or that they've worked out ways of making visits more manageable.
+
+If you're particularly concerned about their symptoms, it's perfectly reasonable to ask what they would like you to know. They may already have arrangements in place for managing difficulties that arise during a visit.
+
+You need not become an expert in FND to visit a friend, nor should they feel that they have to guarantee that their symptoms won't occur before you're comfortable visiting them.
+
+### The conversations we used to have
+
+Consider what it might be like to meet someone new when you have FND.
+
+You're enjoying a conversation, discovering that you have some interests in common and perhaps thinking that you've made a new friend. Then comes the prospect of having to explain your limitations, your symptoms and the arrangements that might need to be made before you can spend time together.
+
+For some people with FND, maintaining friendships can begin to feel like quite a lot of work.
+
+If you're already familiar with someone's needs, there may be things you can do to make spending time together a little easier. Even something as simple as remembering that mornings are generally better for them can spare them another explanation.
+
+You may also have noticed how easily conversations with someone who has been ill for a long time become conversations about their health.
+
+Asking how they're feeling can certainly convey that you care about them. But remember the other conversations you've enjoyed together, too. Perhaps you're both following the same television series, have grandchildren of a similar age or have spent years disagreeing about which football team is better.
+
+Those interests haven't necessarily disappeared.
+
+### Please keep asking me
+
+It can become a little discouraging to continue inviting someone to something when they rarely accept.
+
+You might begin wondering whether you're making them feel pressured or reminding them of something they're unable to do.
+
+However, being invited to something and being able to attend it can have quite different meanings for the person receiving the invitation.
+
+One tells them that someone would enjoy their company. The other depends on what they're able to manage.
+
+It may be worth asking your friend how they feel about receiving invitations. They might appreciate being included in group messages even when they know they probably won't be able to attend. Alternatively, there may be certain events they would rather not hear about for a while.
+
+If arrangements allow, letting someone decide on the day whether they're able to join you can also make accepting an invitation considerably easier.
+
+### Little reminders
+
+Imagine that someone you've known for years was once particularly good at something. Perhaps they were the person everyone went to for computer advice, enjoyed cooking elaborate meals or could seemingly repair anything.
+
+Now, through no choice of their own, they can rarely do those things.
+
+They may already be finding it difficult to know where they fit among their friends and family. Being repeatedly reminded of their former abilities, or finding that other people no longer turn to them for anything, can gradually affect their self-esteem.
+
+That doesn't mean you need to find things for them to do so that they can feel useful. Something you particularly appreciate about them may have very little to do with their abilities.
+
+Perhaps you enjoy their sense of humour, their perspective on things or simply the feeling of being in the company of someone you've known for a long time.
+
+These are things worth expressing occasionally, particularly when someone is finding it difficult to recognise their own value.
+
+### Your friendship has changed, too
+
+You may also miss some of the things you used to do together.
+
+Perhaps you went fishing every summer, spent Saturday mornings shopping or regularly met for a walk. You may feel disappointed when you realise that some of those experiences might not be possible anymore.
+
+It's understandable to miss them. You can acknowledge what has changed without blaming yourself or your friend for it.
+
+Sometimes, you may discover other ways of enjoying each other's company. At other times, you might simply enjoy talking about the experiences you've shared over the years.
+
+And if you become concerned about how deeply your friend is struggling with their losses, offering to help them find additional emotional support may be more helpful than trying to find all the answers yourself.
+
+### Still a friend
+
+When Imogen visited Jules, she hadn't been able to give Jules back her place behind the drums. She hadn't changed Jules's symptoms or resolved the difficulties she was facing.
+
+But she had given Jules something important that afternoon: a reason to feel that she was still part of the lives of the people she cared about.
+
+Sometimes, that is one of the most valuable things a friend can offer.
 
 ***
 [For the Person With FND](#for-the-person-with-fnd)<br>
