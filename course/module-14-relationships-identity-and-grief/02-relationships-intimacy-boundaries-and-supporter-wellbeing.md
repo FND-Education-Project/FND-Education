@@ -128,6 +128,10 @@ She appreciated his help, but lately she had begun feeling more like someone Ell
 
 She wanted to feel attractive to him. She hadn't been feeling particularly attractive herself.
 
+One participant in a 2025 study described how her relationship with her husband had changed after he became her caregiver:
+
+> “we now see each other in a completely different light.” (*citation* [6](#citation-6))
+
 > **Intimacy:** Emotional or physical closeness between people. It can include affection, sharing private thoughts and feelings, and other expressions of closeness.
 
 Changes in sensation, pain, fatigue, movement difficulties and other symptoms can affect physical intimacy. You may find yourself wanting the same closeness you've always enjoyed but experience difficulties participating in it.
@@ -299,6 +303,8 @@ Neither of them particularly wanted the relationship to remain this way, but bot
 One evening, Jenna told Elliot how much she missed feeling like his wife rather than someone he was looking after.
 
 It hadn't occurred to Elliot that some of the assistance he provided, although very much needed, could also affect how Jenna felt about herself within their relationship.
+
+In a study of people with functional seizures, researchers found that difficulties with family roles were linked with a poorer quality of life, even after taking into account how long they had been ill, how often they experienced seizures and their symptoms of depression. (*citation* [1](#citation-1)) That doesn't tell us which difficulties came first, but it gives us another reason to talk about how roles have changed, rather than focusing entirely on the symptoms.
 
 Understanding each other's feelings helped them see some of their experiences differently. It didn't necessarily resolve the physical difficulties Jenna was experiencing.
 
@@ -489,6 +495,7 @@ For Daniel, therapy may provide something he has gradually lost in other areas o
 | <a id="citation-3"></a>**[3]** | Baker J, Barnett C, Cavalli L, et al. Management of functional communication, swallowing, cough and related disorders: consensus recommendations for speech and language therapy. *Journal of Neurology, Neurosurgery & Psychiatry*. 2021;92(10):1112–1125. [FND-CIT-0025](../../research/citation-index.md#fnd-cit-0025). [https://doi.org/10.1136/jnnp-2021-326767](https://doi.org/10.1136/jnnp-2021-326767) |
 | <a id="citation-4"></a>**[4]** | Staton A, Dawson D, Merdian H, Tickle A, Walker T. Functional neurological disorder: A qualitative study exploring individuals' experiences of psychological services. *Psychology and Psychotherapy: Theory, Research and Practice*. 2024;97(1):138–156. [FND-CIT-0370](../../research/citation-index.md#fnd-cit-0370). [https://doi.org/10.1111/papt.12504](https://doi.org/10.1111/papt.12504) |
 | <a id="citation-5"></a>**[5]** | Keilholtz BM, Spencer CM. Couples therapy and intimate partner violence: Considerations, assessment, and treatment modalities. *Practice Innovations*. 2022;7(2):124–137. [FND-CIT-0371](../../research/citation-index.md#fnd-cit-0371). [https://doi.org/10.1037/pri0000176](https://doi.org/10.1037/pri0000176) |
+| <a id="citation-6"></a>**[6]** | Gatherer C, Garip G. “Look for Glimmers Instead of Triggers”: An Exploration Into the Lived Experiences of Functional Neurological Disorder Using Interpretative Phenomenological Analysis. *Psychological Reports*. Published online June 15, 2025. [FND-CIT-0086](../../research/citation-index.md#fnd-cit-0086). [https://doi.org/10.1177/00332941251351234](https://doi.org/10.1177/00332941251351234) |
 
 This page still needs review by people with FND, partners, sexual-health clinicians, safeguarding specialists and relationship counsellors.
 
