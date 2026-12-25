@@ -885,45 +885,55 @@ For one aid, write: **goal — benefit — burden — review date**. If the aid 
 
 [Source lesson](../../../course/module-14-relationships-identity-and-grief/01-grief-identity-purpose-and-social-isolation.md) · Module 14
 
-**Earlier questions** (source heading: *Questions*)
+**Thought** (source heading: *Something to think about*)
 
-#### What loss do you wish other people would acknowledge without trying to fix it?
+What was Jules grieving besides the loss of her ability to play the drums in the band?
 
-#### What part of you is still yours, even when symptoms change what you can do?
+**Heart** (source heading: *How might that feel?*)
 
-**Activity** (source heading: *One small thing you can do*)
+How might Jules have felt when she discovered that her friends had stopped inviting her because they thought they were protecting her feelings?
 
-Finish one sentence: “Today, I am still someone who _____.” It can be as ordinary as “notices birds” or “cares about my friend.” Stop if the exercise feels false or painful.
+**Activity** (source heading: *One small step*)
 
-If grief becomes unbearable, you feel unable to stay safe or you are thinking of suicide, seek urgent local crisis or emergency help. Psychological support can help with suffering; it does not mean FND is imagined or caused by your thoughts.
+Think of something you enjoy or something about yourself that you like. It need not be something you're currently able to do. You don't have to do anything with it today.
+
+You can also leave these three reflections for another time.
 
 ### Lesson 44 — Relationships, Intimacy, and Boundaries
 
 [Source lesson](../../../course/module-14-relationships-identity-and-grief/02-relationships-intimacy-boundaries-and-supporter-wellbeing.md) · Module 14
 
-**Earlier questions** (source heading: *Questions*)
+**Thought** (source heading: *Something to think about*)
 
-#### What kind of closeness helps you feel like yourself rather than like a patient?
+Why did Jenna begin questioning both her own memory and Elliot's intentions?
 
-#### Which boundary is hardest to say when you need help from the same person?
+**Heart** (source heading: *How might that feel?*)
 
-**Activity** (source heading: *One small thing you can do*)
+How might being repeatedly corrected by someone affect your confidence, even when you feel quite certain that you've remembered something correctly?
 
-Choose a calm moment and finish: “When _____ happens, I need _____.” The other person may also name a need. Pause if the conversation becomes unsafe, coercive or too overwhelming.
+**Activity** (source heading: *One small step*)
+
+Think of one way you would like other people to communicate with you when you're having difficulty expressing yourself. You don't have to discuss it with anyone today.
+
+*If you'd like to learn more about Elliot's experience, you're welcome to continue reading the story in the [Supporter section below](../../../course/module-14-relationships-identity-and-grief/02-relationships-intimacy-boundaries-and-supporter-wellbeing.md#for-family-friends-and-other-supporters).*
 
 ### Lesson 45 — Supporter Wellbeing and Shared Boundaries
 
 [Source lesson](../../../course/module-14-relationships-identity-and-grief/03-supporter-wellbeing-and-shared-boundaries.md) · Module 14
 
-**Earlier questions** (source heading: *Questions*)
+**Thought** (source heading: *Something to think about*)
 
-#### Which kind of help makes you feel supported, and which kind makes you feel watched?
+Why did Owen find it easier to ask for assistance when he was experiencing the warning signs of a functional seizure than when he simply wanted the television remote?
 
-#### What would make it easier for both you and your supporter to say, “We need more help”?
+**Heart** (source heading: *How might that feel?*)
 
-**Activity** (source heading: *One small thing you can do*)
+How might Owen have felt when Natalie, despite being ill herself, needed to assist him during his functional seizure?
 
-Agree one sentence for a difficult moment, such as: “Please sit nearby but do not ask questions yet.” Write one boundary for each person. If care is unsafe or either person feels threatened, seek outside professional or safeguarding help.
+**Activity** (source heading: *One small step*)
+
+Consider how you might distinguish between asking for something you need immediately and something that can wait.
+
+A simple phrase such as *"Whenever you get a chance, please"* might make it a little easier to ask for things you would otherwise be reluctant to ask for.
 
 
 ## Module 15
@@ -932,15 +942,17 @@ Agree one sentence for a difficult moment, such as: “Please sit nearby but do 
 
 [Source lesson](../../../course/module-15-healthcare-communication-and-self-advocacy/01-preparing-for-and-communicating-during-appointments.md) · Module 15
 
-**Earlier questions** (source heading: *Questions*)
+**Thought** (source heading: *Something to think about*)
 
-#### What do you most need the clinician to understand about your life, not only your symptoms?
+Have you ever decided not to mention something during an appointment because of what you thought the doctor might think of you?
 
-#### What happens to your thinking or speech in appointments, and what would make that easier?
+**Heart** (source heading: *How might that feel?*)
 
-**Activity** (source heading: *One small thing you can do*)
+How would you respond if a friend felt embarrassed about needing as much medical care as you do?
 
-Write only: “Today I need help with _____.” If that is all you can prepare, it is enough. New or urgent symptoms still need appropriate assessment rather than being folded automatically into FND.
+**Activity** (source heading: *One small step*)
+
+Think of one concern you've hesitated to discuss. What might you tell yourself that would make it a little easier to bring it up?
 
 ### Lesson 47 — Records, Written Plans, and Follow-Up
 

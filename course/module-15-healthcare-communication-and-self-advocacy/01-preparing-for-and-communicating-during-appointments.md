@@ -4,7 +4,7 @@
 
 # Prepare for and Communicate During Appointments
 
-> **Working draft:** This page was automatically generated and is looking for [contributors and reviewers](https://fnd-education-project.github.io/FND-Education/).
+> **Editorial status:** Person section, including its Thought–Heart–Activity reflections, approved for editorial preservation on December 25, 2026. Supporter and Clinician sections remain working drafts. Evidence, clinical and accessibility reviews are pending.
 
 Appointments ask for memory, speech, timing, travel and concentration—exactly the things that may be difficult. A short note can carry some of that load.
 
@@ -18,53 +18,155 @@ Appointments ask for memory, speech, timing, travel and concentration—exactly 
 ## For the Person With FND
 {: #for-the-person-with-fnd .shareable }
 
-### Definition
+### Another appointment
 
-An **appointment summary** is a one-page or shorter note containing the information most needed for this visit. It is not your entire medical history.
+Graham has become quite familiar with medical appointments. Over the years, he's learned the names of medications, neurological conditions, parts of the nervous system and medical tests he never knew existed.
 
-![Three stages of an appointment: before, bring a short summary; during, agree priorities; after, record the plan.](../../assets/illustrations/module-19-page-1-appointments.svg)
+Sometimes he surprises himself with the vocabulary he uses when speaking with doctors. Before developing FND, he probably wouldn't have understood half of what he's now able to discuss.
 
-*Illustration: preparation is support, not a test. You can use only the part that helps.*
+But there are times when he leaves an appointment wondering why he didn't say the things he'd intended to say.
 
-### If you read only one thing
+Today, his friend Lena is driving him to see Dr. Singh.
 
-Put your main reason for coming near the top. You do not have to tell everything in perfect order to deserve care.
+### On the way there
 
-### A small structure
+"What are we talking to him about today?" Lena asks.
 
-Before the visit, write:
+Graham describes some difficulties he's been experiencing with walking. He's particularly concerned about what happens when he's been out of the house for a while.
 
-1. **Today I most need help with:** one problem or decision.
-2. **What is new or different:** include when it changed and any safety concern.
-3. **What helps communication:** more time, written questions, quiet, a break or a support person.
+"Didn't you want to ask him about that last time?"
 
-During the visit, you can say, “I may lose words or memory. Please write the plan.” Ask what is known, what remains uncertain and what happens next. Afterward, add only the agreed action and who is responsible.
+"Yeah. We had a lot of other things to discuss, though."
 
-Research suggests that clear, empathic explanations repeated over time may improve understanding or satisfaction, but evidence that one communication method changes recovery is weak. Good communication is still part of respectful care. (*citation* [1](#citation-1))
+Graham has found appointments increasingly frustrating. He sometimes feels that every time he visits Dr. Singh, he's bringing another problem for him to deal with.
 
-### Community experiences for review
+"I don't want to go in there with another great big list of complaints," he tells Lena.
 
-**Option 1 — bring support**
+"Well, what would you most like some help with?"
 
-> “don’t be afraid to have a family member or friend to support you”
+As they talk, Graham realises that he hasn't really explained to Dr. Singh how much his walking difficulties are restricting his outings.
 
-— One person's appointment advice. [Read the public source](https://www.reddit.com/r/FND/comments/1vdyjnt/i_cant_walk_or_take_care_of_basic_needs_and/).
+He's certainly mentioned having difficulty walking. But that isn't quite the same thing.
 
-**Option 2 — too little explanation**
+When they arrive, Lena makes a short note of the concerns Graham wants to discuss.
 
-> “I was told next to nothing, given no expectations”
+### Wouldn't you know it!
 
-— One person's account of diagnosis and follow-up. [Read the public source](https://www.reddit.com/r/FND/comments/1c35psh/tips_for_navigating_the_nhs/).
+Graham is having a particularly good morning. He's able to walk into Dr. Singh's office with considerably less difficulty than he's experienced on some recent outings.
 
-### Questions
+"How's the walking been?" Dr. Singh asks.
 
-#### What do you most need the clinician to understand about your life, not only your symptoms?
+"Not too bad."
 
-#### What happens to your thinking or speech in appointments, and what would make that easier?
+Graham immediately regrets his answer. What was he thinking? They've just spent part of the journey discussing how difficult it's been.
 
-### One small thing you can do
+But he's already answered, and Dr. Singh has moved on to another question.
 
-Write only: “Today I need help with _____.” If that is all you can prepare, it is enough. New or urgent symptoms still need appropriate assessment rather than being folded automatically into FND.
+Graham wonders whether he should go back to it. He feels a little foolish correcting himself, especially now that they're discussing something else.
+
+The conversation continues.
+
+### Finding the words
+
+As the appointment progresses, Graham begins having more difficulty following the conversation.
+
+Lena reminds him of something he'd mentioned earlier.
+
+"Oh! And when the pharmacy called!" Graham interrupts.
+
+He's suddenly remembered struggling to follow a telephone conversation. He's concerned that if he waits until Lena finishes speaking, he'll forget it again.
+
+By the time he's finished explaining what happened, Dr. Singh has several questions for him.
+
+Graham is becoming increasingly tired. He notices Dr. Singh glance at the time.
+
+*He's probably got somebody else waiting. I've taken up enough of his time.*
+
+### What are we telling ourselves?
+
+Have you ever found yourself thinking something similar?
+
+Perhaps you've wanted to ask a doctor to explain something again, but worried that you'd appear unintelligent.
+
+Maybe you've been feeling quite well during an appointment and wondered whether your concerns were worth mentioning after all.
+
+You might also have stopped mentioning a symptom because you don't believe there's anything more the doctor can do about it. Even when there isn't a treatment that makes a symptom go away, knowing how it's affecting your life may help your care team identify other ways to help, or recognise a change that needs assessment.
+
+In a study of people living with FND, a participant described why they sometimes withheld information during psychological treatment:
+
+> "I just thought no one's going to believe me." (*citation* [3](#citation-3))
+
+Previous experiences can influence what we say, what we leave unsaid and even what we think about ourselves.
+
+Sometimes we're so accustomed to having certain thoughts that we hardly notice them anymore.
+
+But imagine if Graham's friend Lena had been the person needing medical care. Would he consider her a nuisance for asking a question? Would he tell her that walking well that morning meant her difficulties yesterday weren't worth discussing?
+
+Probably not.
+
+Could he allow himself a little of that same consideration?
+
+### One more thing
+
+Graham looks down at the notes Lena made in the car. He still hasn't discussed his main concern.
+
+"Um, sorry. The walking…"
+
+Dr. Singh looks up.
+
+"It's actually been quite difficult lately."
+
+Graham explains what happened on a recent shopping trip. He managed reasonably well when he first arrived, but later needed considerable help getting back to the car.
+
+Dr. Singh asks him a few questions. They discuss whether any assessment or changes to his existing care might be appropriate.
+
+There isn't an immediate solution, but at least they're now discussing the problem Graham wanted help with.
+
+He still feels somewhat uncomfortable having brought the conversation back to his walking. Perhaps he'll find it easier another time. For today, he's glad he mentioned it.
+
+### Making appointments more manageable
+
+Graham's memory difficulties are just one of the many ways FND can affect participation in healthcare.
+
+You might find the lighting uncomfortable, become increasingly fatigued or notice that your speech is becoming more difficult. Perhaps you're struggling to remain seated comfortably, yet you hesitate to ask whether you can change your position.
+
+Nobody wants to spend an appointment thinking about all these things while also trying to discuss their health.
+
+One useful part of preparing for an appointment might be thinking about what has prevented you from participating in previous ones.
+
+Perhaps it's worth remembering:
+
+- I can ask for a question to be repeated.
+- I can mention that a symptom is becoming difficult to manage.
+- I can be unsure about something without feeling foolish.
+- I can bring someone to help me communicate.
+- I can ask whether there's another opportunity to discuss something we haven't had time for.
+
+If expressing these things is difficult, a few words on a note or an agreed signal with your supporter might be enough to get the conversation started.
+
+### A different way to prepare
+
+On the way home, Graham thinks about how close he came to leaving the appointment without mentioning his biggest concern.
+
+He had spent quite a bit of time preparing what he wanted to discuss. Perhaps he could also spend a little time preparing for the thoughts that sometimes prevent him from discussing those things.
+
+We've learned a great deal about recognising the changes in our symptoms and finding ways to manage everyday difficulties. Recognising some of the thoughts that affect our decisions may give us another useful way to adapt.
+
+You need not become a confident speaker or a skilled medical advocate to make use of these ideas. Even recognising one thought and considering it differently may help you take a small step towards getting the care you need.
+
+In our next lesson, we'll explore how to keep track of what happens during appointments and what needs to happen afterwards.
+
+### Something to think about
+
+Have you ever decided not to mention something during an appointment because of what you thought the doctor might think of you?
+
+### How might that feel?
+
+How would you respond if a friend felt embarrassed about needing as much medical care as you do?
+
+### One small step
+
+Think of one concern you've hesitated to discuss. What might you tell yourself that would make it a little easier to bring it up?
 
 ***
 [For the Person With FND](#for-the-person-with-fnd)<br>
@@ -127,6 +229,7 @@ Communication access may require extra processing time, quiet, alternative commu
 |---|---|---|
 | <a id="citation-1"></a>**[1]** | Figure 1 | Silva AF, Silva B. Diagnostic communication in functional neurological disorder: a systematic review and meta-analysis of patient acceptance and clinical outcomes. *Patient Education and Counseling*. 2026;152:109826. [FND-CIT-0083](../../research/citation-index.md#fnd-cit-0083). [https://doi.org/10.1016/j.pec.2026.109826](https://doi.org/10.1016/j.pec.2026.109826) |
 | <a id="citation-2"></a>**[2]** | Figure 1 | Leochico CFG, Kashif D, Bhatt H, et al. Challenges and care recommendations of persons with functional neurological disorder and care partners: a qualitative study. *Canadian Journal of Neurological Sciences*. Published online July 23, 2026:1–12. [FND-CIT-0082](../../research/citation-index.md#fnd-cit-0082). [https://doi.org/10.1017/cjn.2026.10629](https://doi.org/10.1017/cjn.2026.10629) |
+| <a id="citation-3"></a>**[3]** | — | Staton A, Dawson D, Merdian H, Tickle A, Walker T. Functional neurological disorder: A qualitative study exploring individuals' experiences of psychological services. *Psychology and Psychotherapy: Theory, Research and Practice*. 2024;97(1):138–156. [FND-CIT-0370](../../research/citation-index.md#fnd-cit-0370). [https://doi.org/10.1111/papt.12504](https://doi.org/10.1111/papt.12504) |
 
 This page still needs review by people with cognitive or communication symptoms, clinicians and appointment-accessibility specialists.
 
