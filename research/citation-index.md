@@ -212,7 +212,7 @@ This table gives every source a stable project ID. Course pages repeat a compact
 | [FND-CIT-0367](#fnd-cit-0367) | Nicholson et al., 2026 | Scoping review | occupational therapy, multidisciplinary rehabilitation, outcome measurement, occupational participation | [Lesson 43](../course/module-14-relationships-identity-and-grief/01-grief-identity-purpose-and-social-isolation.md) |
 | [FND-CIT-0368](#fnd-cit-0368) | LaFrance et al., 2011 | Comparative observational study | functional seizures, family roles, health-related quality of life | [Lesson 44](../course/module-14-relationships-identity-and-grief/02-relationships-intimacy-boundaries-and-supporter-wellbeing.md) |
 | [FND-CIT-0369](#fnd-cit-0369) | Green et al., 2017 | Comparative observational study | functional seizures, attachment, relationship quality, distress | [Lesson 44](../course/module-14-relationships-identity-and-grief/02-relationships-intimacy-boundaries-and-supporter-wellbeing.md) |
-| [FND-CIT-0370](#fnd-cit-0370) | Staton et al., 2024 | Qualitative interview study | FND, psychological services, stigma, disclosure, therapeutic trust | [Lesson 44](../course/module-14-relationships-identity-and-grief/02-relationships-intimacy-boundaries-and-supporter-wellbeing.md) |
+| [FND-CIT-0370](#fnd-cit-0370) | Staton et al., 2024 | Qualitative interview study | FND, psychological services, stigma, disclosure, therapeutic trust | [Lesson 44](../course/module-14-relationships-identity-and-grief/02-relationships-intimacy-boundaries-and-supporter-wellbeing.md); [Lesson 46](../course/module-15-healthcare-communication-and-self-advocacy/01-preparing-for-and-communicating-during-appointments.md) |
 | [FND-CIT-0371](#fnd-cit-0371) | Keilholtz and Spencer, 2022 | Clinical practice review | intimate partner violence, private assessment, safety of joint therapy | [Lesson 44](../course/module-14-relationships-identity-and-grief/02-relationships-intimacy-boundaries-and-supporter-wellbeing.md) |
 | [FND-CIT-0372](#fnd-cit-0372) | Jennum et al., 2019 | Matched nationwide observational registry study | functional seizures, partner socioeconomic impact, welfare and healthcare costs | [Lesson 45](../course/module-14-relationships-identity-and-grief/03-supporter-wellbeing-and-shared-boundaries.md) |
 | [FND-CIT-0373](#fnd-cit-0373) | Robinson, 2026 | Published first-person community account | identity, grief, continuing interests | [Lesson 43](../course/module-14-relationships-identity-and-grief/01-grief-identity-purpose-and-social-isolation.md) |
@@ -891,6 +891,8 @@ Thomas ST, Thomas ET, Schembri E, Lehn AC, Palmer DDG. Treatment outcomes in fun
 
 Use this source for pooled evidence that longer symptom duration was associated with modestly smaller improvement in some motor and physical quality-of-life outcomes, while meaningful gains remained possible across chronicity. Do not use the group-level association to predict an individual's prognosis, deny care, or imply that time alone determines outcome.
 
+**Additional current use:** [Lesson 47](../course/module-15-healthcare-communication-and-self-advocacy/02-records-written-plans-second-opinions-and-follow-up.md) (Person: improvement can remain possible in long-standing FND; no prediction for an individual).
+
 ## FND-CIT-0052
 
 Fasano A, Valadas A, Bhatia KP, et al. Psychogenic facial movement disorders: clinical features and associated conditions. *Movement Disorders*. 2012;27(12):1544–1551. [https://doi.org/10.1002/mds.25190](https://doi.org/10.1002/mds.25190)
@@ -1143,6 +1145,8 @@ Use this Ontario focus-group study for accounts of delayed or dismissed diagnosi
 **Module 8 current use (claim-level evidence check November 7, 2026; access limits in the Work audit):** [Lesson 25](../course/module-08-recognizing-symptoms-and-finding-information/02-similar-experiences-different-features.md).
 
 **Additional current use:** [Lesson 45](../course/module-14-relationships-identity-and-grief/03-supporter-wellbeing-and-shared-boundaries.md).
+
+**Additional current use:** [Lesson 47](../course/module-15-healthcare-communication-and-self-advocacy/02-records-written-plans-second-opinions-and-follow-up.md) (Person: fragmented care and participants' recommendations; qualitative and not population estimates).
 
 ## FND-CIT-0083
 
@@ -3709,7 +3713,7 @@ Staton A, Dawson D, Merdian H, Tickle A, Walker T. Functional neurological disor
 
 **Evidence type:** Fifteen UK participants interviewed; themes include internalized stigma, self-doubt, selective disclosure, educating professionals and therapeutic trust. Authors recommend FND-informed, lived-experience co-produced training and systemic counter-stigma work. Does not specifically study relationship therapy, estimate prevalence or establish effectiveness.
 
-**Current use:** [Lesson 44](../course/module-14-relationships-identity-and-grief/02-relationships-intimacy-boundaries-and-supporter-wellbeing.md).
+**Current use:** [Lesson 44](../course/module-14-relationships-identity-and-grief/02-relationships-intimacy-boundaries-and-supporter-wellbeing.md); [Lesson 46](../course/module-15-healthcare-communication-and-self-advocacy/01-preparing-for-and-communicating-during-appointments.md). The Lesson 46 Person excerpt is from a participant's description of holding back symptoms during talking therapy (not a study of general medical appointments).
 
 
 ## FND-CIT-0371
@@ -3762,3 +3766,19 @@ NHS. Being a young carer: your rights. UK guidance. [https://www.nhs.uk/social-c
 **Evidence type:** General safeguarding and age-appropriate caregiving guidance; UK legal rights and service entitlements are jurisdiction-specific and are not asserted as universally applicable.
 
 **Current use:** [Lesson 45](../course/module-14-relationships-identity-and-grief/03-supporter-wellbeing-and-shared-boundaries.md).
+
+## FND-CIT-0377
+
+Anonymous community member. (Rant) If I wasn’t already exhausted the medical system sure has made me. *r/FND*. November 13, 2026. [Public post](https://www.reddit.com/r/FND/comments/1xvl3fo/rant_if_i_wasnt_already_exhausted_the_medical/).
+
+**Evidence type:** Public first-person account of being sent repeatedly between services, not evidence of prevalence or diagnostic accuracy. Exact excerpt “Been a year now with back and forth and no help.” and date surfaced in search results. Direct original retrieval unavailable during drafting; reverify during the independent quotation audit.
+
+**Current use:** [Lesson 47](../course/module-15-healthcare-communication-and-self-advocacy/02-records-written-plans-second-opinions-and-follow-up.md).
+
+## FND-CIT-0378
+
+Gilmour GS, Nielsen G, Teodoro T, et al. Management of functional neurological disorder. *Journal of Neurology*. 2020;267:2164–2172. [https://doi.org/10.1007/s00415-020-09772-w](https://doi.org/10.1007/s00415-020-09772-w).
+
+**Evidence type:** Management-focused narrative review synthesising heterogeneous evidence on long-term symptoms, treatment and interdisciplinary care. Use for the existence of persistent symptoms and disability, not an individual prognosis or a claim that further treatment cannot help.
+
+**Current use:** [Lesson 47](../course/module-15-healthcare-communication-and-self-advocacy/02-records-written-plans-second-opinions-and-follow-up.md).
