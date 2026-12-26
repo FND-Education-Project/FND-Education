@@ -216,7 +216,7 @@ Communication access may require extra processing time, quiet, alternative commu
 ***
 
 <!-- NAV-CONTEXT:START -->
-**Continue:** [Next page: Records, Written Plans, and Follow-Up](02-records-written-plans-second-opinions-and-follow-up.md)
+**Continue:** [Next page: Keeping Your Healthcare Connected](02-records-written-plans-second-opinions-and-follow-up.md)
 
 **Navigate:** [← Module overview](README.md) · [Course](../README.md) · [Site Map](../../SITEMAP.md)
 <!-- NAV-CONTEXT:END -->

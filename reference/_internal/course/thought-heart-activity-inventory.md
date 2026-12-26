@@ -954,19 +954,21 @@ How would you respond if a friend felt embarrassed about needing as much medical
 
 Think of one concern you've hesitated to discuss. What might you tell yourself that would make it a little easier to bring it up?
 
-### Lesson 47 — Records, Written Plans, and Follow-Up
+### Lesson 47 — Keeping Your Healthcare Connected
 
 [Source lesson](../../../course/module-15-healthcare-communication-and-self-advocacy/02-records-written-plans-second-opinions-and-follow-up.md) · Module 15
 
-**Earlier questions** (source heading: *Questions*)
+**Thought** (source heading: *Something to think about*)
 
-#### Which part of your health story is hardest to hold in memory or explain repeatedly?
+Nadia wondered whether she was giving up on herself. What other explanations might there be for why she wasn't making further progress?
 
-#### What uncertainty would feel safer if it were written down honestly?
+**Heart** (source heading: *How might that feel?*)
 
-**Activity** (source heading: *One small thing you can do*)
+If you were already doing your best, how might it feel to be told that you should be doing a little more each day?
 
-After one visit, write three lines: **decision — next action — when to review**. If a record contains a factual error, copy the exact wording before contacting the service so you do not have to reconstruct it from memory.
+**Activity** (source heading: *One small step*)
+
+Think of something you'd like to be able to do more easily. What could you ask your healthcare team to help you with, even if your symptoms didn't go away?
 
 ### Lesson 48 — When Healthcare Communication Breaks Down
 
