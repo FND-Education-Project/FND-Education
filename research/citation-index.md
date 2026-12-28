@@ -3782,3 +3782,27 @@ Gilmour GS, Nielsen G, Teodoro T, et al. Management of functional neurological d
 **Evidence type:** Management-focused narrative review synthesising heterogeneous evidence on long-term symptoms, treatment and interdisciplinary care. Use for the existence of persistent symptoms and disability, not an individual prognosis or a claim that further treatment cannot help.
 
 **Current use:** [Lesson 47](../course/module-15-healthcare-communication-and-self-advocacy/02-records-written-plans-second-opinions-and-follow-up.md).
+
+## FND-CIT-0379
+
+Goddu AP, O'Conor KJ, Lanzkron S, et al. Do words matter? Stigmatizing language and the transmission of bias in the medical record. *Journal of General Internal Medicine*. 2018;33(5):685–691. [https://doi.org/10.1007/s11606-017-4289-2](https://doi.org/10.1007/s11606-017-4289-2). [Correction: 10.1007/s11606-018-4583-7](https://doi.org/10.1007/s11606-018-4583-7).
+
+**Evidence type:** Randomised experimental vignette, 413 physicians-in-training at one US academic medical centre. Two descriptions of the same hypothetical patient with sickle cell disease; stigmatizing wording produced less favourable attitudes and less intensive hypothetical pain treatment choices among residents. Not FND, not actual pain treatment or patient outcomes. Numerical results in original abstract were corrected; use corrected figures if later needed. The approved Person prose uses direction only.
+
+**Current use:** [Lesson 48](../course/module-15-healthcare-communication-and-self-advocacy/03-when-healthcare-communication-breaks-down.md).
+
+## FND-CIT-0380
+
+McLoughlin C, McGhie-Fraser B, Carson A, Olde Hartman T, Stone J. How stigma unfolds for patients with functional neurological disorder. *Journal of Psychosomatic Research*. 2024;181:111667. [https://doi.org/10.1016/j.jpsychores.2024.111667](https://doi.org/10.1016/j.jpsychores.2024.111667).
+
+**Evidence type:** Qualitative interviews with 15 adults with varied FND presentations; stigma trajectories, othering, self-stigma, anticipated stigma and validation. Do not infer individual causation or prevalence, or present as studying the distinct transient sense of not being disabled.
+
+**Current use:** [Lesson 48](../course/module-15-healthcare-communication-and-self-advocacy/03-when-healthcare-communication-breaks-down.md).
+
+## FND-CIT-0381
+
+Anonymous community member. Faking vs Listening to limits. *r/FND*. May 25, 2025. [Public account](https://www.reddit.com/r/FND/comments/1kuphn1/).
+
+**Evidence type:** Personal account of self-doubt when symptoms diminish after accommodations; related to but not identical to the brief loss of felt disability discussed in the lesson. Not evidence of an established mechanism or frequency. Excerpt “This past week has been very hard on me, but not because of debilitating symptoms but actually because the lack there of.” and date surfaced in search results; independent original quotation verification pending.
+
+**Current use:** [Lesson 48](../course/module-15-healthcare-communication-and-self-advocacy/03-when-healthcare-communication-breaks-down.md).

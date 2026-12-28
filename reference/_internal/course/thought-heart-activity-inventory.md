@@ -974,15 +974,17 @@ Think of something you'd like to be able to do more easily. What could you ask y
 
 [Source lesson](../../../course/module-15-healthcare-communication-and-self-advocacy/03-when-healthcare-communication-breaks-down.md) · Module 15
 
-**Earlier questions** (source heading: *Questions*)
+**Thought** (source heading: *Something to think about*)
 
-#### What happened in care that you need someone to acknowledge clearly?
+Can a healthcare professional have a different understanding of your symptoms without that making your own experiences any less real?
 
-#### What would repair look like for you: an explanation, correction, apology, reassessment or another clinician?
+**Heart** (source heading: *How might that feel?*)
 
-**Activity** (source heading: *One small thing you can do*)
+How has the way you've been treated during medical appointments affected what you think about yourself?
 
-Write one sentence: **“The problem was _____, and I am asking for _____.”** Save copies. Ask an advocate or trusted person to help if the process is too much; inability to pursue a complaint does not make the experience less real.
+**Activity** (source heading: *One small step*)
+
+Think about a medical appointment that you found particularly frustrating or upsetting. Was there something you were afraid might happen? Recognising that fear may help you better understand some of your own reactions during appointments.
 
 
 ## Module 16
