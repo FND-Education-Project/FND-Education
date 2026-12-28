@@ -242,7 +242,7 @@ That is why equipment decisions are best understood as individualized choices th
 
 > “My mobility aids have been incredibly helpful and enable me to live life more fully.”
 
-— One person's account of living with FND and using mobility aids. [Read the original public comment](https://www.reddit.com/r/FND/comments/106utzh/comment/j3m7l9s/). This is one person's experience, not a recommendation for a particular aid.
+*Figure 1* — One person's account of living with FND and using mobility aids. [Read the original public comment](https://www.reddit.com/r/FND/comments/106utzh/comment/j3m7l9s/). This is one person's experience, not a recommendation for a particular aid. (*citation* [3](#citation-3))
 
 ### Something to think about
 
@@ -486,7 +486,7 @@ His question makes the purpose of an aid particularly important. The decision is
 
 ### What does the evidence support?
 
-Occupational therapy consensus recommendations for FND, published by Nicholson and colleagues in 2020, discuss rehabilitation, independence in daily activities and individualized consideration of equipment. The recommendations reflect concern that equipment may sometimes become unhelpful, particularly when it replaces movement that a person could otherwise practise safely. (*citation* [1](#citation-1))
+Occupational therapy consensus recommendations for FND, published by Nicholson and colleagues in 2020, discuss [rehabilitation](../../glossary/README.md#rehabilitation), independence in daily activities and individualized consideration of equipment. The recommendations reflect concern that equipment may sometimes become unhelpful, particularly when it replaces movement that a person could otherwise practise safely. (*citation* [1](#citation-1))
 
 That concern has a plausible clinical basis. A device changes how someone moves through the environment and may change their opportunities for physical activity. Poorly matched equipment can also introduce difficulties with balance, transfers and other activities.
 
@@ -518,7 +518,7 @@ The clinicians consider what Callum can manage while walking with support. His a
 
 A seated rollator offers one possibility. It may allow him to continue walking when he has sufficient control, with an available place to rest before continuing.
 
-During a supervised assessment, Callum manages the device sufficiently well to make a trial reasonable. He practises controlling its movement and using the brakes before sitting. His walking remains irregular, and the clinicians recognize that success during an appointment cannot establish safety on every school day.
+During a supervised assessment, Callum manages the device sufficiently well to make a trial reasonable. He practises controlling its movement and using the brakes before sitting. His walking remains irregular, and the clinicians recognize that success during an appointment cannot establish safety on every school day. (*citation* [5](#citation-5))
 
 The rollator has another important limitation. If Callum suddenly becomes unable to bear weight, he may not be able to reach its seat or transfer onto it safely. It is not designed to transport him while seated.
 
@@ -526,7 +526,7 @@ Callum understands that the aid could make some journeys easier without providin
 
 The clinicians agree that a supervised trial is worth considering within the situations where he can use it safely.
 
-A wheelchair remains an option if his walking cannot reliably support activities that matter to him, or if the rollator proves unsuitable. That decision would bring its own assessment questions, including transfers, seating, propulsion and the environments in which it would be used.
+A wheelchair remains an option if his walking cannot reliably support activities that matter to him, or if the rollator proves unsuitable. That decision would bring its own assessment questions, including transfers, seating, propulsion and the environments in which it would be used. (*citation* [4](#citation-4))
 
 ### The problem that equipment hasn't solved
 
@@ -609,6 +609,9 @@ They have, however, avoided allowing uncertainty about future rehabilitation to 
 |---|---|---|
 | <a id="citation-1"></a>**[1]** | — | Nicholson C, Edwards MJ, Carson AJ, et al. Occupational therapy consensus recommendations for functional neurological disorder. *Journal of Neurology, Neurosurgery & Psychiatry*. 2020;91(10):1037–1045. [FND-CIT-0011](../../research/citation-index.md#fnd-cit-0011). [https://doi.org/10.1136/jnnp-2019-322281](https://doi.org/10.1136/jnnp-2019-322281) |
 | <a id="citation-2"></a>**[2]** | — | Mohammadi Z, Keyvanfar A, Higgins R, et al. Falls in Functional Neurological Disorder: Prevalence, Risk Factors and Clinical Implications. *European Journal of Neurology*. 2026;33(6):e70665. [FND-CIT-0085](../../research/citation-index.md#fnd-cit-0085). [https://doi.org/10.1111/ene.70665](https://doi.org/10.1111/ene.70665) |
+| <a id="citation-3"></a>**[3]** | Figure 1 | JelloAdventurous. [Public comment in r/FND](https://www.reddit.com/r/FND/comments/106utzh/comment/j3m7l9s/). Individual lived experience. [FND-CIT-0290](../../research/citation-index.md#fnd-cit-0290). |
+| <a id="citation-4"></a>**[4]** | — | World Health Organization, 2023. [Wheelchair provision guidelines](https://www.who.int/publications/i/item/9789240074521). Individual assessment, fitting, training and follow-up. [FND-CIT-0369](../../research/citation-index.md#fnd-cit-0369). |
+| <a id="citation-5"></a>**[5]** | — | MyHealth Alberta. [How to choose and use a 4-wheeled walker](https://myhealth.alberta.ca/Health/aftercareinformation/pages/conditions.aspx?hwid=custom.ab_physio_4wheeledwalker_inst). General brake safety, separate from individual suitability. [FND-CIT-0370](../../research/citation-index.md#fnd-cit-0370). |
 
 This page still needs review by mobility-aid users, wheelchair users, occupational therapists, physiotherapists and seating or falls specialists.
 

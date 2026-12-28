@@ -122,7 +122,7 @@ She still had FND, and she still had migraines. But there was room in her apartm
 
 ### Access when vocal symptoms interrupt
 
-Vocal tic-like symptoms (involuntary sounds or words) are not the same as being unable to speak, although either can interrupt communication. For someone with vocal tic-like symptoms, agree on a backup way to finish a message: a pause, writing or typing may help. Ask what response they prefer in public. Access should remain available while symptoms continue; the person does not need to prove they can suppress them. [Diagnosis](../../reference/diagnostic-signs/17-functional-tics-and-tic-like-symptoms.md) · [Recovery and care](../../reference/recovery-techniques/17-functional-tics-and-tic-like-symptoms.md).
+Vocal tic-like symptoms (involuntary sounds or words) are not the same as being unable to speak, although either can interrupt communication. For someone with vocal tic-like symptoms, agree on a backup way to finish a message: a pause, writing or typing may help. Ask what response they prefer in public. Access should remain available while symptoms continue; the person does not need to prove they can suppress them. [Diagnosis](../../reference/diagnostic-signs/17-functional-tics-and-tic-like-symptoms.md) · [Recovery and care](../../reference/recovery-techniques/17-functional-tics-and-tic-like-symptoms.md). (*citation* [6](#citation-6))
 
 ### Something to think about
 
@@ -388,19 +388,19 @@ The occupational therapist is considering more than whether Nadia can physically
 
 Migraine is an important coexisting condition in FND, particularly among people with functional seizures.
 
-A 2025 systematic review and meta-analysis by [Kyrgyzbay and colleagues](https://doi.org/10.1016/j.eplepsyres.2025.107596) reported migraine in 763 of 2,415 individuals with functional seizures, reported as 31.5% in the paper (about 32%). Methods of identifying migraine varied across the included studies, and the finding should not be generalized to all FND presentations.
+A 2025 systematic review and meta-analysis by [Kyrgyzbay and colleagues](https://doi.org/10.1016/j.eplepsyres.2025.107596) reported migraine in 763 of 2,415 individuals with functional seizures, reported as 31.5% in the paper (about 32%). Methods of identifying migraine varied across the included studies, and the finding should not be generalized to all FND presentations. (*citation* [1](#citation-1))
 
-[Stone and colleagues' 2025 review](https://doi.org/10.1093/braincomms/fcaf288) similarly describes the relationship between migraine and FND, finding more consistent evidence of increased migraine frequency in functional seizures than in functional motor presentations.
+[Stone and colleagues' 2025 review](https://doi.org/10.1093/braincomms/fcaf288) similarly describes the relationship between migraine and FND, finding more consistent evidence of increased migraine frequency in functional seizures than in functional motor presentations. (*citation* [2](#citation-2))
 
 The relevance to Nadia goes beyond the coexistence of two diagnoses.
 
-[Duque and colleagues' 2023 systematic review and case series](https://doi.org/10.1016/j.yebeh.2023.109437) describes migraine as a possible trigger for functional seizures in some patients. The evidence remains preliminary, but the relationship is clinically important when someone reports a recurring pattern.
+[Duque and colleagues' 2023 systematic review and case series](https://doi.org/10.1016/j.yebeh.2023.109437) describes migraine as a possible trigger for functional seizures in some patients. The evidence remains preliminary, but the relationship is clinically important when someone reports a recurring pattern. (*citation* [3](#citation-3))
 
 For Nadia, an increase in migraine severity may be followed by greater vulnerability to functional seizures and a substantial period of reduced functioning. A single incident during cooking can therefore affect not only her immediate safety but also what she is able to do over the following days.
 
 This makes effective migraine management relevant to her FND care and rehabilitation. Reducing disabling migraine symptoms may help preserve opportunities for ordinary activities and participation, even when the FND itself remains.
 
-Her worsening migraine pattern also warrants ongoing review by the clinicians managing her headaches.
+Her worsening migraine pattern also warrants ongoing review by the clinicians managing her headaches. (*citation* [9](#citation-9))
 
 ### Finding lighting that allows safe activity
 
@@ -414,13 +414,13 @@ The direction of the light, shadows across a work surface and reflections from c
 
 Nadia can see her chopping board more clearly with the lights turned up. But a polished saucepan may reflect that same light directly into her eyes.
 
-[Digre and Brennan's review of photophobia](https://doi.org/10.1097/WNO.0b013e3182474548) examines the neurological and ophthalmic processes associated with painful light sensitivity, including migraine. Their work helps explain why illumination is not simply a question of how bright a room appears.
+[Digre and Brennan's review](https://doi.org/10.1097/WNO.0b013e3182474548) of [photophobia](../../glossary/README.md#photophobia) examines the neurological and ophthalmic processes associated with painful light sensitivity, including migraine. Their work helps explain why illumination is not simply a question of how bright a room appears. (*citation* [4](#citation-4))
 
 For the occupational therapist, Nadia's observations provide a starting point for examining the activity. A different position for the existing lighting, reduced glare from reflective surfaces or a change to the preparation area might improve visibility while reducing painful exposure.
 
 Nadia's tinted glasses and dimmer are already useful parts of her approach. Their effectiveness can be considered alongside other possible changes rather than treating them as obstacles to rehabilitation.
 
-The clinician also has to consider the consequences of an unexpected functional seizure while Nadia is using a knife, handling boiling water or standing near a hot stove.
+The clinician also has to consider the consequences of an unexpected functional seizure while Nadia is using a knife, handling boiling water or standing near a hot stove. (*citation* [8](#citation-8))
 
 A safer arrangement might reduce the need for some hazardous movements, allow parts of meal preparation to be performed seated, or use prepared ingredients on days when symptoms make handling sharp utensils unreliable.
 
@@ -452,7 +452,7 @@ Increasing the volume may be technically difficult, and a louder signal could it
 
 Alternative alerts might offer another possibility, although their suitability requires careful consideration. A visual warning must remain recognizable without causing intolerable glare. A vibration-based alert must reach Nadia reliably in the circumstances where she needs it.
 
-Appropriate fire-warning arrangements would require relevant safety expertise and compliance with applicable requirements.
+Appropriate fire-warning arrangements would require relevant safety expertise and compliance with applicable requirements. (*citation* [7](#citation-7))
 
 The therapist also considers Nadia's functional seizures. An alert that works while she is fully responsive may not provide the same protection during an episode that leaves her unable to move or respond.
 
@@ -462,7 +462,7 @@ For Nadia, sensory protection and reliable warning systems are both important pa
 
 Sensory difficulties have also been investigated directly in FND rehabilitation.
 
-[McCombs and colleagues' 2024 retrospective study](https://doi.org/10.1212/CPJ.0000000000200286) examined sensory processing difficulties and occupational therapy outcomes in 77 adults with FND. Clinicians rated 62% of participants as improved following sensory-based occupational therapy.
+[McCombs and colleagues' 2024 retrospective study](https://doi.org/10.1212/CPJ.0000000000200286) examined sensory processing difficulties and occupational therapy outcomes in 77 adults with FND. Clinicians rated 62% of participants as improved following sensory-based occupational therapy. (*citation* [5](#citation-5))
 
 The study had no randomized comparison group, so the reported improvement cannot be attributed confidently to particular treatment components.
 
@@ -503,6 +503,8 @@ Her migraine treatment continues alongside the home assessment. Changes that red
 
 ## Further reading in the Reference Library
 
+- [Migraine](../../reference/co-occurring-conditions/01-migraine.md)
+- [Communication support and AAC](../../reference/recovery-techniques/functional_speech_and_voice_symptoms/09-communication-support-and-aac.md)
 - **[Unpredictability, Overload, and Trusting Your Body](../../reference/biopsychosocial-experiences/05-unpredictability-overload-and-trusting-your-body.md)** — how sensory, social, cognitive and physical demands can stack without making “overload” a diagnosis.
 - **[Self-Doubt, Legitimacy, and Dignity in Variable Disability](../../reference/biopsychosocial-experiences/03-self-doubt-legitimacy-and-dignity-in-variable-disability.md)** — using adaptations without treating them as evidence of failure.
 
@@ -518,8 +520,6 @@ Her migraine treatment continues alongside the home assessment. Changes that red
 
 ## Research and Sources
 
-**Source and limits:** Malaty IA, Anderson S, Bennett SM, et al. Diagnosis and management of functional tic-like phenomena. *Journal of Clinical Medicine*. 2022;11(21):6470. [Source](https://doi.org/10.3390/jcm11216470). [FND-CIT-0110](../../research/citation-index.md#fnd-cit-0110); expert guidance, not a trial of these accommodations.
-
 | Citation | Figure | Full citation |
 |---|---|---|
 | <a id="citation-1"></a>**[1]** | — | Kyrgyzbay G, Kalinina D, Akhmedullin R, et al. Prevalence of migraine in individuals with functional seizures: A systematic review and meta-analysis. *Epilepsy Research*. 2025;216:107596. [FND-CIT-0279](../../research/citation-index.md#fnd-cit-0279). [https://doi.org/10.1016/j.eplepsyres.2025.107596](https://doi.org/10.1016/j.eplepsyres.2025.107596) |
@@ -527,6 +527,10 @@ Her migraine treatment continues alongside the home assessment. Changes that red
 | <a id="citation-3"></a>**[3]** | — | Duque L, Garza I, Cascino GD, Staab JP. Functional neurological seizures and migraine: A systematic review and case series. *Epilepsy & Behavior*. 2023;147:109437. [FND-CIT-0209](../../research/citation-index.md#fnd-cit-0209). [https://doi.org/10.1016/j.yebeh.2023.109437](https://doi.org/10.1016/j.yebeh.2023.109437) |
 | <a id="citation-4"></a>**[4]** | — | Digre KB, Brennan KC. Shedding light on photophobia. *Journal of Neuro-Ophthalmology*. 2012;32(1):68–81. [FND-CIT-0105](../../research/citation-index.md#fnd-cit-0105). [https://doi.org/10.1097/WNO.0b013e3182474548](https://doi.org/10.1097/WNO.0b013e3182474548) |
 | <a id="citation-5"></a>**[5]** | — | McCombs KE, MacLean J, Finkelstein SA, et al. Sensory processing difficulties and occupational therapy outcomes for functional neurological disorder: A retrospective cohort study. *Neurology: Clinical Practice*. 2024;14(3):e200286. [FND-CIT-0035](../../research/citation-index.md#fnd-cit-0035). [https://doi.org/10.1212/CPJ.0000000000200286](https://doi.org/10.1212/CPJ.0000000000200286) |
+| <a id="citation-6"></a>**[6]** | — | Malaty IA, Anderson S, Bennett SM, et al. Diagnosis and management of functional tic-like phenomena. *Journal of Clinical Medicine*. 2022;11(21):6470. [Source](https://doi.org/10.3390/jcm11216470). [FND-CIT-0110](../../research/citation-index.md#fnd-cit-0110). Expert guidance, not a trial of these accommodations. |
+| <a id="citation-7"></a>**[7]** | — | Nottinghamshire Fire and Rescue Service. [Sensory impairment](https://www.notts-fire.gov.uk/professional/charlie-p-training/sensory-impairment/). General fire warning options, subject to local requirements. [FND-CIT-0371](../../research/citation-index.md#fnd-cit-0371). |
+| <a id="citation-8"></a>**[8]** | — | Epilepsy Foundation. [In the kitchen](https://www.epilepsy.com/sites/default/files/2025-10/440SAS_SeizuresSafety_Sep25web.pdf#page=12). Epilepsy resource used only for physical hazards around heat and knives. [FND-CIT-0372](../../research/citation-index.md#fnd-cit-0372). |
+| <a id="citation-9"></a>**[9]** | — | NHS. [Headaches](https://www.nhs.uk/symptoms/headaches/). Review of worsening headaches. [FND-CIT-0373](../../research/citation-index.md#fnd-cit-0373). |
 
 This page still needs review by people with sensory or communication barriers and relevant accessibility and clinical specialists.
 

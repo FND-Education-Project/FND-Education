@@ -27,7 +27,7 @@ Qualitative research reports loss, stigma, relationship strain, isolation, hope 
 <!-- NAV-CONTEXT:START -->
 **Continue:** [Start with Grief, Identity, Purpose, and Social Isolation](01-grief-identity-purpose-and-social-isolation.md)
 
-**Navigate:** [← Module 17](../module-13-daily-living-accessibility-and-equipment/README.md) · [Course](../README.md) · [Site Map](../../SITEMAP.md)
+**Navigate:** [← Module 13](../module-13-daily-living-accessibility-and-equipment/README.md) · [Course](../README.md) · [Site Map](../../SITEMAP.md)
 <!-- NAV-CONTEXT:END -->
 
 ***

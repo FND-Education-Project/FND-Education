@@ -743,7 +743,7 @@ Aliyah wants to contribute to caring for her home. She takes pride in managing h
 
 If the therapist measures success by whether Aliyah completes the laundry independently, an adaptation might appear successful while leaving her broader difficulty unresolved.
 
-The [International Classification of Functioning, Disability and Health](https://www.who.int/classifications/international-classification-of-functioning-disability-and-health) provides a useful conceptual framework here. Activity performance and participation in everyday roles are related, but the demands of a particular task are only part of someone's experience of disability.
+The [International Classification of Functioning, Disability and Health](https://www.who.int/classifications/international-classification-of-functioning-disability-and-health) provides a useful conceptual framework here. Activity performance and participation in everyday roles are related, but the demands of a particular task are only part of someone's experience of disability. (*citation* [3](#citation-3))
 
 Nicholson and colleagues' 2020 occupational therapy consensus recommendations for FND support individualized assessment and rehabilitation within meaningful activity. (*citation* [1](#citation-1)) Their guidance helps frame the therapist's approach without supplying a predetermined answer for Aliyah.
 
@@ -811,7 +811,7 @@ A shower seat might reduce the amount of standing Callum needs to do, but the th
 
 A handheld showerhead, suitably positioned supplies and secure supports may improve the practicality of seated washing. Whether these are appropriate depends on the whole arrangement, including getting into position and leaving afterward.
 
-Occupational therapy bathing guidance addresses transfer safety, environmental barriers and equipment suitability. These considerations are relevant to Callum regardless of whether his unpredictable movements arise from FND or another condition.
+Occupational therapy bathing guidance addresses transfer safety, environmental barriers and equipment suitability. These considerations are relevant to Callum regardless of whether his unpredictable movements arise from FND or another condition. (*citation* [4](#citation-4))
 
 His fall also raises a medical question. Callum describes leg buckling consistent with difficulties he has experienced while walking, but the clinician would want to establish whether this episode had any new features. Loss of awareness, faintness, injury or a changing pattern of collapse could warrant further assessment.
 
@@ -870,6 +870,8 @@ Their occupational therapists have useful clinical observations, but neither dec
 |---|---|---|
 | <a id="citation-1"></a>**[1]** | — | Nicholson C, Edwards MJ, Carson AJ, et al. Occupational therapy consensus recommendations for functional neurological disorder. *Journal of Neurology, Neurosurgery & Psychiatry*. 2020;91(10):1037–1045. [FND-CIT-0011](../../research/citation-index.md#fnd-cit-0011). [https://doi.org/10.1136/jnnp-2019-322281](https://doi.org/10.1136/jnnp-2019-322281) |
 | <a id="citation-2"></a>**[2]** | — | Rezaei O, Stanley M. Understanding the lived experiences of individuals with functional neurological disorders (FND) in Australia. *Disability and Rehabilitation*. 2025;47(24):6408–6415. [FND-CIT-0081](../../research/citation-index.md#fnd-cit-0081). [https://doi.org/10.1080/09638288.2025.2481986](https://doi.org/10.1080/09638288.2025.2481986) |
+| <a id="citation-3"></a>**[3]** | — | World Health Organization. [International Classification of Functioning, Disability and Health](https://www.who.int/classifications/international-classification-of-functioning-disability-and-health). Conceptual framework. [FND-CIT-0367](../../research/citation-index.md#fnd-cit-0367). |
+| <a id="citation-4"></a>**[4]** | — | University Hospitals Coventry and Warwickshire NHS Trust. [Bathing and showering advice and information](https://www.uhcw.nhs.uk/download/clientfiles/files/Patient%20Information%20Leaflets/Clinical%20Support%20Services/Therapies/Occupational%20Therapy/Bathing%20and%20showering%20advice%20and%20information.pdf). General occupational therapy guidance on bathroom safety. [FND-CIT-0368](../../research/citation-index.md#fnd-cit-0368). |
 
 This page still needs review by people needing help with daily activities, occupational therapists and accessibility reviewers.
 
