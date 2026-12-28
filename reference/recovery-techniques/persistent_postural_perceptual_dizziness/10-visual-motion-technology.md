@@ -37,6 +37,8 @@ These questions are a practical decision aid, not a screening instrument. The tr
 
 Use only the agreed setting and duration with appropriate supervision. Do not substitute rapid flashing videos or improvised spinning patterns. Ask for a static alternative and a clear stop signal; consent can change during the session. Arrange recovery and transport if symptoms could make the journey home unsafe.
 
+One example of technology that a vestibular rehabilitation clinician might consider is the free optokinetic tool developed by Severn Clinics. It allows the direction, speed and contrast of moving patterns to be adjusted while giving you control over when the movement starts and stops. The tool was developed primarily around research into Mal de Débarquement syndrome (MdDS), a different vestibular condition. Its suggested settings and session lengths may need to be different for PPPD. If you and your clinician decide to try it during supervised practice, you can discuss settings and timing that account for migraine, sensory sensitivities or a history of seizures. You can stop at any time, and how you feel afterwards matters as much as how you feel during the session. The effectiveness of this particular tool for PPPD has yet to be established. The link opens the tool and its instructions directly. [Open the Severn Clinics optokinetic tool](https://severnclinics.co.nz/optokinetic-tool/).
+
 ### During a familiar flare
 
 Postpone or reduce the session according to the plan. You do not need to keep the headset on until symptoms subside. Persistent or unusual after-effects should be discussed before another attempt.

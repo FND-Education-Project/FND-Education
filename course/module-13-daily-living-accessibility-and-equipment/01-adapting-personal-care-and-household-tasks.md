@@ -1,10 +1,10 @@
 <!-- NAV-BREADCRUMB:START -->
-[Home](../../README.md) › [Course](../README.md) › Part Five: Living With FND › [Module 17](README.md) › **Adapt Personal Care and Household Tasks**
+[Home](../../README.md) › [Course](../README.md) › Part Four: Treatment and Living With FND › [Module 13](README.md) › **Adapt Personal Care and Household Tasks**
 <!-- NAV-BREADCRUMB:END -->
 
 # Adapt Personal Care and Household Tasks
 
-> **Working draft:** This page was automatically generated and is looking for [contributors and reviewers](https://fnd-education-project.github.io/FND-Education/).
+> **Editorial status:** All three audience sections are human authored and project-lead-approved, including the Person reflections. Independent clinical review and full assistive-technology acceptance remain pending.
 
 A task can be hard for several reasons at once. Finding the hardest part often gives you more choices than trying harder at the whole task.
 
@@ -266,6 +266,14 @@ She was still frustrated, but she wasn't going to turn that frustration into ano
 
 When Beth came home, the towels would be waiting.
 
+<figure class="image-60center" markdown="1">
+
+![Aliyah sits on the edge of her bed, holding her head, with a walker and a basket of laundry nearby.](../../assets/images/lesson-39-illustration.png)
+
+<figcaption>Aliyah wants to finish the laundry, but stopping for now is also a decision she can make.</figcaption>
+
+</figure>
+
 ### A second job
 
 Beth arrived shortly after five.
@@ -486,22 +494,6 @@ Aliyah smiled. "Don't get too excited. I still think the bathroom cupboard needs
 
 Aliyah took her tea. "We'll discuss it."
 
-### Community experiences for editorial review
-
-**Option 1 — cognitive help can be daily help**
-
-> “Currently I can barely take care of myself ... My partner has to remind me.”
-
-— One person's account of memory problems. [Read the public source](https://www.reddit.com/r/FND/comments/13rzn9o/memory_issues/).
-
-**Option 2 — occupational therapy and overload**
-
-> “My OT helped me ... learn exercises to calm myself and avoid sensory overwhelm.”
-
-— One person's account of occupational therapy. [Read the public source](https://www.reddit.com/r/FND/comments/1j0nopp/tell_me_how_ot_will_help_my_fnd/).
-
-*Quotation candidates carried forward from the generated draft. Their relevance and exact original wording must be reviewed before publication.*
-
 ### Something to think about
 
 Have you ever pushed yourself to finish something because you felt you *should* be able to do it? What were you thinking at the time, and might there have been another way to handle the situation?
@@ -517,6 +509,27 @@ Think of an ordinary situation where accepting help might be difficult. Try comp
 *“I'd like to keep doing ___ because ___ matters to me, but I could change or get help with ___.”*
 
 You can simply think about your answer. You don't need to have someone available to help.
+
+
+### Optional crossword
+
+Revisit the lesson with a crossword. The easy edition includes a word bank.
+
+<div class="lesson-puzzle-preview">
+<a class="puzzle-card" href="{{ '/puzzles/' | relative_url }}?collection=crosswords&amp;puzzle=lesson-39" aria-label="Browse Lesson 39 crossword"><img src="{{ '/assets/puzzles/thumbnails/adapt-personal-care-and-household-tasks-m13-39-normal.svg' | relative_url }}" alt="Preview of Lesson 39 crossword grid" loading="lazy" decoding="async"><span>Adapt Personal Care and Household Tasks</span></a>
+<div class="puzzle-downloads" role="group" aria-label="Lesson 39 crossword PDFs">
+<a href="{{ '/assets/puzzles/crosswords/Module-13-Lesson-39/adapt-personal-care-and-household-tasks-m13-39-easy.pdf' | relative_url }}" target="_blank" rel="noopener">Easy</a>
+<a href="{{ '/assets/puzzles/crosswords/Module-13-Lesson-39/adapt-personal-care-and-household-tasks-m13-39-normal.pdf' | relative_url }}" target="_blank" rel="noopener">Normal</a>
+<a href="{{ '/assets/puzzles/crosswords/Module-13-Lesson-39/adapt-personal-care-and-household-tasks-m13-39-answer-key.pdf' | relative_url }}" target="_blank" rel="noopener">Answer key</a>
+</div>
+<p class="puzzle-status">PDFs open in a new tab.</p>
+</div>
+
+### Optional colouring activity
+
+<a href="{{ '/assets/puzzles/colouring/lesson-39-coloring-book.pdf' | relative_url }}" target="_blank" rel="noopener" title="Opens PDF in a new tab"><img src="{{ '/assets/puzzles/colouring/lesson-39-coloring-book.png' | relative_url }}" alt="Preview of the Lesson 39 printable colouring illustration" style="width:180px;max-width:100%;height:auto;" loading="lazy" decoding="async"></a>
+
+<a href="{{ '/assets/puzzles/colouring/lesson-39-coloring-book.pdf' | relative_url }}" target="_blank" rel="noopener">Open the Lesson 39 colouring PDF (new tab)</a>, or <a href="{{ '/puzzles/' | relative_url }}?collection=colouring&amp;puzzle=lesson-39">browse the colouring collection</a>.
 
 ***
 [For the Person With FND](#for-the-person-with-fnd)<br>
@@ -730,7 +743,7 @@ Aliyah wants to contribute to caring for her home. She takes pride in managing h
 
 If the therapist measures success by whether Aliyah completes the laundry independently, an adaptation might appear successful while leaving her broader difficulty unresolved.
 
-The International Classification of Functioning, Disability and Health provides a useful conceptual framework here. Activity performance and participation in everyday roles are related, but the demands of a particular task are only part of someone's experience of disability.
+The [International Classification of Functioning, Disability and Health](https://www.who.int/classifications/international-classification-of-functioning-disability-and-health) provides a useful conceptual framework here. Activity performance and participation in everyday roles are related, but the demands of a particular task are only part of someone's experience of disability.
 
 Nicholson and colleagues' 2020 occupational therapy consensus recommendations for FND support individualized assessment and rehabilitation within meaningful activity. (*citation* [1](#citation-1)) Their guidance helps frame the therapist's approach without supplying a predetermined answer for Aliyah.
 
@@ -856,8 +869,8 @@ Their occupational therapists have useful clinical observations, but neither dec
 | Citation | Figure | Full citation |
 |---|---|---|
 | <a id="citation-1"></a>**[1]** | — | Nicholson C, Edwards MJ, Carson AJ, et al. Occupational therapy consensus recommendations for functional neurological disorder. *Journal of Neurology, Neurosurgery & Psychiatry*. 2020;91(10):1037–1045. [FND-CIT-0011](../../research/citation-index.md#fnd-cit-0011). [https://doi.org/10.1136/jnnp-2019-322281](https://doi.org/10.1136/jnnp-2019-322281) |
-| <a id="citation-2"></a>**[2]** | — | Rezaei O, Stanley M. Understanding the lived experiences of individuals with functional neurological disorder in Australia: an interpretative phenomenological analysis. *Disability and Rehabilitation*. 2025;47(24):6408–6415. [FND-CIT-0081](../../research/citation-index.md#fnd-cit-0081). [https://doi.org/10.1080/09638288.2025.2481986](https://doi.org/10.1080/09638288.2025.2481986) |
+| <a id="citation-2"></a>**[2]** | — | Rezaei O, Stanley M. Understanding the lived experiences of individuals with functional neurological disorders (FND) in Australia. *Disability and Rehabilitation*. 2025;47(24):6408–6415. [FND-CIT-0081](../../research/citation-index.md#fnd-cit-0081). [https://doi.org/10.1080/09638288.2025.2481986](https://doi.org/10.1080/09638288.2025.2481986) |
 
 This page still needs review by people needing help with daily activities, occupational therapists and accessibility reviewers.
 
-*Plain-language draft and research package prepared: September 8, 2026 · Clinical review pending*
+*Last updated: December 28, 2026*

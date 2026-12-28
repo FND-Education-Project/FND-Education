@@ -1,10 +1,10 @@
 <!-- NAV-BREADCRUMB:START -->
-[Home](../../README.md) › [Course](../README.md) › Part Five: Living With FND › [Module 17](README.md) › **Mobility Aids, Wheelchairs, Seating, and Fall Safety**
+[Home](../../README.md) › [Course](../README.md) › Part Four: Treatment and Living With FND › [Module 13](README.md) › **Mobility Aids, Wheelchairs, Seating, and Fall Safety**
 <!-- NAV-BREADCRUMB:END -->
 
 # Mobility Aids, Wheelchairs, Seating, and Fall Safety
 
-> **Editorial status:** The Person narrative and its Thought–Heart–Activity reflections are lead-approved for editorial preservation. Clinical/source audit remains pending. Supporter and Clinician sections remain working drafts seeking review.
+> **Editorial status:** All three audience sections are human authored and project-lead-approved, including the Person reflections. Independent clinical review and full assistive-technology acceptance remain pending.
 
 There is no honest rule that says every person with FND should use an aid—or that no person with FND should.
 
@@ -204,6 +204,14 @@ They laughed, and Asha walked beside him towards their classroom. A few students
 
 When he needed to stop, he found a suitable place and used the seat as he'd been instructed. Asha waited nearby, talking about their science assignment rather than his legs. Callum was grateful for that.
 
+<figure class="image-60center" markdown="1">
+
+![Callum sits on his rollator in a school corridor while talking with Asha, who stands beside him.](../../assets/images/lesson-40-illustration.png)
+
+<figcaption>Callum can take a break when he needs one and still enjoy time with his friends.</figcaption>
+
+</figure>
+
 He still didn't know whether he'd manage the museum trip or whether a wheelchair might be useful for longer outings. The rollator would need a proper trial, and the school still had to finish arranging safe assistance for the times he couldn't stand. But the discussion was no longer limited to whether he could walk. It was becoming a question of how he could participate safely, with the right equipment and support for the situation. And that was worth working towards.
 
 ---
@@ -230,19 +238,11 @@ That is why equipment decisions are best understood as individualized choices th
 
 *Illustration: an aid is a tool for a particular person and purpose, not a verdict about recovery.*
 
-### Community experiences for editorial review
-
-**Option 1 — access to fuller life**
+### Community experience
 
 > “My mobility aids have been incredibly helpful and enable me to live life more fully.”
 
-**Option 2 — independence**
-
-> “The wheelchair has helped with independence a lot.”
-
-— Two experiences from one public discussion about mobility aids. [Read the public source](https://www.reddit.com/r/FND/comments/106utzh/advice_needed_considering_using_mobility_aid_for/).
-
-*These are individual community experiences, not proof that a particular aid is suitable for everyone; original wording and context require verification before publication.*
+— One person's account of living with FND and using mobility aids. [Read the original public comment](https://www.reddit.com/r/FND/comments/106utzh/comment/j3m7l9s/). This is one person's experience, not a recommendation for a particular aid.
 
 ### Something to think about
 
@@ -259,6 +259,27 @@ Think of something you'd like to do but find difficult or unsafe without support
 *“I'd like to be able to ___, and having ___ available might help me take part.”*
 
 You don't need to request or try anything today. Thinking about what would make the activity possible is enough.
+
+### Optional crossword
+
+Revisit the lesson with a crossword. The easy edition includes a word bank.
+
+<div class="lesson-puzzle-preview">
+<a class="puzzle-card" href="{{ '/puzzles/' | relative_url }}?collection=crosswords&amp;puzzle=lesson-40" aria-label="Browse Lesson 40 crossword"><img src="{{ '/assets/puzzles/thumbnails/mobility-aids-wheelchairs-seating-and-fall-safety-m13-40-normal.svg' | relative_url }}" alt="Preview of Lesson 40 crossword grid" loading="lazy" decoding="async"><span>Mobility Aids, Wheelchairs, Seating, and Fall Safety</span></a>
+<div class="puzzle-downloads" role="group" aria-label="Lesson 40 crossword PDFs">
+<a href="{{ '/assets/puzzles/crosswords/Module-13-Lesson-40/mobility-aids-wheelchairs-seating-and-fall-safety-m13-40-easy.pdf' | relative_url }}" target="_blank" rel="noopener">Easy</a>
+<a href="{{ '/assets/puzzles/crosswords/Module-13-Lesson-40/mobility-aids-wheelchairs-seating-and-fall-safety-m13-40-normal.pdf' | relative_url }}" target="_blank" rel="noopener">Normal</a>
+<a href="{{ '/assets/puzzles/crosswords/Module-13-Lesson-40/mobility-aids-wheelchairs-seating-and-fall-safety-m13-40-answer-key.pdf' | relative_url }}" target="_blank" rel="noopener">Answer key</a>
+</div>
+<p class="puzzle-status">PDFs open in a new tab.</p>
+</div>
+
+### Optional colouring activity
+
+<a href="{{ '/assets/puzzles/colouring/lesson-40-coloring-book.pdf' | relative_url }}" target="_blank" rel="noopener" title="Opens PDF in a new tab"><img src="{{ '/assets/puzzles/colouring/lesson-40-coloring-book.png' | relative_url }}" alt="Preview of the Lesson 40 printable colouring illustration" style="width:180px;max-width:100%;height:auto;" loading="lazy" decoding="async"></a>
+
+<a href="{{ '/assets/puzzles/colouring/lesson-40-coloring-book.pdf' | relative_url }}" target="_blank" rel="noopener">Open the Lesson 40 colouring PDF (new tab)</a>, or <a href="{{ '/puzzles/' | relative_url }}?collection=colouring&amp;puzzle=lesson-40">browse the colouring collection</a>.
+
 ***
 [For the Person With FND](#for-the-person-with-fnd)<br>
 [For Family, Friends, and Other Supporters](#for-family-friends-and-other-supporters)<br>
@@ -475,7 +496,7 @@ The consensus document does not establish that wheelchair use causes persistent 
 
 The evidence about falls raises a related issue.
 
-Mohammadi and colleagues' 2026 study examined falls and associated factors in people with FND. (*citation* [2](#citation-2)) It contributes to understanding falls as an important clinical concern in the studied population, rather than treating unusual walking patterns as merely an appearance of instability.
+Mohammadi and colleagues' 2026 study examined self-reported falls and associated factors in 100 adults with motor FND at one specialist neurology centre. (*citation* [2](#citation-2)) It contributes to understanding falls as an important clinical concern in the studied population, rather than treating unusual walking patterns as merely an appearance of instability.
 
 Its findings cannot determine Callum's individual fall risk, however, and the study was not a comparison of rollators, wheelchairs or other mobility strategies.
 
@@ -591,4 +612,4 @@ They have, however, avoided allowing uncertainty about future rehabilitation to 
 
 This page still needs review by mobility-aid users, wheelchair users, occupational therapists, physiotherapists and seating or falls specialists.
 
-*Plain-language draft and research package prepared: September 8, 2026 · Clinical review pending*
+*Last updated: December 28, 2026*

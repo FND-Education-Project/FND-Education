@@ -9,7 +9,7 @@ FND Education will not:
 - diagnose visitors;
 - declare a new symptom to be functional;
 - promise recovery or a cure;
-- replace the course statement “There is no cure” with qualified language suggesting that a cure treatment exists but may not be guaranteed or permanent;
+- use language suggesting that an established curative treatment for FND exists but is merely not guaranteed or permanent;
 - require trauma or psychological stress as an explanation;
 - describe functional symptoms as chosen behaviour;
 - recommend stopping prescribed medication without the prescriber;
@@ -21,7 +21,7 @@ FND Education will not:
 - present anecdotes as proof;
 - hide meaningful scientific disagreement or uncertainty.
 
-The course states plainly that there is no cure for FND. Remission, recovery, adaptation and other outcomes are explained separately. Symptoms may recur or worsen regardless of what a person knows, tries or has achieved.
+The preferred course statement is “There is currently no known cure for FND.” The existing statement “There is no cure for FND” is also acceptable when it clearly refers to current knowledge. Neither wording means that recovery or remission is impossible, or that a future cure could never be discovered. Remission, recovery, adaptation and other outcomes are explained separately. Symptoms may recur or worsen regardless of what a person knows, tries or has achieved.
 
 ## Medical safety
 

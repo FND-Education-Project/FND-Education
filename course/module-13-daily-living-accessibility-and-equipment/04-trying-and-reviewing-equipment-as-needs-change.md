@@ -1,10 +1,10 @@
 <!-- NAV-BREADCRUMB:START -->
-[Home](../../README.md) › [Course](../README.md) › Part Five: Living With FND › [Module 17](README.md) › **Try and Review Equipment as Needs Change**
+[Home](../../README.md) › [Course](../README.md) › Part Four: Treatment and Living With FND › [Module 13](README.md) › **Try and Review Equipment as Needs Change**
 <!-- NAV-BREADCRUMB:END -->
 
 # Try and Review Equipment as Needs Change
 
-> **Editorial status:** The Person narrative is human-authored and project-lead-approved for editorial preservation; Thought–Heart–Activity reflections and clinical/source audit remain pending. Supporter and Clinician sections remain working drafts seeking review.
+> **Editorial status:** All three audience sections are human authored and project-lead-approved, including the Person reflections. Independent clinical review and full assistive-technology acceptance remain pending.
 
 Equipment decisions are easier to understand when they are treated as a trial with a purpose, not as a permanent judgement about you.
 
@@ -112,29 +112,53 @@ Callum left the appointment with a clearer picture. The rollator was helping him
 
 Aliyah's laundry routine and Nadia's home changes could be reviewed in the same spirit. As their lives changed, they could keep what helped and find better answers to what had become difficult. They were making room for ordinary life, rather than waiting for every symptom to disappear.
 
+<figure markdown="1">
+
+![Three panels show Aliyah and Beth folding laundry, Callum seated on his rollator with Asha outside a museum, and Nadia walking along a hallway illuminated by a small night-light.](../../assets/images/lesson-42-illustration.png)
+
+<figcaption>Three possible ways forward: sharing the laundry, making a museum visit accessible, and lighting a hallway differently.</figcaption>
+
+</figure>
+
 As you finish this module, start with **What do I want to be able to do?** Then you and the people helping you can learn what works and look again as life changes.
 
 The best choice is the one that makes something important safer or more possible for you. And you are allowed to change that choice as your needs change.
 
-### Community experiences for editorial review
+### Something to think about
 
-**Option 1 — different aids in different settings**
+If something helps you take part in an activity, how could you tell it's working even if your symptoms haven't improved?
 
-> “I still do PT and walk without them in safe environments/when I feel good.”
+### How might that feel?
 
-— One person's account of flexible aid use. [Read the public source](https://www.reddit.com/r/FND/comments/1hypc8n/how_i_explain_fnd_to_others_and_how_i_wish_it_was/).
+How might you feel about telling someone you're doing better if you weren't sure whether they'd still offer the help you need?
 
-**Option 2 — an aid as a way through an episode**
+### One small step
 
-> “The only thing that gets my walking happening again is using a walker.”
+Think of one change, tool or bit of help, real or imagined. Think of one situation where it helps and one where you might still need something different.
 
-— One person's account of paralysis episodes. [Read the public source](https://www.reddit.com/r/FND/comments/1kchl1l/how_to_get_out_of_paralysis_epsiode/).
+You don't need to try or change anything today.
 
-*These are community quotation candidates, not clinical guidance. Their original wording and context still need verification.*
 
-### Thought, Heart, and Activity — editorial review pending
+### Optional Module 13 review crossword
 
-*The Person narrative is lead-approved for editorial preservation. Three new personal Thought–Heart–Activity prompts will be selected separately; the older generated questions have not been adopted.*
+Review Lessons 39–42 with the module crossword. The easy edition includes a word bank.
+
+<div class="lesson-puzzle-preview">
+<a class="puzzle-card" href="{{ '/puzzles/' | relative_url }}?collection=crosswords&amp;puzzle=module-13-review" aria-label="Browse Module 13 review crossword"><img src="{{ '/assets/puzzles/thumbnails/fnd-education-module-13-review-m13-normal.svg' | relative_url }}" alt="Preview of Module 13 review crossword grid" loading="lazy" decoding="async"><span>FND Education — Module 13 Review</span></a>
+<div class="puzzle-downloads" role="group" aria-label="Module 13 review crossword PDFs">
+<a href="{{ '/assets/puzzles/crosswords/Module-13/fnd-education-module-13-review-m13-easy.pdf' | relative_url }}" target="_blank" rel="noopener">Easy</a>
+<a href="{{ '/assets/puzzles/crosswords/Module-13/fnd-education-module-13-review-m13-normal.pdf' | relative_url }}" target="_blank" rel="noopener">Normal</a>
+<a href="{{ '/assets/puzzles/crosswords/Module-13/fnd-education-module-13-review-m13-answer-key.pdf' | relative_url }}" target="_blank" rel="noopener">Answer key</a>
+</div>
+<p class="puzzle-status">PDFs open in a new tab.</p>
+</div>
+
+### Optional colouring activity
+
+<a href="{{ '/assets/puzzles/colouring/lesson-42-coloring-book.pdf' | relative_url }}" target="_blank" rel="noopener" title="Opens PDF in a new tab"><img src="{{ '/assets/puzzles/colouring/lesson-42-coloring-book.png' | relative_url }}" alt="Preview of the Lesson 42 printable colouring illustration" style="width:180px;max-width:100%;height:auto;" loading="lazy" decoding="async"></a>
+
+<a href="{{ '/assets/puzzles/colouring/lesson-42-coloring-book.pdf' | relative_url }}" target="_blank" rel="noopener">Open the Lesson 42 colouring PDF (new tab)</a>, or <a href="{{ '/puzzles/' | relative_url }}?collection=colouring&amp;puzzle=lesson-42">browse the colouring collection</a>.
+
 ***
 [For the Person With FND](#for-the-person-with-fnd)<br>
 [For Family, Friends, and Other Supporters](#for-family-friends-and-other-supporters)<br>
@@ -445,4 +469,4 @@ Throughout this module, we've examined how everyday participation depends on muc
 
 This page still needs review by equipment users, prescribers, repair services and people navigating funding systems.
 
-*Plain-language draft and research package prepared: September 8, 2026 · Clinical review pending*
+*Last updated: December 28, 2026*

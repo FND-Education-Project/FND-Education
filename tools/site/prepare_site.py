@@ -16,6 +16,7 @@ from __future__ import annotations
 import json
 import re
 import shutil
+import subprocess
 from dataclasses import dataclass
 from pathlib import Path
 from xml.sax.saxutils import escape as xml_escape
@@ -466,6 +467,95 @@ def extract_last_reviewed(text: str) -> str | None:
         re.MULTILINE | re.IGNORECASE,
     )
     return match.group(1).strip() if match else None
+
+
+# Legacy lesson sources retain their editorial chronology for repository review.
+# Match only standalone italicized, dated editorial notes, not evidence captions,
+# research paragraphs, quotations, or ordinary narrative using similar words.
+LESSON_EDITORIAL_NOTE = re.compile(
+    r"^[ \t]*\*(?!\*)(?:"
+    r"Last (?:reviewed|updated):|"
+    r"Targeted editorial and evidence review|Evidence and readability review:|"
+    r"First-pass editorial and source review:|Evidence and editorial review:|"
+    r"Human-authored revision|Person and supporter sections human authored|"
+    r"Plain-language draft|Initial draft:|Publication-readiness audit:|"
+    r"The Person section was human-authored|Editorial Audit 1 and|"
+    r"Authoring and review status:|Review status:|"
+    r"Person section (?:editorially )?approved"
+    r")[^\n]*?(?:"
+    r"(?:January|February|March|April|May|June|July|August|September|October|November|December)"
+    r"\s+\d{1,2},?\s+\d{4}|"
+    r"\d{1,2}\s+(?:January|February|March|April|May|June|July|August|September|October|November|December)\s+\d{4}"
+    r")[^\n]*\*[ \t]*$",
+    re.MULTILINE | re.IGNORECASE,
+)
+
+
+def strip_lesson_editorial_notes(text: str) -> str:
+    """Keep dated editorial chronology in canonical sources, not lesson HTML."""
+    return LESSON_EDITORIAL_NOTE.sub("", text)
+
+
+def lesson_content_for_history(text: str) -> str:
+    """Compare reader-facing lesson source, ignoring editorial-only changes."""
+    text = strip_lesson_editorial_notes(text)
+    text = remove_nav_blocks(remove_context_navigation(text))
+    text = re.sub(r"^[ \t]*>\s*\*\*Working draft:\*\*[^\n]*$", "", text,
+                  flags=re.MULTILINE)
+    text = re.sub(r"<!--.*?-->", "", text, flags=re.DOTALL)
+    # Metadata removal must not create artificial blank-line differences. Keep
+    # meaningful Markdown line breaks, indentation, prose, captions, and links.
+    text = re.sub(r"\n(?:[ \t]*\n)+", "\n\n", text)
+    return text.strip()
+
+
+def git_output(root: Path, *args: str) -> str:
+    """Read local repository history without invoking a shell."""
+    return subprocess.run(
+        ["git", "-C", str(root), *args],
+        check=True,
+        stdout=subprocess.PIPE,
+        stderr=subprocess.PIPE,
+        encoding="utf-8",
+    ).stdout
+
+
+def lesson_last_updated(source: Path, root: Path = ROOT) -> str:
+    """Return the author date of the latest committed lesson-content change.
+
+    Walk the path's history, following renames and comparing content snapshots.
+    A status-only audit commit or new site build cannot advance the date.
+    Dates come from Git, never the current clock or a review-status note.
+    """
+    path = source.relative_to(root).as_posix()
+    history = git_output(
+        root, "log", "--follow", "--format=COMMIT %H %as",
+        "--name-status", "--", path,
+    )
+    # Each record describes the file as it existed in that commit. A rename's
+    # old path is needed only for the next (older) record.
+    records = re.split(r"(?m)^COMMIT ", history)[1:]
+    latest_content = None
+    last_date = None
+    for record in records:
+        header, *changes = record.splitlines()
+        sha, date = header.split()
+        content = lesson_content_for_history(git_output(root, "show", f"{sha}:{path}"))
+        if latest_content is not None and content != latest_content:
+            return last_date
+        latest_content, last_date = content, date
+        for change in changes:
+            fields = change.split("\t")
+            if len(fields) == 3 and fields[0].startswith("R") and fields[2] == path:
+                path = fields[1]
+        # Stop at the creation of this lesson, rather than an earlier deleted
+        # and unrelated file that might have used the same path.
+        if any(change == f"A\t{path}" for change in changes):
+            break
+    if last_date is None:
+        raise ValueError(f"No committed lesson history for {source.relative_to(root)}")
+    return last_date
+
 
 
 def extract_reference_description(text: str) -> tuple[str, str | None]:
@@ -1213,8 +1303,14 @@ def rewrite_relative_links(
 def strip_course_header_material(
     text: str,
     source: Path,
+    *,
+    lesson: bool = False,
 ) -> tuple[str, str]:
     """Transform one course source page into its generated website body."""
+    if lesson:
+        # Remove chronology before extracting the opening description, so a
+        # review note cannot become the lesson subtitle.
+        text = strip_lesson_editorial_notes(text)
     text = remove_context_navigation(text)
     text = remove_nav_blocks(text)
     text = normalize_generated_horizontal_rules(text)
@@ -1318,6 +1414,8 @@ def render_course_front_matter(
     authorship: str,
     last_reviewed: str | None,
     navigation: NavigationLinks,
+    last_updated: str | None = None,
+    clinical_review_pending: bool = False,
 ) -> str:
     """Build Jekyll-only front matter for a generated course page."""
     lines = [
@@ -1351,6 +1449,10 @@ def render_course_front_matter(
 
     if last_reviewed:
         lines.append(f"last_reviewed: {yaml_string(last_reviewed)}")
+    if last_updated:
+        lines.append(f"last_updated: {yaml_string(last_updated)}")
+    if clinical_review_pending:
+        lines.append("clinical_review_pending: true")
 
     if navigation.previous_url and navigation.previous_title:
         lines.extend(
@@ -1503,6 +1605,10 @@ def prepare_course(
     page_url_map: dict[Path, str],
     navigation_map: dict[str, NavigationLinks],
 ) -> None:
+    # The published dates must not silently become shallow-checkout dates.
+    if git_output(ROOT, "rev-parse", "--is-shallow-repository").strip() == "true":
+        raise RuntimeError("Lesson update dates require full Git history; run git fetch --unshallow.")
+
     source_text_by_page = {
         page: page.source.read_text(encoding="utf-8")
         for page in pages
@@ -1524,11 +1630,20 @@ def prepare_course(
                 source_text,
                 page.source,
             )
-            last_reviewed = extract_last_reviewed(source_text)
+            is_lesson = page.kind == "lesson"
+            last_reviewed = None if is_lesson else extract_last_reviewed(source_text)
+            last_updated = lesson_last_updated(page.source) if is_lesson else None
+            # Preserve the reader-facing clinical-review qualification without
+            # publishing the internal editorial timeline.
+            clinical_review_pending = is_lesson and bool(re.search(
+                r"(?:independent )?clinical(?: and (?:community|lived-experience))? "
+                r"review (?:is |remains )?pending", source_text, re.IGNORECASE,
+            ))
 
             body, description = strip_course_header_material(
                 source_text,
                 page.source,
+                lesson=is_lesson,
             )
 
             if page.kind == "lesson":
@@ -1567,6 +1682,8 @@ def prepare_course(
                     authorship=authorship,
                     last_reviewed=last_reviewed,
                     navigation=navigation,
+                    last_updated=last_updated,
+                    clinical_review_pending=clinical_review_pending,
                 )
                 + body,
                 encoding="utf-8",

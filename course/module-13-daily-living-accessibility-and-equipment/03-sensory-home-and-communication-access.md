@@ -1,10 +1,10 @@
 <!-- NAV-BREADCRUMB:START -->
-[Home](../../README.md) › [Course](../README.md) › Part Five: Living With FND › [Module 17](README.md) › **Sensory, Home, and Communication Access**
+[Home](../../README.md) › [Course](../README.md) › Part Four: Treatment and Living With FND › [Module 13](README.md) › **Sensory, Home, and Communication Access**
 <!-- NAV-BREADCRUMB:END -->
 
 # Sensory, Home, and Communication Access
 
-> **Editorial status:** The Person narrative is human-authored and project-lead-approved for editorial preservation. Its Thought–Heart–Activity reflections are lead-approved; clinical/source audit remains pending. The Supporter and Clinician sections remain working drafts seeking review.
+> **Editorial status:** All three audience sections are human authored and project-lead-approved, including the Person reflections. Independent clinical review and full assistive-technology acceptance remain pending.
 
 Access can begin before symptoms improve. A quieter place, a safer layout or another way to communicate may make participation possible today.
 
@@ -37,6 +37,14 @@ Then Elise reached for the kitchen light. "Can I turn this on? I can barely see 
 They tried the smaller light above the counter. It gave Elise enough light for the vegetables while Nadia sat in the living room with the adjoining door partly closed. It seemed an elaborate arrangement for making supper, but it worked well enough until the chopping, clattering and hood fan became uncomfortable.
 
 Nadia put in her earplugs. When Elise called out to ask whether she wanted mushrooms, Nadia didn't respond. Elise repeated the question more loudly, which startled Nadia when she finally heard it. They exchanged embarrassed smiles. Louder wasn't helping, and Elise didn't want to make every choice without asking. They agreed that Elise could send a short message from the kitchen when she needed an answer. Nadia could reply without removing her earplugs or shouting across the apartment.
+
+<figure class="image-60center" markdown="1">
+
+![Nadia wears earplugs and looks at her phone on the living-room sofa while Elise prepares vegetables beneath a kitchen task light.](../../assets/images/lesson-41-illustration.png)
+
+<figcaption>Nadia and Elise find a way to communicate without adding to the noise.</figcaption>
+
+</figure>
 
 After supper, Nadia needed the bathroom. She turned on the softer hallway light before standing because her movement difficulties sometimes made walking unreliable. Elise offered to help, but Nadia was steady enough to manage on her own. She appreciated having her friend nearby without having to be accompanied every time she moved.
 
@@ -112,21 +120,9 @@ She still had FND, and she still had migraines. But there was room in her apartm
 
 *Illustration: more than one layer may need changing. Access is not limited to ramps.*
 
-### Community experiences for editorial review
+### Access when vocal symptoms interrupt
 
-**Option 1 — light**
-
-> “I’ve got FL-41 lens coating sunglasses to help with light sensitivity.”
-
-— One person's accessibility idea. [Read the public source](https://www.reddit.com/r/FND/comments/1h7poki/accessibility_aids/).
-
-**Option 2 — loss of speech can last**
-
-> “I have been mute for 2 weeks now and it doesn’t look like it’s going to resolve anytime soon.”
-
-— One person's account of a prolonged communication barrier. [Read the public source](https://www.reddit.com/r/FND/comments/1mer8ej/tw_symptom_discussion_anyone_else_mute/).
-
-*These are individual community experiences, not proof that the same aid or course applies to someone else. Original wording and context require verification before publication.*
+Vocal tic-like symptoms (involuntary sounds or words) are not the same as being unable to speak, although either can interrupt communication. For someone with vocal tic-like symptoms, agree on a backup way to finish a message: a pause, writing or typing may help. Ask what response they prefer in public. Access should remain available while symptoms continue; the person does not need to prove they can suppress them. [Diagnosis](../../reference/diagnostic-signs/17-functional-tics-and-tic-like-symptoms.md) · [Recovery and care](../../reference/recovery-techniques/17-functional-tics-and-tic-like-symptoms.md).
 
 ### Something to think about
 
@@ -145,17 +141,33 @@ Imagine an activity you share with someone else. Think about what each of you ne
 What's one small change that might make the activity easier for both of you?
 
 You can simply imagine the possibilities. There's no need to arrange anything today.
+
+### Optional crossword
+
+Revisit the lesson with a crossword. The easy edition includes a word bank.
+
+<div class="lesson-puzzle-preview">
+<a class="puzzle-card" href="{{ '/puzzles/' | relative_url }}?collection=crosswords&amp;puzzle=lesson-41" aria-label="Browse Lesson 41 crossword"><img src="{{ '/assets/puzzles/thumbnails/sensory-home-and-communication-access-m13-41-normal.svg' | relative_url }}" alt="Preview of Lesson 41 crossword grid" loading="lazy" decoding="async"><span>Sensory, Home, and Communication Access</span></a>
+<div class="puzzle-downloads" role="group" aria-label="Lesson 41 crossword PDFs">
+<a href="{{ '/assets/puzzles/crosswords/Module-13-Lesson-41/sensory-home-and-communication-access-m13-41-easy.pdf' | relative_url }}" target="_blank" rel="noopener">Easy</a>
+<a href="{{ '/assets/puzzles/crosswords/Module-13-Lesson-41/sensory-home-and-communication-access-m13-41-normal.pdf' | relative_url }}" target="_blank" rel="noopener">Normal</a>
+<a href="{{ '/assets/puzzles/crosswords/Module-13-Lesson-41/sensory-home-and-communication-access-m13-41-answer-key.pdf' | relative_url }}" target="_blank" rel="noopener">Answer key</a>
+</div>
+<p class="puzzle-status">PDFs open in a new tab.</p>
+</div>
+
+### Optional colouring activity
+
+<a href="{{ '/assets/puzzles/colouring/lesson-41-coloring-book.pdf' | relative_url }}" target="_blank" rel="noopener" title="Opens PDF in a new tab"><img src="{{ '/assets/puzzles/colouring/lesson-41-coloring-book.png' | relative_url }}" alt="Preview of the Lesson 41 printable colouring illustration" style="width:180px;max-width:100%;height:auto;" loading="lazy" decoding="async"></a>
+
+<a href="{{ '/assets/puzzles/colouring/lesson-41-coloring-book.pdf' | relative_url }}" target="_blank" rel="noopener">Open the Lesson 41 colouring PDF (new tab)</a>, or <a href="{{ '/puzzles/' | relative_url }}?collection=colouring&amp;puzzle=lesson-41">browse the colouring collection</a>.
+
 ***
 [For the Person With FND](#for-the-person-with-fnd)<br>
 [For Family, Friends, and Other Supporters](#for-family-friends-and-other-supporters)<br>
 [For Clinicians and the Care Team](#for-clinicians-and-the-care-team)<br>
 [Research and Sources](#research-and-sources)
 ***
-
-### Access when vocal symptoms interrupt
-
-For someone with vocal tic-like symptoms, agree on a backup way to finish a message: a pause, writing or typing may help. Ask what response they prefer in public. Access should remain available while symptoms continue; the person does not need to prove they can suppress them. [Diagnosis](../../reference/diagnostic-signs/17-functional-tics-and-tic-like-symptoms.md) · [Recovery and care](../../reference/recovery-techniques/17-functional-tics-and-tic-like-symptoms.md).
-
 
 ## For Family, Friends, and Other Supporters
 {: #for-family-friends-and-other-supporters .shareable }
@@ -376,7 +388,7 @@ The occupational therapist is considering more than whether Nadia can physically
 
 Migraine is an important coexisting condition in FND, particularly among people with functional seizures.
 
-A 2025 systematic review and meta-analysis by [Kyrgyzbay and colleagues](https://doi.org/10.1016/j.eplepsyres.2025.107596) reported migraine in 763 of 2,415 individuals with functional seizures, approximately 31.5%. Methods of identifying migraine varied across the included studies, and the finding should not be generalized to all FND presentations.
+A 2025 systematic review and meta-analysis by [Kyrgyzbay and colleagues](https://doi.org/10.1016/j.eplepsyres.2025.107596) reported migraine in 763 of 2,415 individuals with functional seizures, reported as 31.5% in the paper (about 32%). Methods of identifying migraine varied across the included studies, and the finding should not be generalized to all FND presentations.
 
 [Stone and colleagues' 2025 review](https://doi.org/10.1093/braincomms/fcaf288) similarly describes the relationship between migraine and FND, finding more consistent evidence of increased migraine frequency in functional seizures than in functional motor presentations.
 
@@ -518,4 +530,4 @@ Her migraine treatment continues alongside the home assessment. Changes that red
 
 This page still needs review by people with sensory or communication barriers and relevant accessibility and clinical specialists.
 
-*Plain-language draft and research package prepared: September 8, 2026 · Clinical review pending*
+*Last updated: December 28, 2026*
