@@ -4,7 +4,7 @@
 
 # Adapt Personal Care and Household Tasks
 
-> **Editorial status:** All three audience sections are human authored and project-lead-approved, including the Person reflections. Independent clinical review and full assistive-technology acceptance remain pending.
+> **Working draft:** All three audience sections are human authored and project-lead-approved, including the Person reflections. Independent clinical review pending; full assistive-technology acceptance pending.
 
 A task can be hard for several reasons at once. Finding the hardest part often gives you more choices than trying harder at the whole task.
 

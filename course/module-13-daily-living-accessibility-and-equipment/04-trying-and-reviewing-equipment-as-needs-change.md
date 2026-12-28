@@ -4,7 +4,7 @@
 
 # Try and Review Equipment as Needs Change
 
-> **Editorial status:** All three audience sections are human authored and project-lead-approved, including the Person reflections. Independent clinical review and full assistive-technology acceptance remain pending.
+> **Working draft:** All three audience sections are human authored and project-lead-approved, including the Person reflections. Independent clinical review pending; full assistive-technology acceptance pending.
 
 Equipment decisions are easier to understand when they are treated as a trial with a purpose, not as a permanent judgement about you.
 

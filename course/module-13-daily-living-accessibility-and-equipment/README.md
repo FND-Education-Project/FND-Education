@@ -4,7 +4,7 @@
 [Home](../../README.md) › [Course](../README.md) › Part Four: Treatment and Living With FND › **Module 13: Daily Living, Accessibility, and Equipment**
 <!-- NAV-BREADCRUMB:END -->
 
-> **Editorial status:** The four lessons' audience sections are human authored and project-lead-approved. This overview remains a working draft; independent clinical review and accessibility acceptance are pending.
+> **Working draft:** This overview was automatically generated and remains a working draft. All four lessons' audience sections have project-lead editorial approval. Independent clinical review and accessibility acceptance remain pending.
 
 This module is about making daily life safer and more possible **now**. Using an adaptation does not mean giving up on rehabilitation.
 

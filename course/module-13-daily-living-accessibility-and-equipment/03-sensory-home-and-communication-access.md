@@ -4,7 +4,7 @@
 
 # Sensory, Home, and Communication Access
 
-> **Editorial status:** All three audience sections are human authored and project-lead-approved, including the Person reflections. Independent clinical review and full assistive-technology acceptance remain pending.
+> **Working draft:** All three audience sections are human authored and project-lead-approved, including the Person reflections. Independent clinical review pending; full assistive-technology acceptance pending.
 
 Access can begin before symptoms improve. A quieter place, a safer layout or another way to communicate may make participation possible today.
 

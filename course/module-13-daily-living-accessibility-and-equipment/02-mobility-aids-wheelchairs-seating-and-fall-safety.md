@@ -4,7 +4,7 @@
 
 # Mobility Aids, Wheelchairs, Seating, and Fall Safety
 
-> **Editorial status:** All three audience sections are human authored and project-lead-approved, including the Person reflections. Independent clinical review and full assistive-technology acceptance remain pending.
+> **Working draft:** All three audience sections are human authored and project-lead-approved, including the Person reflections. Independent clinical review pending; full assistive-technology acceptance pending.
 
 There is no honest rule that says every person with FND should use an aid—or that no person with FND should.
 
