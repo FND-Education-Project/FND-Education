@@ -60,7 +60,7 @@ The reader can present complex information clearly and leave appointments with d
 
 ---
 
-[← Module 18: Relationships, Identity, and Grief](module-18-relationships-identity-and-grief.md) · [Course syllabus](../detailed-course-syllabus.md) · [Module 20: Work, Disability, and Community Participation →](module-20-work-disability-and-community-participation.md)
+[← Module 14: Relationships, Identity, and Grief](module-18-relationships-identity-and-grief.md) · [Course syllabus](../detailed-course-syllabus.md) · [Module 20: Work, Disability, and Community Participation →](module-20-work-disability-and-community-participation.md)
 
 <!-- NAV-CONTEXT:START -->
 **Project:** [Project status](../project-status.md) · [Core principles](../core-principles.md)

@@ -1,0 +1,371 @@
+{
+  "title": "Supporter Wellbeing and Shared Boundaries",
+  "selection": {
+    "attempts": 300,
+    "eligible_earlier_question_count": 785,
+    "lesson": 45,
+    "max_side": 29,
+    "max_words": 36,
+    "mode": "lesson",
+    "module": 14,
+    "seed": 1,
+    "selected_question_count": 32
+  },
+  "score": 75.4,
+  "included": [
+    {
+      "answer": "UNAVAILABLE",
+      "borrowed": false,
+      "clue": "Unable\n  to help at a particular time, even if willing.",
+      "direction": "down",
+      "grid_col": 13,
+      "grid_row": 4,
+      "lesson": 45,
+      "module": 14,
+      "original_answer": "UNAVAILABLE",
+      "priority": 1,
+      "row": 1414
+    },
+    {
+      "answer": "SHAREDBOUNDARIES",
+      "borrowed": false,
+      "clue": "Agreed\n  limits recognising the needs of both people.",
+      "direction": "across",
+      "grid_col": 2,
+      "grid_row": 11,
+      "lesson": 45,
+      "module": 14,
+      "original_answer": "SHAREDBOUNDARIES",
+      "priority": 1,
+      "row": 1413
+    },
+    {
+      "answer": "NEED",
+      "borrowed": false,
+      "clue": "A\n  necessity, even when no one can provide it.",
+      "direction": "down",
+      "grid_col": 16,
+      "grid_row": 9,
+      "lesson": 45,
+      "module": 14,
+      "original_answer": "NEED",
+      "priority": 1,
+      "row": 1386
+    },
+    {
+      "answer": "CARETEAM",
+      "borrowed": false,
+      "clue": "Professionals\n  to contact when usual care arrangements break down.",
+      "direction": "down",
+      "grid_col": 4,
+      "grid_row": 5,
+      "lesson": 45,
+      "module": 14,
+      "original_answer": "CARETEAM",
+      "priority": 1,
+      "row": 1410
+    },
+    {
+      "answer": "AGREEMENT",
+      "borrowed": false,
+      "clue": "A\n  decision made together, rather than imposed.",
+      "direction": "across",
+      "grid_col": 6,
+      "grid_row": 5,
+      "lesson": 45,
+      "module": 14,
+      "original_answer": "AGREEMENT",
+      "priority": 2,
+      "row": 1406
+    },
+    {
+      "answer": "PARENT",
+      "borrowed": false,
+      "clue": "Mother\n  or father: a role needing help doesn't erase.",
+      "direction": "across",
+      "grid_col": 10,
+      "grid_row": 14,
+      "lesson": 45,
+      "module": 14,
+      "original_answer": "PARENT",
+      "priority": 2,
+      "row": 1396
+    },
+    {
+      "answer": "SIBLING",
+      "borrowed": false,
+      "clue": "A\n  brother or sister, beyond their role as caregiver.",
+      "direction": "down",
+      "grid_col": 8,
+      "grid_row": 9,
+      "lesson": 45,
+      "module": 14,
+      "original_answer": "SIBLING",
+      "priority": 2,
+      "row": 1404
+    },
+    {
+      "answer": "REARRANGE",
+      "borrowed": false,
+      "clue": "Move\n  appointments around like pieces of a jigsaw.",
+      "direction": "across",
+      "grid_col": 0,
+      "grid_row": 7,
+      "lesson": 45,
+      "module": 14,
+      "original_answer": "REARRANGE",
+      "priority": 2,
+      "row": 1403
+    },
+    {
+      "answer": "PITCHIN",
+      "borrowed": false,
+      "clue": "Lend a\n  hand, no baseball mitt required.",
+      "direction": "down",
+      "grid_col": 10,
+      "grid_row": 14,
+      "lesson": 45,
+      "module": 14,
+      "original_answer": "PITCHIN",
+      "priority": 2,
+      "row": 1408
+    },
+    {
+      "answer": "ASSISTANCE",
+      "borrowed": false,
+      "clue": "Practical\n  help you don't have to earn.",
+      "direction": "across",
+      "grid_col": 3,
+      "grid_row": 20,
+      "lesson": 45,
+      "module": 14,
+      "original_answer": "ASSISTANCE",
+      "priority": 1,
+      "row": 1411
+    },
+    {
+      "answer": "REST",
+      "borrowed": false,
+      "clue": "A break\n  for the person who usually gives you one.",
+      "direction": "across",
+      "grid_col": 6,
+      "grid_row": 9,
+      "lesson": 45,
+      "module": 14,
+      "original_answer": "REST",
+      "priority": 1,
+      "row": 1389
+    },
+    {
+      "answer": "SUPPORTER",
+      "borrowed": false,
+      "clue": "Someone\n  who assists you, no team scarf needed.",
+      "direction": "down",
+      "grid_col": 1,
+      "grid_row": 0,
+      "lesson": 45,
+      "module": 14,
+      "original_answer": "SUPPORTER",
+      "priority": 1,
+      "row": 1405
+    },
+    {
+      "answer": "COMPANY",
+      "borrowed": false,
+      "clue": "What you\n  can offer simply by being there.",
+      "direction": "down",
+      "grid_col": 11,
+      "grid_row": 3,
+      "lesson": 45,
+      "module": 14,
+      "original_answer": "COMPANY",
+      "priority": 2,
+      "row": 1401
+    },
+    {
+      "answer": "RUSH",
+      "borrowed": false,
+      "clue": "No ___:\n  a favour that can wait.",
+      "direction": "down",
+      "grid_col": 2,
+      "grid_row": 9,
+      "lesson": 45,
+      "module": 14,
+      "original_answer": "RUSH",
+      "priority": 2,
+      "row": 1395
+    },
+    {
+      "answer": "RELUCTANCE",
+      "borrowed": false,
+      "clue": "Hesitation\n  to ask even when help is needed.",
+      "direction": "across",
+      "grid_col": 3,
+      "grid_row": 3,
+      "lesson": 45,
+      "module": 14,
+      "original_answer": "RELUCTANCE",
+      "priority": 1,
+      "row": 1412
+    },
+    {
+      "answer": "BURDEN",
+      "borrowed": false,
+      "clue": "A heavy\n  load; needing help doesn't make you one.",
+      "direction": "down",
+      "grid_col": 12,
+      "grid_row": 16,
+      "lesson": 45,
+      "module": 14,
+      "original_answer": "BURDEN",
+      "priority": 1,
+      "row": 1384
+    },
+    {
+      "answer": "RELIABLE",
+      "borrowed": false,
+      "clue": "Able to\n  be counted on, no calculator required.",
+      "direction": "across",
+      "grid_col": 12,
+      "grid_row": 18,
+      "lesson": 45,
+      "module": 14,
+      "original_answer": "RELIABLE",
+      "priority": 2,
+      "row": 1409
+    },
+    {
+      "answer": "OVERDO",
+      "borrowed": false,
+      "clue": "Do more\n  than you can reasonably manage.",
+      "direction": "down",
+      "grid_col": 19,
+      "grid_row": 16,
+      "lesson": 45,
+      "module": 14,
+      "original_answer": "OVERDO",
+      "priority": 1,
+      "row": 1398
+    },
+    {
+      "answer": "GUILT",
+      "borrowed": false,
+      "clue": "The\n  emotion that can make a simple request feel wrong.",
+      "direction": "across",
+      "grid_col": 0,
+      "grid_row": 1,
+      "lesson": 45,
+      "module": 14,
+      "original_answer": "GUILT",
+      "priority": 1,
+      "row": 1383
+    },
+    {
+      "answer": "BACKUP",
+      "borrowed": false,
+      "clue": "Extra\n  help on standby if the regular helper is away.",
+      "direction": "down",
+      "grid_col": 17,
+      "grid_row": 18,
+      "lesson": 45,
+      "module": 14,
+      "original_answer": "BACKUP",
+      "priority": 1,
+      "row": 1391
+    },
+    {
+      "answer": "FAIR",
+      "borrowed": false,
+      "clue": "Just to\n  both the helper and the person helped.",
+      "direction": "down",
+      "grid_col": 3,
+      "grid_row": 19,
+      "lesson": 45,
+      "module": 14,
+      "original_answer": "FAIR",
+      "priority": 2,
+      "row": 1394
+    },
+    {
+      "answer": "STRAIN",
+      "borrowed": false,
+      "clue": "The\n  tension demanding care can put on a relationship.",
+      "direction": "down",
+      "grid_col": 6,
+      "grid_row": 16,
+      "lesson": 45,
+      "module": 14,
+      "original_answer": "STRAIN",
+      "priority": 2,
+      "row": 1393
+    },
+    {
+      "answer": "REPAY",
+      "borrowed": false,
+      "clue": "Return a\n  favour as if it came with interest.",
+      "direction": "across",
+      "grid_col": 15,
+      "grid_row": 23,
+      "lesson": 45,
+      "module": 14,
+      "original_answer": "REPAY",
+      "priority": 1,
+      "row": 1392
+    },
+    {
+      "answer": "SICK",
+      "borrowed": false,
+      "clue": "Ill:\n  caregivers aren't immune.",
+      "direction": "across",
+      "grid_col": 14,
+      "grid_row": 21,
+      "lesson": 45,
+      "module": 14,
+      "original_answer": "SICK",
+      "priority": 3,
+      "row": 1397
+    }
+  ],
+  "unused_selected_questions": [
+    {
+      "answer": "URGENT",
+      "clue": "Can't\n  wait until after the next cup of tea.",
+      "row": 1385
+    },
+    {
+      "answer": "WANT",
+      "clue": "Desire\n  something without necessarily requiring it.",
+      "row": 1387
+    },
+    {
+      "answer": "CAPACITY",
+      "clue": "The\n  amount you can manage, not something guilt can stretch.",
+      "row": 1399
+    },
+    {
+      "answer": "RESPITE",
+      "clue": "Temporary\n  relief for someone who usually provides care.",
+      "row": 1400
+    },
+    {
+      "answer": "WELLBEING",
+      "clue": "A\n  person's health and happiness, including the helper's.",
+      "row": 1407
+    },
+    {
+      "answer": "SORRY",
+      "clue": "An\n  apology that needn't precede every request.",
+      "row": 1388
+    },
+    {
+      "answer": "SERVICES",
+      "clue": "Organised\n  sources of assistance that may have waiting lists.",
+      "row": 1402
+    },
+    {
+      "answer": "CANCEL",
+      "clue": "Call off\n  a plan, not a person.",
+      "row": 1390
+    }
+  ]
+}

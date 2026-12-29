@@ -75,7 +75,7 @@
   function restore() {
     const params = new URLSearchParams(location.search);
     collection = params.get('collection') === 'colouring' || (!params.has('collection') && location.hash === '#colouring-pages') ? 'colouring' : 'crosswords';
-    const aliases = {'#what-is-fnd':'lesson-1','#biopsychosocial-what':'lesson-2','#recovery':'lesson-3','#available-capacity':'lesson-4','#positive-signs':'lesson-5','#tests-and-coexisting-conditions':'lesson-6','#module-1-review-crossword':'module-1-review'};
+    const aliases = {'#what-is-fnd':'lesson-1','#biopsychosocial-what':'lesson-2','#recovery':'lesson-3','#available-capacity':'lesson-4','#positive-signs':'lesson-5','#tests-and-coexisting-conditions':'lesson-6','#module-1-review-crossword':'module-1-review', '#module-14-review-crossword':'module-14-review'};
     selected = items().find(item => item.id === (params.get('puzzle') || aliases[location.hash])) || items()[0];
     render();
   }

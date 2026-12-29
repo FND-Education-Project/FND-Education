@@ -1,0 +1,376 @@
+{
+  "title": "Relationships, Intimacy, and Boundaries",
+  "selection": {
+    "attempts": 300,
+    "eligible_earlier_question_count": 764,
+    "lesson": 44,
+    "max_side": 29,
+    "max_words": 36,
+    "mode": "lesson",
+    "module": 14,
+    "seed": 1,
+    "selected_question_count": 33
+  },
+  "score": 76.18,
+  "included": [
+    {
+      "answer": "WITHDRAW",
+      "borrowed": false,
+      "clue": "Take\n  back permission, not necessarily cash.",
+      "direction": "down",
+      "grid_col": 15,
+      "grid_row": 5,
+      "lesson": 44,
+      "module": 14,
+      "original_answer": "WITHDRAW",
+      "priority": 1,
+      "row": 1373
+    },
+    {
+      "answer": "SPEECH",
+      "borrowed": false,
+      "clue": "Spoken\n  words, sometimes lost before the point is made.",
+      "direction": "across",
+      "grid_col": 10,
+      "grid_row": 8,
+      "lesson": 44,
+      "module": 14,
+      "original_answer": "SPEECH",
+      "priority": 1,
+      "row": 1366
+    },
+    {
+      "answer": "CERTAINTY",
+      "borrowed": false,
+      "clue": "Feeling\n  sure, which isn't necessarily being right.",
+      "direction": "down",
+      "grid_col": 13,
+      "grid_row": 7,
+      "lesson": 44,
+      "module": 14,
+      "original_answer": "CERTAINTY",
+      "priority": 1,
+      "row": 1372
+    },
+    {
+      "answer": "ATTRACTION",
+      "borrowed": false,
+      "clue": "Feeling\n  drawn to someone; magnets aren't involved.",
+      "direction": "across",
+      "grid_col": 12,
+      "grid_row": 10,
+      "lesson": 44,
+      "module": 14,
+      "original_answer": "ATTRACTION",
+      "priority": 2,
+      "row": 1380
+    },
+    {
+      "answer": "THREAT",
+      "borrowed": false,
+      "clue": "A\n  warning of harm meant to intimidate.",
+      "direction": "down",
+      "grid_col": 18,
+      "grid_row": 10,
+      "lesson": 44,
+      "module": 14,
+      "original_answer": "THREAT",
+      "priority": 1,
+      "row": 1359
+    },
+    {
+      "answer": "FACT",
+      "borrowed": false,
+      "clue": "Something\n  true, regardless of who's telling the story.",
+      "direction": "across",
+      "grid_col": 10,
+      "grid_row": 14,
+      "lesson": 44,
+      "module": 14,
+      "original_answer": "FACT",
+      "priority": 2,
+      "row": 1362
+    },
+    {
+      "answer": "CONFIDENCE",
+      "borrowed": false,
+      "clue": "Belief\n  in your own ability or judgement.",
+      "direction": "down",
+      "grid_col": 20,
+      "grid_row": 9,
+      "lesson": 44,
+      "module": 14,
+      "original_answer": "CONFIDENCE",
+      "priority": 1,
+      "row": 1382
+    },
+    {
+      "answer": "PRIVACY",
+      "borrowed": false,
+      "clue": "Freedom\n  from unwanted eyes and ears.",
+      "direction": "across",
+      "grid_col": 15,
+      "grid_row": 17,
+      "lesson": 44,
+      "module": 14,
+      "original_answer": "PRIVACY",
+      "priority": 1,
+      "row": 1371
+    },
+    {
+      "answer": "CONSENT",
+      "borrowed": false,
+      "clue": "A yes\n  that silence cannot provide.",
+      "direction": "down",
+      "grid_col": 10,
+      "grid_row": 5,
+      "lesson": 44,
+      "module": 14,
+      "original_answer": "CONSENT",
+      "priority": 1,
+      "row": 1367
+    },
+    {
+      "answer": "MEMORY",
+      "borrowed": false,
+      "clue": "The\n  mind's time traveller, occasionally in the wrong year.",
+      "direction": "across",
+      "grid_col": 7,
+      "grid_row": 6,
+      "lesson": 44,
+      "module": 14,
+      "original_answer": "MEMORY",
+      "priority": 1,
+      "row": 1350
+    },
+    {
+      "answer": "DISAGREE",
+      "borrowed": false,
+      "clue": "Hold\n  different opinions without necessarily disrespecting someone.",
+      "direction": "across",
+      "grid_col": 14,
+      "grid_row": 6,
+      "lesson": 44,
+      "module": 14,
+      "original_answer": "DISAGREE",
+      "priority": 2,
+      "row": 1374
+    },
+    {
+      "answer": "ABUSE",
+      "borrowed": false,
+      "clue": "Mistreatment\n  that goes beyond an ordinary disagreement.",
+      "direction": "down",
+      "grid_col": 8,
+      "grid_row": 2,
+      "lesson": 44,
+      "module": 14,
+      "original_answer": "ABUSE",
+      "priority": 1,
+      "row": 1365
+    },
+    {
+      "answer": "SILENT",
+      "borrowed": false,
+      "clue": "Wordless,\n  not necessarily willing.",
+      "direction": "across",
+      "grid_col": 5,
+      "grid_row": 11,
+      "lesson": 44,
+      "module": 14,
+      "original_answer": "SILENT",
+      "priority": 1,
+      "row": 1358
+    },
+    {
+      "answer": "REFUSE",
+      "borrowed": false,
+      "clue": "Say no,\n  even if you said yes yesterday.",
+      "direction": "down",
+      "grid_col": 21,
+      "grid_row": 1,
+      "lesson": 44,
+      "module": 14,
+      "original_answer": "REFUSE",
+      "priority": 1,
+      "row": 1357
+    },
+    {
+      "answer": "BOUNDARY",
+      "borrowed": false,
+      "clue": "Your\n  personal limit on what's acceptable to you.",
+      "direction": "across",
+      "grid_col": 3,
+      "grid_row": 2,
+      "lesson": 44,
+      "module": 14,
+      "original_answer": "BOUNDARY",
+      "priority": 1,
+      "row": 1368
+    },
+    {
+      "answer": "NOTES",
+      "borrowed": false,
+      "clue": "Meeting\n  minutes' less formal cousins.",
+      "direction": "down",
+      "grid_col": 8,
+      "grid_row": 8,
+      "lesson": 44,
+      "module": 14,
+      "original_answer": "NOTES",
+      "priority": 2,
+      "row": 1354
+    },
+    {
+      "answer": "ACCURATE",
+      "borrowed": false,
+      "clue": "Factually\n  correct, even from someone with memory difficulties.",
+      "direction": "down",
+      "grid_col": 17,
+      "grid_row": 1,
+      "lesson": 44,
+      "module": 14,
+      "original_answer": "ACCURATE",
+      "priority": 2,
+      "row": 1377
+    },
+    {
+      "answer": "TRUST",
+      "borrowed": false,
+      "clue": "Belief\n  that someone won't deliberately mislead you.",
+      "direction": "across",
+      "grid_col": 19,
+      "grid_row": 4,
+      "lesson": 44,
+      "module": 14,
+      "original_answer": "TRUST",
+      "priority": 1,
+      "row": 1352
+    },
+    {
+      "answer": "PRESSURE",
+      "borrowed": false,
+      "clue": "What can\n  be applied to a shoulder or a decision.",
+      "direction": "down",
+      "grid_col": 5,
+      "grid_row": 8,
+      "lesson": 44,
+      "module": 14,
+      "original_answer": "PRESSURE",
+      "priority": 1,
+      "row": 1375
+    },
+    {
+      "answer": "EMBARRASS",
+      "borrowed": false,
+      "clue": "Make\n  someone feel awkward, perhaps by correcting them publicly.",
+      "direction": "down",
+      "grid_col": 3,
+      "grid_row": 0,
+      "lesson": 44,
+      "module": 14,
+      "original_answer": "EMBARRASS",
+      "priority": 2,
+      "row": 1376
+    },
+    {
+      "answer": "AFFECTION",
+      "borrowed": false,
+      "clue": "Warm\n  fondness, expressed with or without touch.",
+      "direction": "across",
+      "grid_col": 0,
+      "grid_row": 0,
+      "lesson": 44,
+      "module": 14,
+      "original_answer": "AFFECTION",
+      "priority": 2,
+      "row": 1370
+    },
+    {
+      "answer": "CALM",
+      "borrowed": false,
+      "clue": "Collected,\n  not necessarily correct.",
+      "direction": "across",
+      "grid_col": 2,
+      "grid_row": 6,
+      "lesson": 44,
+      "module": 14,
+      "original_answer": "CALM",
+      "priority": 2,
+      "row": 1361
+    },
+    {
+      "answer": "HEARD",
+      "borrowed": false,
+      "clue": "Listened\n  to, not merely audible.",
+      "direction": "across",
+      "grid_col": 16,
+      "grid_row": 14,
+      "lesson": 44,
+      "module": 14,
+      "original_answer": "HEARD",
+      "priority": 1,
+      "row": 1360
+    },
+    {
+      "answer": "DOUBT",
+      "borrowed": false,
+      "clue": "When\n  'I'm sure' becomes 'am I sure?'",
+      "direction": "down",
+      "grid_col": 23,
+      "grid_row": 0,
+      "lesson": 44,
+      "module": 14,
+      "original_answer": "DOUBT",
+      "priority": 1,
+      "row": 1351
+    }
+  ],
+  "unused_selected_questions": [
+    {
+      "answer": "VERIFY",
+      "clue": "Check a\n  recollection against the original source.",
+      "row": 1353
+    },
+    {
+      "answer": "INTIMACY",
+      "clue": "Closeness\n  that may be emotional, physical, or both.",
+      "row": 1369
+    },
+    {
+      "answer": "GASLIGHTING",
+      "clue": "Manipulation\n  that undermines trust in your own perceptions.",
+      "row": 1378
+    },
+    {
+      "answer": "REGULATION",
+      "clue": "Emotional\n  ___: managing the strength of our responses.",
+      "row": 1379
+    },
+    {
+      "answer": "MISUNDERSTANDING",
+      "clue": "A\n  mistaken interpretation, not necessarily deliberate deceit.",
+      "row": 1381
+    },
+    {
+      "answer": "ANGER",
+      "clue": "The\n  emotion behind fury, not evidence you're wrong.",
+      "row": 1355
+    },
+    {
+      "answer": "HUG",
+      "clue": "An\n  embrace that needs a willing recipient.",
+      "row": 1356
+    },
+    {
+      "answer": "SAFE",
+      "clue": "Free\n  from danger, not simply free from disagreement.",
+      "row": 1363
+    },
+    {
+      "answer": "BIAS",
+      "clue": "An\n  unfair tilt in whose account is believed.",
+      "row": 1364
+    }
+  ]
+}

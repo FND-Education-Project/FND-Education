@@ -244,6 +244,28 @@ class LayoutAndPdfTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "single-line"):
             validate_title("One\nTwo", layout)
 
+    def test_multiline_clues_keep_shared_numbers_in_preview_and_downloads(self):
+        candidate = {"included": [
+            dict(answer=answer, clue=clue, direction=direction, grid_row=0,
+                 grid_col=0, row=row, priority=1, lesson=1, module=1)
+            for row, answer, direction, clue in (
+                (2, "CAT", "across", "A\n  feline"),
+                (3, "CUP", "down", "A\r\n  vessel"),
+            )
+        ]}
+        layout = restore_layout(candidate)
+        expected = ["Across", "1. A feline", "Down", "1. A vessel"]
+        self.assertEqual([line[2] for line in plan_page(layout).clues], expected)
+        with tempfile.TemporaryDirectory() as tmp:
+            _, files, archive = prepare_downloads(
+                candidate, {"mode": "module", "module": 1}, "Test", Path(tmp))
+            with ZipFile(BytesIO(archive)) as zipped:
+                for filename, _ in files.values():
+                    with fitz.open(stream=zipped.read(filename), filetype="pdf") as pdf:
+                        text = pdf[0].get_text()
+                        self.assertIn("\n".join(expected), text)
+        self.assertEqual(candidate["included"][0]["clue"], "A\n  feline")
+
     def test_selected_puzzle_retitle_and_download_naming(self):
         self.assertTrue(self.printable)
         with tempfile.TemporaryDirectory() as tmp:

@@ -1,0 +1,691 @@
+{
+  "title": "FND Education — Module 14 Review",
+  "selection": {
+    "attempts": 300,
+    "eligible_earlier_question_count": 0,
+    "lesson": null,
+    "max_side": 29,
+    "max_words": 36,
+    "mode": "module",
+    "module": 14,
+    "seed": 1,
+    "selected_question_count": 96
+  },
+  "score": 73.58,
+  "included": [
+    {
+      "answer": "MISUNDERSTANDING",
+      "borrowed": false,
+      "clue": "A\n  mistaken interpretation, not necessarily deliberate deceit.",
+      "direction": "down",
+      "grid_col": 9,
+      "grid_row": 4,
+      "lesson": 44,
+      "module": 14,
+      "original_answer": "MISUNDERSTANDING",
+      "priority": 1,
+      "row": 1381
+    },
+    {
+      "answer": "FAIR",
+      "borrowed": false,
+      "clue": "Just to\n  both the helper and the person helped.",
+      "direction": "across",
+      "grid_col": 6,
+      "grid_row": 11,
+      "lesson": 45,
+      "module": 14,
+      "original_answer": "FAIR",
+      "priority": 2,
+      "row": 1394
+    },
+    {
+      "answer": "GRIEF",
+      "borrowed": false,
+      "clue": "Mourning\n  that doesn't require a funeral.",
+      "direction": "down",
+      "grid_col": 6,
+      "grid_row": 7,
+      "lesson": 43,
+      "module": 14,
+      "original_answer": "GRIEF",
+      "priority": 1,
+      "row": 1319
+    },
+    {
+      "answer": "HUG",
+      "borrowed": false,
+      "clue": "An\n  embrace that needs a willing recipient.",
+      "direction": "across",
+      "grid_col": 4,
+      "grid_row": 7,
+      "lesson": 44,
+      "module": 14,
+      "original_answer": "HUG",
+      "priority": 2,
+      "row": 1356
+    },
+    {
+      "answer": "PARENT",
+      "borrowed": false,
+      "clue": "Mother\n  or father: a role needing help doesn't erase.",
+      "direction": "across",
+      "grid_col": 5,
+      "grid_row": 18,
+      "lesson": 45,
+      "module": 14,
+      "original_answer": "PARENT",
+      "priority": 2,
+      "row": 1396
+    },
+    {
+      "answer": "URGENT",
+      "borrowed": false,
+      "clue": "Can't\n  wait until after the next cup of tea.",
+      "direction": "down",
+      "grid_col": 7,
+      "grid_row": 17,
+      "lesson": 45,
+      "module": 14,
+      "original_answer": "URGENT",
+      "priority": 1,
+      "row": 1385
+    },
+    {
+      "answer": "INTIMACY",
+      "borrowed": false,
+      "clue": "Closeness\n  that may be emotional, physical, or both.",
+      "direction": "across",
+      "grid_col": 5,
+      "grid_row": 4,
+      "lesson": 44,
+      "module": 14,
+      "original_answer": "INTIMACY",
+      "priority": 1,
+      "row": 1369
+    },
+    {
+      "answer": "LONELY",
+      "borrowed": false,
+      "clue": "Missing\n  companionship, even in a crowded room.",
+      "direction": "across",
+      "grid_col": 5,
+      "grid_row": 21,
+      "lesson": 43,
+      "module": 14,
+      "original_answer": "LONELY",
+      "priority": 1,
+      "row": 1322
+    },
+    {
+      "answer": "REPAY",
+      "borrowed": false,
+      "clue": "Return a\n  favour as if it came with interest.",
+      "direction": "across",
+      "grid_col": 6,
+      "grid_row": 14,
+      "lesson": 45,
+      "module": 14,
+      "original_answer": "REPAY",
+      "priority": 1,
+      "row": 1392
+    },
+    {
+      "answer": "THREAT",
+      "borrowed": false,
+      "clue": "A\n  warning of harm meant to intimidate.",
+      "direction": "down",
+      "grid_col": 4,
+      "grid_row": 6,
+      "lesson": 44,
+      "module": 14,
+      "original_answer": "THREAT",
+      "priority": 1,
+      "row": 1359
+    },
+    {
+      "answer": "NEED",
+      "borrowed": false,
+      "clue": "A\n  necessity, even when no one can provide it.",
+      "direction": "across",
+      "grid_col": 9,
+      "grid_row": 8,
+      "lesson": 45,
+      "module": 14,
+      "original_answer": "NEED",
+      "priority": 1,
+      "row": 1386
+    },
+    {
+      "answer": "VISIT",
+      "borrowed": false,
+      "clue": "Call on\n  someone without using your phone.",
+      "direction": "across",
+      "grid_col": 0,
+      "grid_row": 11,
+      "lesson": 43,
+      "module": 14,
+      "original_answer": "VISIT",
+      "priority": 2,
+      "row": 1336
+    },
+    {
+      "answer": "BIAS",
+      "borrowed": false,
+      "clue": "An\n  unfair tilt in whose account is believed.",
+      "direction": "down",
+      "grid_col": 1,
+      "grid_row": 10,
+      "lesson": 44,
+      "module": 14,
+      "original_answer": "BIAS",
+      "priority": 2,
+      "row": 1364
+    },
+    {
+      "answer": "SILENT",
+      "borrowed": false,
+      "clue": "Wordless,\n  not necessarily willing.",
+      "direction": "down",
+      "grid_col": 6,
+      "grid_row": 0,
+      "lesson": 44,
+      "module": 14,
+      "original_answer": "SILENT",
+      "priority": 1,
+      "row": 1358
+    },
+    {
+      "answer": "HOPE",
+      "borrowed": false,
+      "clue": "A wish\n  with its fingers crossed.",
+      "direction": "down",
+      "grid_col": 5,
+      "grid_row": 16,
+      "lesson": 43,
+      "module": 14,
+      "original_answer": "HOPE",
+      "priority": 2,
+      "row": 1332
+    },
+    {
+      "answer": "IDENTITY",
+      "borrowed": false,
+      "clue": "Your\n  sense of who you are, beyond a diagnosis.",
+      "direction": "down",
+      "grid_col": 3,
+      "grid_row": 11,
+      "lesson": 43,
+      "module": 14,
+      "original_answer": "IDENTITY",
+      "priority": 1,
+      "row": 1337
+    },
+    {
+      "answer": "DISAGREE",
+      "borrowed": false,
+      "clue": "Hold\n  different opinions without necessarily disrespecting someone.",
+      "direction": "down",
+      "grid_col": 12,
+      "grid_row": 8,
+      "lesson": 44,
+      "module": 14,
+      "original_answer": "DISAGREE",
+      "priority": 2,
+      "row": 1374
+    },
+    {
+      "answer": "AFFECTION",
+      "borrowed": false,
+      "clue": "Warm\n  fondness, expressed with or without touch.",
+      "direction": "across",
+      "grid_col": 12,
+      "grid_row": 11,
+      "lesson": 44,
+      "module": 14,
+      "original_answer": "AFFECTION",
+      "priority": 2,
+      "row": 1370
+    },
+    {
+      "answer": "SPEECH",
+      "borrowed": false,
+      "clue": "Spoken\n  words, sometimes lost before the point is made.",
+      "direction": "across",
+      "grid_col": 6,
+      "grid_row": 0,
+      "lesson": 44,
+      "module": 14,
+      "original_answer": "SPEECH",
+      "priority": 1,
+      "row": 1366
+    },
+    {
+      "answer": "DECLINE",
+      "borrowed": false,
+      "clue": "Turn\n  down an invitation, without going downhill.",
+      "direction": "down",
+      "grid_col": 15,
+      "grid_row": 5,
+      "lesson": 43,
+      "module": 14,
+      "original_answer": "DECLINE",
+      "priority": 1,
+      "row": 1342
+    },
+    {
+      "answer": "REST",
+      "borrowed": false,
+      "clue": "A break\n  for the person who usually gives you one.",
+      "direction": "across",
+      "grid_col": 0,
+      "grid_row": 17,
+      "lesson": 45,
+      "module": 14,
+      "original_answer": "REST",
+      "priority": 1,
+      "row": 1389
+    },
+    {
+      "answer": "LOSS",
+      "borrowed": false,
+      "clue": "The\n  opposite of a gain, in life or on paper.",
+      "direction": "across",
+      "grid_col": 6,
+      "grid_row": 2,
+      "lesson": 43,
+      "module": 14,
+      "original_answer": "LOSS",
+      "priority": 1,
+      "row": 1320
+    },
+    {
+      "answer": "FACT",
+      "borrowed": false,
+      "clue": "Something\n  true, regardless of who's telling the story.",
+      "direction": "down",
+      "grid_col": 17,
+      "grid_row": 8,
+      "lesson": 44,
+      "module": 14,
+      "original_answer": "FACT",
+      "priority": 2,
+      "row": 1362
+    },
+    {
+      "answer": "SIBLING",
+      "borrowed": false,
+      "clue": "A\n  brother or sister, beyond their role as caregiver.",
+      "direction": "down",
+      "grid_col": 20,
+      "grid_row": 6,
+      "lesson": 45,
+      "module": 14,
+      "original_answer": "SIBLING",
+      "priority": 2,
+      "row": 1404
+    }
+  ],
+  "unused_selected_questions": [
+    {
+      "answer": "WORTH",
+      "clue": "A\n  person's value, independent of usefulness.",
+      "row": 1321
+    },
+    {
+      "answer": "INVITE",
+      "clue": "Ask\n  someone along, even if they might decline.",
+      "row": 1324
+    },
+    {
+      "answer": "PURPOSE",
+      "clue": "What\n  gives life meaning without ticking off tasks.",
+      "row": 1338
+    },
+    {
+      "answer": "COEXIST",
+      "clue": "Live\n  side by side, as sorrow and gladness can.",
+      "row": 1339
+    },
+    {
+      "answer": "RECONNECT",
+      "clue": "Get back\n  in touch, no electrician required.",
+      "row": 1340
+    },
+    {
+      "answer": "BELONGING",
+      "clue": "The\n  feeling of being part of the gang.",
+      "row": 1341
+    },
+    {
+      "answer": "SELFESTEEM",
+      "clue": "How\n  positively you regard yourself.",
+      "row": 1346
+    },
+    {
+      "answer": "SOCIALISOLATION",
+      "clue": "Having\n  little contact with other people, even when wanted.",
+      "row": 1347
+    },
+    {
+      "answer": "FRIENDSHIP",
+      "clue": "A bond\n  that can outlast a shared hobby.",
+      "row": 1348
+    },
+    {
+      "answer": "MEMORY",
+      "clue": "The\n  mind's time traveller, occasionally in the wrong year.",
+      "row": 1350
+    },
+    {
+      "answer": "DOUBT",
+      "clue": "When\n  'I'm sure' becomes 'am I sure?'",
+      "row": 1351
+    },
+    {
+      "answer": "TRUST",
+      "clue": "Belief\n  that someone won't deliberately mislead you.",
+      "row": 1352
+    },
+    {
+      "answer": "VERIFY",
+      "clue": "Check a\n  recollection against the original source.",
+      "row": 1353
+    },
+    {
+      "answer": "REFUSE",
+      "clue": "Say no,\n  even if you said yes yesterday.",
+      "row": 1357
+    },
+    {
+      "answer": "HEARD",
+      "clue": "Listened\n  to, not merely audible.",
+      "row": 1360
+    },
+    {
+      "answer": "ABUSE",
+      "clue": "Mistreatment\n  that goes beyond an ordinary disagreement.",
+      "row": 1365
+    },
+    {
+      "answer": "CONSENT",
+      "clue": "A yes\n  that silence cannot provide.",
+      "row": 1367
+    },
+    {
+      "answer": "BOUNDARY",
+      "clue": "Your\n  personal limit on what's acceptable to you.",
+      "row": 1368
+    },
+    {
+      "answer": "PRIVACY",
+      "clue": "Freedom\n  from unwanted eyes and ears.",
+      "row": 1371
+    },
+    {
+      "answer": "CERTAINTY",
+      "clue": "Feeling\n  sure, which isn't necessarily being right.",
+      "row": 1372
+    },
+    {
+      "answer": "WITHDRAW",
+      "clue": "Take\n  back permission, not necessarily cash.",
+      "row": 1373
+    },
+    {
+      "answer": "PRESSURE",
+      "clue": "What can\n  be applied to a shoulder or a decision.",
+      "row": 1375
+    },
+    {
+      "answer": "GASLIGHTING",
+      "clue": "Manipulation\n  that undermines trust in your own perceptions.",
+      "row": 1378
+    },
+    {
+      "answer": "REGULATION",
+      "clue": "Emotional\n  ___: managing the strength of our responses.",
+      "row": 1379
+    },
+    {
+      "answer": "CONFIDENCE",
+      "clue": "Belief\n  in your own ability or judgement.",
+      "row": 1382
+    },
+    {
+      "answer": "GUILT",
+      "clue": "The\n  emotion that can make a simple request feel wrong.",
+      "row": 1383
+    },
+    {
+      "answer": "BURDEN",
+      "clue": "A heavy\n  load; needing help doesn't make you one.",
+      "row": 1384
+    },
+    {
+      "answer": "WANT",
+      "clue": "Desire\n  something without necessarily requiring it.",
+      "row": 1387
+    },
+    {
+      "answer": "BACKUP",
+      "clue": "Extra\n  help on standby if the regular helper is away.",
+      "row": 1391
+    },
+    {
+      "answer": "OVERDO",
+      "clue": "Do more\n  than you can reasonably manage.",
+      "row": 1398
+    },
+    {
+      "answer": "CAPACITY",
+      "clue": "The\n  amount you can manage, not something guilt can stretch.",
+      "row": 1399
+    },
+    {
+      "answer": "RESPITE",
+      "clue": "Temporary\n  relief for someone who usually provides care.",
+      "row": 1400
+    },
+    {
+      "answer": "SUPPORTER",
+      "clue": "Someone\n  who assists you, no team scarf needed.",
+      "row": 1405
+    },
+    {
+      "answer": "WELLBEING",
+      "clue": "A\n  person's health and happiness, including the helper's.",
+      "row": 1407
+    },
+    {
+      "answer": "CARETEAM",
+      "clue": "Professionals\n  to contact when usual care arrangements break down.",
+      "row": 1410
+    },
+    {
+      "answer": "ASSISTANCE",
+      "clue": "Practical\n  help you don't have to earn.",
+      "row": 1411
+    },
+    {
+      "answer": "RELUCTANCE",
+      "clue": "Hesitation\n  to ask even when help is needed.",
+      "row": 1412
+    },
+    {
+      "answer": "SHAREDBOUNDARIES",
+      "clue": "Agreed\n  limits recognising the needs of both people.",
+      "row": 1413
+    },
+    {
+      "answer": "UNAVAILABLE",
+      "clue": "Unable\n  to help at a particular time, even if willing.",
+      "row": 1414
+    },
+    {
+      "answer": "ALONE",
+      "clue": "In your\n  own company, not necessarily lonely.",
+      "row": 1323
+    },
+    {
+      "answer": "ROLE",
+      "clue": "Parent\n  or performer: a part you play in life.",
+      "row": 1325
+    },
+    {
+      "answer": "HOBBY",
+      "clue": "A\n  pastime that needn't become a side hustle.",
+      "row": 1326
+    },
+    {
+      "answer": "JOY",
+      "clue": "A\n  feeling of delight that grief doesn't forbid.",
+      "row": 1327
+    },
+    {
+      "answer": "TOUCH",
+      "clue": "Keep in\n  ___, even when visits aren't possible.",
+      "row": 1328
+    },
+    {
+      "answer": "FUTURE",
+      "clue": "The part\n  of your story not yet written.",
+      "row": 1329
+    },
+    {
+      "answer": "TEARS",
+      "clue": "What\n  your eyes may shed in grief.",
+      "row": 1330
+    },
+    {
+      "answer": "MISS",
+      "clue": "Long for\n  someone who isn't there.",
+      "row": 1331
+    },
+    {
+      "answer": "FRIEND",
+      "clue": "A pal\n  who knows you beyond your diagnosis.",
+      "row": 1335
+    },
+    {
+      "answer": "NOSTALGIA",
+      "clue": "Fond\n  longing for yesterday, without a time machine.",
+      "row": 1343
+    },
+    {
+      "answer": "INTEREST",
+      "clue": "Something\n  that fascinates you; no bank involved.",
+      "row": 1344
+    },
+    {
+      "answer": "BELIEFS",
+      "clue": "Convictions\n  that help shape who you are.",
+      "row": 1345
+    },
+    {
+      "answer": "DISAPPOINTMENT",
+      "clue": "The\n  feeling when hopes or expectations aren't met.",
+      "row": 1349
+    },
+    {
+      "answer": "NOTES",
+      "clue": "Meeting\n  minutes' less formal cousins.",
+      "row": 1354
+    },
+    {
+      "answer": "ANGER",
+      "clue": "The\n  emotion behind fury, not evidence you're wrong.",
+      "row": 1355
+    },
+    {
+      "answer": "CALM",
+      "clue": "Collected,\n  not necessarily correct.",
+      "row": 1361
+    },
+    {
+      "answer": "SAFE",
+      "clue": "Free\n  from danger, not simply free from disagreement.",
+      "row": 1363
+    },
+    {
+      "answer": "EMBARRASS",
+      "clue": "Make\n  someone feel awkward, perhaps by correcting them publicly.",
+      "row": 1376
+    },
+    {
+      "answer": "ACCURATE",
+      "clue": "Factually\n  correct, even from someone with memory difficulties.",
+      "row": 1377
+    },
+    {
+      "answer": "ATTRACTION",
+      "clue": "Feeling\n  drawn to someone; magnets aren't involved.",
+      "row": 1380
+    },
+    {
+      "answer": "SORRY",
+      "clue": "An\n  apology that needn't precede every request.",
+      "row": 1388
+    },
+    {
+      "answer": "STRAIN",
+      "clue": "The\n  tension demanding care can put on a relationship.",
+      "row": 1393
+    },
+    {
+      "answer": "RUSH",
+      "clue": "No ___:\n  a favour that can wait.",
+      "row": 1395
+    },
+    {
+      "answer": "COMPANY",
+      "clue": "What you\n  can offer simply by being there.",
+      "row": 1401
+    },
+    {
+      "answer": "SERVICES",
+      "clue": "Organised\n  sources of assistance that may have waiting lists.",
+      "row": 1402
+    },
+    {
+      "answer": "REARRANGE",
+      "clue": "Move\n  appointments around like pieces of a jigsaw.",
+      "row": 1403
+    },
+    {
+      "answer": "AGREEMENT",
+      "clue": "A\n  decision made together, rather than imposed.",
+      "row": 1406
+    },
+    {
+      "answer": "PITCHIN",
+      "clue": "Lend a\n  hand, no baseball mitt required.",
+      "row": 1408
+    },
+    {
+      "answer": "RELIABLE",
+      "clue": "Able to\n  be counted on, no calculator required.",
+      "row": 1409
+    },
+    {
+      "answer": "MUSIC",
+      "clue": "You can\n  enjoy it without playing a single note.",
+      "row": 1333
+    },
+    {
+      "answer": "SKIP",
+      "clue": "Pass\n  over a difficult page; no jumping required.",
+      "row": 1334
+    },
+    {
+      "answer": "CANCEL",
+      "clue": "Call off\n  a plan, not a person.",
+      "row": 1390
+    },
+    {
+      "answer": "SICK",
+      "clue": "Ill:\n  caregivers aren't immune.",
+      "row": 1397
+    }
+  ]
+}

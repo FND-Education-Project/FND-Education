@@ -12,7 +12,8 @@
     "10": "Pacing, Activity, and Available Capacity",
     "11": "Recognizing Progress and Navigating Healthcare",
     "12": "Psychological Treatment Without Blame",
-    "13": "Daily Living, Accessibility, and Equipment"
+    "13": "Daily Living, Accessibility, and Equipment",
+    "14": "Relationships, Identity, and Grief"
   },
   "items": [
     {
@@ -1284,6 +1285,98 @@
         "Easy": "/assets/puzzles/crosswords/Module-13/fnd-education-module-13-review-m13-easy.pdf",
         "Normal": "/assets/puzzles/crosswords/Module-13/fnd-education-module-13-review-m13-normal.pdf",
         "Answer key": "/assets/puzzles/crosswords/Module-13/fnd-education-module-13-review-m13-answer-key.pdf"
+      },
+      "collection": "crosswords"
+    },
+    {
+      "id": "lesson-43",
+      "module": 14,
+      "lesson": 43,
+      "title": "Grief, Identity, Purpose, and Social Isolation",
+      "image": "/assets/puzzles/thumbnails/grief-identity-purpose-and-social-isolation-m14-43-normal.svg",
+      "course": "/course/m14/1/",
+      "downloads": {
+        "Easy": "/assets/puzzles/crosswords/Module-14-Lesson-43/grief-identity-purpose-and-social-isolation-m14-43-easy.pdf",
+        "Normal": "/assets/puzzles/crosswords/Module-14-Lesson-43/grief-identity-purpose-and-social-isolation-m14-43-normal.pdf",
+        "Answer key": "/assets/puzzles/crosswords/Module-14-Lesson-43/grief-identity-purpose-and-social-isolation-m14-43-answer-key.pdf"
+      },
+      "collection": "crosswords"
+    },
+    {
+      "id": "lesson-43",
+      "module": 14,
+      "lesson": 43,
+      "title": "Grief, Identity, Purpose, and Social Isolation",
+      "course": "/course/m14/1/",
+      "image": "/assets/puzzles/colouring/lesson-43-coloring-book.png",
+      "downloads": {
+        "Open printable PDF": "/assets/puzzles/colouring/lesson-43-coloring-book.pdf"
+      },
+      "collection": "colouring"
+    },
+    {
+      "id": "lesson-44",
+      "module": 14,
+      "lesson": 44,
+      "title": "Relationships, Intimacy, and Boundaries",
+      "image": "/assets/puzzles/thumbnails/relationships-intimacy-and-boundaries-m14-44-normal.svg",
+      "course": "/course/m14/2/",
+      "downloads": {
+        "Easy": "/assets/puzzles/crosswords/Module-14-Lesson-44/relationships-intimacy-and-boundaries-m14-44-easy.pdf",
+        "Normal": "/assets/puzzles/crosswords/Module-14-Lesson-44/relationships-intimacy-and-boundaries-m14-44-normal.pdf",
+        "Answer key": "/assets/puzzles/crosswords/Module-14-Lesson-44/relationships-intimacy-and-boundaries-m14-44-answer-key.pdf"
+      },
+      "collection": "crosswords"
+    },
+    {
+      "id": "lesson-44",
+      "module": 14,
+      "lesson": 44,
+      "title": "Relationships, Intimacy, and Boundaries",
+      "course": "/course/m14/2/",
+      "image": "/assets/puzzles/colouring/lesson-44-coloring-book.png",
+      "downloads": {
+        "Open printable PDF": "/assets/puzzles/colouring/lesson-44-coloring-book.pdf"
+      },
+      "collection": "colouring"
+    },
+    {
+      "id": "lesson-45",
+      "module": 14,
+      "lesson": 45,
+      "title": "Supporter Wellbeing and Shared Boundaries",
+      "image": "/assets/puzzles/thumbnails/supporter-wellbeing-and-shared-boundaries-m14-45-normal.svg",
+      "course": "/course/m14/3/",
+      "downloads": {
+        "Easy": "/assets/puzzles/crosswords/Module-14-Lesson-45/supporter-wellbeing-and-shared-boundaries-m14-45-easy.pdf",
+        "Normal": "/assets/puzzles/crosswords/Module-14-Lesson-45/supporter-wellbeing-and-shared-boundaries-m14-45-normal.pdf",
+        "Answer key": "/assets/puzzles/crosswords/Module-14-Lesson-45/supporter-wellbeing-and-shared-boundaries-m14-45-answer-key.pdf"
+      },
+      "collection": "crosswords"
+    },
+    {
+      "id": "lesson-45",
+      "module": 14,
+      "lesson": 45,
+      "title": "Supporter Wellbeing and Shared Boundaries",
+      "course": "/course/m14/3/",
+      "image": "/assets/puzzles/colouring/lesson-45-coloring-book.png",
+      "downloads": {
+        "Open printable PDF": "/assets/puzzles/colouring/lesson-45-coloring-book.pdf"
+      },
+      "collection": "colouring"
+    },
+    {
+      "id": "module-14-review",
+      "module": 14,
+      "lesson": null,
+      "title": "FND Education — Module 14 Review",
+      "image": "/assets/puzzles/thumbnails/fnd-education-module-14-review-m14-normal.svg",
+      "course": "/course/m14/",
+      "downloads": {
+        "Easy": "/assets/puzzles/crosswords/Module-14/fnd-education-module-14-review-m14-easy.pdf",
+        "Normal": "/assets/puzzles/crosswords/Module-14/fnd-education-module-14-review-m14-normal.pdf",
+        "Answer key": "/assets/puzzles/crosswords/Module-14/fnd-education-module-14-review-m14-answer-key.pdf"
       },
       "collection": "crosswords"
     }
