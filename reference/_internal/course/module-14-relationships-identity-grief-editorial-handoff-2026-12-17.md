@@ -1,7 +1,7 @@
 # Module 14 — Relationships, Identity, and Grief: editorial and human-authoring handoff
 
 **Prepared:** December 17, 2026  
-**Status (December 24, 2026):** All nine audience sections across Lessons 43–45, including Person Thought–Heart–Activity reflections, final Supporter prose, approved lived-experience and research additions and all three audience-specific module conclusions, are project-lead-approved for editorial preservation. Original-source/evidence, clinical and safeguarding review, assets, accessibility and final publication audit remain pending; no merge authorization. The dated decisions in Section 7 supersede the earlier planning proposals and historical status statements. See the [course-wide prose and editorial principles update](course-wide-prose-and-editorial-principles-2026-12-24.md) for the transferable refinements.
+**Status (December 29, 2026):** All nine audience sections across Lessons 43–45, including Person Thought–Heart–Activity reflections, final Supporter prose, approved lived-experience and research additions and all three audience-specific module conclusions, are project-lead-approved for editorial preservation. All three colour illustrations and their PNG/PDF colouring pages are now project-lead-approved and committed. The module is ready to begin Audit 1; lesson placement, captions, puzzle integration, original-source/evidence, clinical and safeguarding review, accessibility and final publication checks remain pending; no merge authorization. The dated decisions in Section 7 supersede the earlier planning proposals and historical status statements. See the [course-wide prose and editorial principles update](course-wide-prose-and-editorial-principles-2026-12-24.md) for the transferable refinements.
 
 ## 1. Scope, sequencing and sources of authority
 
@@ -249,3 +249,16 @@ The project lead approved the final Supporter text, the requested Person and Sup
 - Keep the approved original prose intact, including the longer Person sections where warranted by emotional support, story continuity and the reader's needs. Lesson 44 Supporter is slightly above the usual 1,500-word preference after the approved evidence addition; no arbitrary cut is authorized.
 
 **Remaining:** illustrations and other assets, original-source and quotation audit, safety/clinical and safeguarding review, navigation/legacy module-label reconciliation, current course and syllabus/progress consistency, accessibility testing and final-head CI. These remain separate from the editorial approval; independent clinical and full assistive-technology acceptance are not established. Module 13 PR #215 and any other intervening PR changes must be reconciled before publication.
+
+
+### 7.17 Illustration approval and Audit 1 handoff — December 29, 2026
+
+The project lead approved all three full-colour illustrations and their respective black-and-white colouring pages and authorized their commits to PR #217. The final Lesson 45 colouring page and matching single-page PDF are included with this handoff. The artwork is finalized for editorial preservation; do not regenerate without a specific finding or lead request.
+
+| Lesson | Approved illustration scene | Colour image | Colouring page |
+| --- | --- | --- | --- |
+| 43 | Jules at her drum kit, remembering her bandmates | `assets/images/lesson-43-illustration.png` | `assets/puzzles/colouring/lesson-43-coloring-book.png` and `.pdf` |
+| 44 | Jenna's reflected self-doubt and Eliot fastening the back of her blouse | `assets/images/lesson-44-illustration.png` | `assets/puzzles/colouring/lesson-44-coloring-book.png` and `.pdf` |
+| 45 | Owen and Natalie laughing together over a quiz show | `assets/images/lesson-45-illustration.png` | `assets/puzzles/colouring/lesson-45-coloring-book.png` and `.pdf` |
+
+**Audit 1 entry status:** Ready to start the editorial audit, not approved for publication. The new colour artwork is present but not yet embedded in the lessons (existing SVGs remain); confirm placement, accessible alt text and captions with the project lead. The crossword files for Lessons 43–45 were not found in the branch's crossword directory, and matching puzzle catalogue entries were not found. Complete or verify crossword uploads, colouring-page catalogue/download integration, and all associated thumbnails/links as appropriate during asset preparation for Audit 1. Confirm required assets and lesson rendering, then record the normal editorial and evidence audit findings, source/quotation checks, reconciliation with intervening PRs, navigation, progress/curriculum integrity, accessibility and final-head CI. No audit, independent clinical review, full assistive-technology acceptance or merge authorization is claimed by this asset approval. The PR remains draft pending the audit process.
