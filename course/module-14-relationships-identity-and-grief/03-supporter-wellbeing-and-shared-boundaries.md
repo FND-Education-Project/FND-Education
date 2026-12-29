@@ -4,7 +4,7 @@
 
 # Supporter Wellbeing and Shared Boundaries
 
-> **Working draft:** All three audience sections are human authored and project-lead-approved, including the Person reflections. Evidence review, independent clinical review, safeguarding review, and full assistive-technology acceptance pending.
+> **Working draft:** All three audience sections are human authored and project-lead-approved, including the Person reflections. Evidence and citation audit completed; independent clinical, safeguarding and lived-experience review and full assistive-technology acceptance pending.
 
 FND affects a network of people, but the person with FND and the supporter do not have the same illness or the same responsibilities.
 
@@ -84,7 +84,7 @@ Each time something like this happened, Owen was reminded of how much Natalie's 
 
 You may find yourself wondering whether the person supporting you feels trapped by their responsibilities. Perhaps you've thought about finding somewhere else to live, even though you aren't sure how you would manage on your own, or wondered whether someone you love would be better off without you altogether.
 
-These can be particularly painful thoughts. If you begin feeling that others would be better off if you were no longer here, please reach out to someone you trust or a healthcare professional. If you feel unable to keep yourself safe, seek urgent local help.
+These can be particularly painful thoughts. If you begin feeling that others would be better off if you were no longer here, please reach out to someone you trust or a healthcare professional. If you feel unable to keep yourself safe, please seek urgent help from local emergency or crisis services. (*citations* [7](#citation-7))
 
 *You need not work through all these feelings today. It's okay to put this lesson aside for a while.*
 
@@ -142,7 +142,7 @@ Sometimes the assistance we need may be more than the people around us can reaso
 
 Owen began to recognise that they needed arrangements that would allow Natalie to be ill, attend to her own needs or occasionally be unavailable.
 
-They decided to contact his care team to discuss what other assistance might be available, including what they could do when Natalie was unable to help.
+They decided to contact his care team to discuss what other assistance might be available, including what they could do when Natalie was unable to help. (*citations* [8](#citation-8), [9](#citation-9))
 
 They didn't know what resources would be available to them. However, they now had a clearer idea of the problem they needed help resolving.
 
@@ -174,7 +174,9 @@ You need not earn the assistance you require by finding ways to make yourself us
 
 If you are a parent, needing more assistance yourself may change some of the things you are able to do with your children. One father with functional seizures described how those changes affected how he saw himself:
 
-> “I don't feel like the husband and father I use to be.” (*citation* [4](#citation-4))
+> “I don't feel like the husband and father I use to be.”
+
+*Figure 1* (*citations* [4](#citation-4))
 
 ### Still my sister
 
@@ -330,7 +332,9 @@ However, there may also be times when your frustration is telling you something 
 
 Matthew, a partner and caregiver, described the guilt that can accompany wanting some time to yourself:
 
-> “Wanting rest is not the same as wanting out.” (*citation* [5](#citation-5))
+> “Wanting rest is not the same as wanting out.”
+
+*Figure 2* (*citations* [5](#citation-5))
 
 ### Who looks after you?
 
@@ -346,7 +350,7 @@ While that's certainly nice to hear, it may also make it a little more difficult
 
 In a 2023 study involving 29 people with functional seizures and their caregivers, researchers found that 59% of the caregivers reported symptoms of anxiety, depression or both on screening questionnaires.
 
-Although this was a small study, it gives us another reason to take seriously the difficulties we may be experiencing ourselves. (*citation* [1](#citation-1))
+Although this was a small study, it gives us another reason to take seriously the difficulties we may be experiencing ourselves. (*citations* [1](#citation-1))
 
 You need not wait until you're unable to continue providing care before considering whether some additional assistance might be helpful.
 
@@ -374,7 +378,7 @@ Younger children may need relatively simple explanations of what is happening to
 
 It's quite reasonable for children to help around the house. However, they should not become responsible for managing a parent's symptoms or providing care that requires an adult.
 
-They also need opportunities to enjoy their friendships, attend school and pursue their own interests without feeling guilty about leaving their parent at home. (*citation* [6](#citation-6))
+They also need opportunities to enjoy their friendships, attend school and pursue their own interests without feeling guilty about leaving their parent at home. (*citations* [6](#citation-6))
 
 Where a parent needs assistance caring for younger children or circumstances leave an older child assuming considerable caregiving responsibilities, it may be worth discussing the family's needs with the care team or a social worker.
 
@@ -486,7 +490,7 @@ It can also be difficult to appreciate the demands of an arrangement that appear
 
 In 2023, Tsamakis and colleagues studied 29 people with functional seizures and their caregivers. They found that 59% of the caregivers reported symptoms of depression, anxiety or both on the screening measures used. Higher caregiver burden was also associated with these difficulties.
 
-Although this was a small study and screening results do not establish psychiatric diagnoses, the authors identified several factors that could potentially be addressed in supporting caregivers. (*citation* [1](#citation-1))
+Although this was a small study and screening results do not establish psychiatric diagnoses, the authors identified several factors that could potentially be addressed in supporting caregivers. (*citations* [1](#citation-1))
 
 Understanding the nature of the responsibilities involved may help identify which aspects of a person's caregiving arrangement are contributing most to their difficulties.
 
@@ -506,7 +510,7 @@ A person who is reluctant to request help may appear to require less assistance 
 
 For the social worker, exploring what happens when assistance isn't available can be as informative as documenting the assistance currently being provided.
 
-This does not require someone to demonstrate that they can manage without help. A careful account of their experiences, informed where appropriate by occupational therapy and other clinical assessments, may provide a much clearer understanding of their needs.
+This does not require someone to demonstrate that they can manage without help. A careful account of their experiences, informed where appropriate by occupational therapy and other clinical assessments, may provide a much clearer understanding of their needs. (*citations* [9](#citation-9))
 
 ### When an arrangement begins to change
 
@@ -516,7 +520,7 @@ Maeve's symptoms haven't necessarily become more severe. Simon's availability is
 
 A scheduled morning care visit might address some of Maeve's personal care needs. However, it would not necessarily address difficulties that arise unexpectedly later in the day.
 
-The social worker may need to explore which activities can reasonably be arranged around scheduled assistance, which requests can safely wait, and which situations require more timely access to help. This may involve consultation with Maeve's care team about her functional abilities, seizure safety arrangements and communication needs.
+The social worker may need to explore which activities can reasonably be arranged around scheduled assistance, which requests can safely wait, and which situations require more timely access to help. This may involve consultation with Maeve's care team about her functional abilities, seizure safety arrangements and communication needs. (*citations* [8](#citation-8), [9](#citation-9))
 
 The answers could substantially influence which services are appropriate.
 
@@ -530,7 +534,7 @@ Their study included 1,057 people diagnosed with functional seizures and 239 of 
 
 The researchers found that the combined annual economic costs for partners of people with functional seizures were, on average, €15,121 higher than those for the matched comparison group. These costs included healthcare expenses, reduced employment income and government benefit payments.
 
-This reflects the wider economic consequences of the illness rather than expenses paid directly by individual families. (*citation* [2](#citation-2))
+This reflects the wider economic consequences of the illness rather than expenses paid directly by individual families. (*citations* [2](#citation-2))
 
 While those figures cannot be readily transferred to other countries or individual households, the research brings attention to consequences that extend beyond the person receiving care.
 
@@ -546,7 +550,7 @@ Maeve may worry that Simon feels trapped. Simon may be reluctant to acknowledge 
 
 Understanding these concerns could help the social worker identify additional psychological, practical or social support that might be appropriate for either person.
 
-In a 2026 qualitative study conducted in Ontario, Canada, Leochico and colleagues explored the experiences of 11 people with FND and two care partners. Participants recommended better professional education, more integrated services, sustainable funding and greater involvement of people with lived experience in developing those services. (*citation* [3](#citation-3))
+In a 2026 qualitative study conducted in Ontario, Canada, Leochico and colleagues explored the experiences of 11 people with FND and two care partners. Participants recommended better professional education, more integrated services, sustainable funding and greater involvement of people with lived experience in developing those services. (*citations* [3](#citation-3))
 
 Their recommendations also highlight difficulties that cannot be resolved solely through better communication within a family.
 
@@ -594,14 +598,17 @@ In our next module, we'll explore how healthcare teams can facilitate meaningful
 
 ## Research and Sources
 
-| Citation | Full citation |
-|---|---|
-| <a id="citation-1"></a>**[1]** | Tsamakis K, Teagarden DL, Villarreal HK, et al. Depression and anxiety in caregivers of patients with functional seizures. *Epileptic Disorders*. 2023;25(2):200–208. [FND-CIT-0087](../../research/citation-index.md#fnd-cit-0087). [https://doi.org/10.1002/epd2.20014](https://doi.org/10.1002/epd2.20014) |
-| <a id="citation-2"></a>**[2]** | Jennum P, Ibsen R, Kjellberg J. Welfare consequences for people diagnosed with nonepileptic seizures: A matched nationwide study in Denmark. *Epilepsy & Behavior*. 2019;98:59–65. [FND-CIT-0372](../../research/citation-index.md#fnd-cit-0372). [https://doi.org/10.1016/j.yebeh.2019.06.024](https://doi.org/10.1016/j.yebeh.2019.06.024) |
-| <a id="citation-3"></a>**[3]** | Leochico CFG, Kashif D, Bhatt H, et al. Challenges and care recommendations of persons with functional neurological disorder and care partners: a qualitative study. *Canadian Journal of Neurological Sciences*. Published online July 23, 2026:1–12. [FND-CIT-0082](../../research/citation-index.md#fnd-cit-0082). [https://doi.org/10.1017/cjn.2026.10629](https://doi.org/10.1017/cjn.2026.10629) |
-| <a id="citation-4"></a>**[4]** | Rawlings GH, Brown I, Stone B, Reuber M. Written accounts of living with psychogenic nonepileptic seizures: A thematic analysis. *Seizure*. 2017;50:83–91. [FND-CIT-0374](../../research/citation-index.md#fnd-cit-0374). [https://doi.org/10.1016/j.seizure.2017.06.006](https://doi.org/10.1016/j.seizure.2017.06.006) |
-| <a id="citation-5"></a>**[5]** | Matthew. I didn't have FND — but it rewired my whole life. *FND Connect*. July 27, 2026. [FND-CIT-0375](../../research/citation-index.md#fnd-cit-0375). [https://fndconnect.org.uk/stories/i-didn-t-have-fnd-but-it-rewired-my-whole-life/](https://fndconnect.org.uk/stories/i-didn-t-have-fnd-but-it-rewired-my-whole-life/). Lived experience only; not clinical or first-aid guidance. |
-| <a id="citation-6"></a>**[6]** | NHS. Being a young carer: your rights. UK guidance. [FND-CIT-0376](../../research/citation-index.md#fnd-cit-0376). [https://www.nhs.uk/social-care-and-support/support-and-benefits-for-carers/being-a-young-carer-your-rights/](https://www.nhs.uk/social-care-and-support/support-and-benefits-for-carers/being-a-young-carer-your-rights/). Jurisdiction-specific rights are not generalized. |
+| Citation | Figure | Full citation |
+|---|---|---|
+| <a id="citation-1"></a>**[1]** | — | Tsamakis K, Teagarden DL, Villarreal HK, et al. Depression and anxiety in caregivers of patients with functional seizures. *Epileptic Disorders*. 2023;25(2):200–208. [FND-CIT-0087](../../research/citation-index.md#fnd-cit-0087). [https://doi.org/10.1002/epd2.20014](https://doi.org/10.1002/epd2.20014). Small patient-caregiver sample; screening symptoms, not diagnoses or population prevalence. |
+| <a id="citation-2"></a>**[2]** | — | Jennum P, Ibsen R, Kjellberg J. Welfare consequences for people diagnosed with nonepileptic seizures: A matched nationwide study in Denmark. *Epilepsy & Behavior*. 2019;98:59–65. [FND-CIT-0387](../../research/citation-index.md#fnd-cit-0387). [https://doi.org/10.1016/j.yebeh.2019.06.024](https://doi.org/10.1016/j.yebeh.2019.06.024). Combined direct/indirect annual economic costs, including transfers; not household spending or a transferable estimate. |
+| <a id="citation-3"></a>**[3]** | — | Leochico CFG, Kashif D, Bhatt H, et al. Challenges and care recommendations of persons with functional neurological disorder and care partners: a qualitative study. *Canadian Journal of Neurological Sciences*. Published online July 23, 2026:1–12. [FND-CIT-0082](../../research/citation-index.md#fnd-cit-0082). [https://doi.org/10.1017/cjn.2026.10629](https://doi.org/10.1017/cjn.2026.10629). Qualitative Ontario care recommendations, not effectiveness data. |
+| <a id="citation-4"></a>**[4]** | Figure 1 | Rawlings GH, Brown I, Stone B, Reuber M. Written accounts of living with psychogenic nonepileptic seizures: A thematic analysis. *Seizure*. 2017;50:83–91. [FND-CIT-0374](../../research/citation-index.md#fnd-cit-0374). [https://doi.org/10.1016/j.seizure.2017.06.006](https://doi.org/10.1016/j.seizure.2017.06.006). Written account, Table 3 Q7; individual lived experience, not prevalence. |
+| <a id="citation-5"></a>**[5]** | Figure 2 | Matthew. I didn't have FND — but it rewired my whole life. *FND Connect*. July 27, 2026. [FND-CIT-0375](../../research/citation-index.md#fnd-cit-0375). [https://fndconnect.org.uk/stories/i-didn-t-have-fnd-but-it-rewired-my-whole-life/](https://fndconnect.org.uk/stories/i-didn-t-have-fnd-but-it-rewired-my-whole-life/). Lived experience only; not clinical or first-aid guidance. Accessed December 29, 2026. |
+| <a id="citation-6"></a>**[6]** | — | NHS. Being a young carer: your rights. UK guidance. [FND-CIT-0376](../../research/citation-index.md#fnd-cit-0376). [https://www.nhs.uk/social-care-and-support/support-and-benefits-for-carers/being-a-young-carer-your-rights/](https://www.nhs.uk/social-care-and-support/support-and-benefits-for-carers/being-a-young-carer-your-rights/). Jurisdiction-specific rights are not generalized. Accessed December 29, 2026. |
+| <a id="citation-7"></a>**[7]** | — | Public Health Agency of Canada. [Preventing suicide: When and how to help](https://www.canada.ca/en/public-health/services/suicide-prevention/warning-signs.html). [FND-CIT-0391](../../research/citation-index.md#fnd-cit-0391). Accessed December 29, 2026. Feeling like a burden can be a warning sign; seek support and urgent help when unsafe. General guidance; local emergency and crisis services differ by jurisdiction. |
+| <a id="citation-8"></a>**[8]** | — | Tolchin B, Goldstein LH, Reuber M, Stone J, Perez DL, LaFrance WC Jr, et al. Management of functional seizures practice guideline executive summary: Report of the AAN Guidelines Subcommittee. *Neurology*. 2026;106(1):e214466. [DOI](https://doi.org/10.1212/WNL.0000000000214466). [FND-CIT-0010](../../research/citation-index.md#fnd-cit-0010). Shared decision-making, coexisting conditions, seizure safety education and participation; not an individual emergency protocol. |
+| <a id="citation-9"></a>**[9]** | — | Nicholson C, Edwards MJ, Carson AJ, et al. Occupational therapy consensus recommendations for functional neurological disorder. *Journal of Neurology, Neurosurgery & Psychiatry*. 2020;91(10):1037–1045. [DOI](https://doi.org/10.1136/jnnp-2019-322281). [FND-CIT-0011](../../research/citation-index.md#fnd-cit-0011). Person-chosen functional goals and individualized assessment; consensus, not comparative efficacy evidence. |
 
 This page still needs review by people with FND, unpaid supporters, carer organisations, social workers and safeguarding specialists.
 

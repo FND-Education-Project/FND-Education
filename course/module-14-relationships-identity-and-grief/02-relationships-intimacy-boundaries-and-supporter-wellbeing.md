@@ -4,7 +4,7 @@
 
 # Relationships, Intimacy, and Boundaries
 
-> **Working draft:** All three audience sections are human authored and project-lead-approved, including the Person reflections. Evidence review, independent clinical review, safeguarding review, and full assistive-technology acceptance pending.
+> **Working draft:** All three audience sections are human authored and project-lead-approved, including the Person reflections. Evidence and citation audit completed; independent clinical, safeguarding and lived-experience review and full assistive-technology acceptance pending.
 
 Illness can change who does what, how people communicate and what closeness feels possible. Love does not remove the need for consent or boundaries.
 
@@ -34,7 +34,7 @@ Jenna tried to recall the two holidays separately, but eventually gave up and le
 
 There had been many little experiences like that since developing FND. Being corrected in front of other people was sometimes embarrassing, and Jenna had found herself participating less in conversations.
 
-Something else had begun happening, too. Until Elliot corrected her, she had no reason to believe that her memory was incorrect. Experiences like these were gradually making her question other memories, including those she might actually have remembered correctly.
+Something else had begun happening, too. Until Elliot corrected her, she had no reason to believe that her memory was incorrect. Experiences like these were gradually making her question other memories, including those she might actually have remembered correctly. (*citations* [8](#citation-8), [9](#citation-9), [10](#citation-10))
 
 ### That's not what the doctor said
 
@@ -92,7 +92,7 @@ What had started as a discussion about spending an afternoon alone had become so
 
 ### When our reactions become part of the problem
 
-Think back to what we learned about emotional regulation. As Jenna's symptoms increased, she was finding it more difficult to regulate the strength of her emotional responses at the same time as she was losing her ability to communicate.
+Think back to what we learned about [emotional regulation](../module-07-prediction-interoception-and-agency/05-emotional-regulation-and-involuntary-symptoms.md). As Jenna's symptoms increased, she was finding it more difficult to regulate the strength of her emotional responses at the same time as she was losing her ability to communicate. (*citations* [3](#citation-3), [7](#citation-7))
 
 To someone watching Jenna, she might have appeared unusually anxious, unreasonable or angry. But the concern she was trying to express hadn't changed.
 
@@ -112,7 +112,7 @@ She told Elliot something that she had been unable to tell him earlier.
 
 This time, she wasn't trying to establish which of them was right about the appointment. She was explaining what their disagreement had done to her.
 
-Having difficulties with your memory doesn't mean that everyone else's memory is more reliable than yours. Other people can forget things, mix up experiences and misunderstand conversations, too.
+Having difficulties with your memory doesn't mean that everyone else's memory is more reliable than yours. Other people can forget things, mix up experiences and misunderstand conversations, too. (*citations* [8](#citation-8), [9](#citation-9), [10](#citation-10))
 
 They agreed to contact the doctor's office to clarify the recommendations before changing Jenna's care arrangements.
 
@@ -138,13 +138,15 @@ She wanted to feel attractive to him. She hadn't been feeling particularly attra
 
 One participant in a 2025 study described how her relationship with her husband had changed after he became her caregiver:
 
-> “we now see each other in a completely different light.” (*citation* [6](#citation-6))
+> “we now see each other in a completely different light.”
+
+*Figure 1* (*citations* [6](#citation-6))
 
 > **Intimacy:** Emotional or physical closeness between people. It can include affection, sharing private thoughts and feelings, and other expressions of closeness.
 
 Changes in sensation, pain, fatigue, movement difficulties and other symptoms can affect physical intimacy. You may find yourself wanting the same closeness you've always enjoyed but experience difficulties participating in it.
 
-These changes can also affect sexual intimacy within a relationship.
+These changes can also affect sexual intimacy within a relationship. (*citations* [14](#citation-14))
 
 Feeling differently about your body can affect how you feel about yourself, particularly when added to everything else you've been experiencing since developing FND.
 
@@ -180,7 +182,7 @@ Having previously agreed to something doesn't mean you've agreed to it on every 
 
 Your difficulty speaking or moving does not mean you've given consent. Nor should you have to provide an explanation of your symptoms every time you wish to decline something.
 
-Depending on someone for assistance doesn't mean you owe them affection or physical intimacy in return.
+Depending on someone for assistance doesn't mean you owe them affection or physical intimacy in return. (*citations* [11](#citation-11))
 
 ![A calm conversation moves through four prompts: need, boundary, choice and a time to revisit.](../../assets/illustrations/module-18-page-2-relationships.svg)
 
@@ -192,13 +194,13 @@ Having difficulties with your memory can make some relationships particularly co
 
 > **Gaslighting:** A form of manipulation in which someone undermines another person's confidence in their own memory, perceptions or judgement.
 
-Two people remembering something differently isn't necessarily gaslighting. However, if you already have difficulty trusting your own memory, you may be particularly vulnerable to someone taking advantage of that uncertainty.
+Two people remembering something differently isn't necessarily gaslighting. However, if you already have difficulty trusting your own memory, you may be particularly vulnerable to someone taking advantage of that uncertainty. (*citations* [12](#citation-12))
 
 You may need help from someone outside the relationship if you continually find yourself questioning your own experiences, feel unable to express your wishes or are afraid of what might happen if you disagree.
 
 Not every difficulty can be resolved by having another conversation with the same person. Sometimes speaking privately with a trusted person, counsellor or doctor may help you understand what you've been experiencing.
 
-If you are being threatened, pressured or mistreated, you need not confront the person or persuade them to understand your concerns before seeking independent help.
+If you are being threatened, pressured or mistreated, you need not confront the person or persuade them to understand your concerns before seeking independent help. If you are in immediate danger, seek urgent help from local emergency services. (*citations* [12](#citation-12), [13](#citation-13))
 
 These are difficult subjects. Please give yourself the time and space you need after reading this lesson.
 
@@ -334,7 +336,7 @@ One evening, Jenna told Elliot how much she missed feeling like his wife rather 
 
 It hadn't occurred to Elliot that some of the assistance he provided, although very much needed, could also affect how Jenna felt about herself within their relationship.
 
-In a study of people with functional seizures, researchers found that difficulties with family roles were linked with a poorer quality of life, even after taking into account how long they had been ill, how often they experienced seizures and their symptoms of depression. (*citation* [1](#citation-1)) That doesn't tell us which difficulties came first, but it gives us another reason to talk about how roles have changed, rather than focusing entirely on the symptoms.
+In a study of people with functional seizures, researchers found that difficulties with family roles were linked with a poorer quality of life, even after taking into account how long they had been ill, how often they experienced seizures and their symptoms of depression. (*citations* [1](#citation-1)) That doesn't tell us which difficulties came first, but it gives us another reason to talk about how roles have changed, rather than focusing entirely on the symptoms.
 
 Understanding each other's feelings helped them see some of their experiences differently. It didn't necessarily resolve the physical difficulties Jenna was experiencing.
 
@@ -362,7 +364,7 @@ Seeking professional help need not mean that either of you has failed. A doctor 
 
 Where both people feel safe and willing to participate, relationship counselling may also be helpful.
 
-However, where there is intimidation, manipulation or abuse, joint counselling may not be appropriate or safe. Confidential, independent support may be necessary instead.
+However, where there is intimidation, manipulation or abuse, joint counselling may not be appropriate or safe. Confidential, independent support may be necessary instead. (*citations* [5](#citation-5), [12](#citation-12), [13](#citation-13))
 
 ### Rebuilding trust
 
@@ -414,9 +416,9 @@ There are good reasons for exploring the effects of FND on close relationships.
 
 In 2011, LaFrance and colleagues examined family functioning and health-related quality of life in 45 people with functional seizures and 32 people with epilepsy.
 
-Among participants with functional seizures, difficulties concerning family roles were associated with poorer quality of life, even after accounting for illness duration, seizure frequency and depression. (*citation* [1](#citation-1))
+Among participants with functional seizures, difficulties concerning family roles were associated with poorer quality of life, even after accounting for illness duration, seizure frequency and depression. (*citations* [1](#citation-1))
 
-Similarly, Green and colleagues' 2017 study found associations between aspects of attachment, relationship quality and psychological distress among 23 people with functional seizures. Interestingly, the researchers did not find significant correlations between the measured relationship variables and health-related quality of life in that group. (*citation* [2](#citation-2))
+Similarly, Green and colleagues' 2017 study found associations between aspects of attachment, relationship quality and psychological distress among 23 people with functional seizures. Interestingly, the researchers did not find significant correlations between the measured relationship variables and health-related quality of life in that group. (*citations* [2](#citation-2))
 
 Neither study establishes whether relationship difficulties preceded or resulted from illness, nor whether a particular relationship intervention would improve FND. They do, however, provide reasons to consider relationships as part of the person's broader wellbeing rather than concerning ourselves exclusively with their neurological symptoms.
 
@@ -428,7 +430,7 @@ Relationship therapists are accustomed to observing how people interact during a
 
 However, some of these observations may be particularly difficult to interpret when one person has FND.
 
-The variability of functional speech difficulties, including changes between spontaneous and more demanding communication, is recognised in the 2021 speech and language therapy consensus recommendations published by Baker and colleagues. (*citation* [3](#citation-3))
+The variability of functional speech difficulties, including changes between spontaneous and more demanding communication, is recognised in the 2021 speech and language therapy consensus recommendations published by Baker and colleagues. (*citations* [3](#citation-3))
 
 Daniel's ability to engage comfortably during the earlier conversation does not establish that he remains equally capable of communicating throughout the appointment.
 
@@ -444,7 +446,7 @@ In a 2024 qualitative study, Staton and colleagues interviewed 15 people with FN
 
 Participants described questioning their own experiences, withholding information for fear of being judged, and sometimes feeling responsible for educating the professionals treating them.
 
-The researchers recommended greater practitioner training, including training developed and delivered with people who have lived experience of FND. They also identified the potential for positive therapeutic relationships to help address some of these difficulties. (*citation* [4](#citation-4))
+The researchers recommended greater practitioner training, including training developed and delivered with people who have lived experience of FND. They also identified the potential for positive therapeutic relationships to help address some of these difficulties. (*citations* [4](#citation-4))
 
 Although the study did not specifically examine relationship therapy, its findings have particular relevance to an appointment involving both the person with FND and their partner.
 
@@ -482,9 +484,9 @@ Having repeatedly postponed important discussions, she may quite reasonably wond
 
 For this couple, part of the therapeutic work might involve finding a mutually acceptable way of postponing and subsequently resuming discussions. The arrangement needs to accommodate Daniel's variable abilities while providing Rachel with some confidence that the matter hasn't simply been abandoned.
 
-Other concerns may need a different approach. Changes in physical intimacy, for example, may involve pain, altered sensation, fatigue, medication effects or fears about symptoms, as well as changes in the relationship itself. Exploring these matters sensitively and privately, when appropriate, may identify reasons for involving another healthcare professional.
+Other concerns may need a different approach. Changes in physical intimacy, for example, may involve pain, altered sensation, fatigue, medication effects or fears about symptoms, as well as changes in the relationship itself. Exploring these matters sensitively and privately, when appropriate, may identify reasons for involving another healthcare professional. (*citations* [14](#citation-14))
 
-Of course, the presence of FND should not lead a therapist to explain every disagreement or relationship difficulty in terms of neurological symptoms. Nor should adaptations to joint therapy take the place of private assessment where there are concerns about coercion, abuse or safety. Joint therapy may be inappropriate under those circumstances. (*citation* [5](#citation-5))
+Of course, the presence of FND should not lead a therapist to explain every disagreement or relationship difficulty in terms of neurological symptoms. Nor should adaptations to joint therapy take the place of private assessment where there are concerns about coercion, abuse or safety. Joint therapy may be inappropriate under those circumstances. (*citations* [5](#citation-5))
 
 ### An opportunity to be heard
 
@@ -518,14 +520,22 @@ For Daniel, therapy may provide something he has gradually lost in other areas o
 
 ## Research and Sources
 
-| Citation | Full citation |
-|---|---|
-| <a id="citation-1"></a>**[1]** | LaFrance WC Jr, Alosco ML, Davis JD, et al. Impact of family functioning on quality of life in patients with psychogenic nonepileptic seizures versus epilepsy. *Epilepsia*. 2011;52(2):292–300. [FND-CIT-0368](../../research/citation-index.md#fnd-cit-0368). [https://doi.org/10.1111/j.1528-1167.2010.02765.x](https://doi.org/10.1111/j.1528-1167.2010.02765.x) |
-| <a id="citation-2"></a>**[2]** | Green B, Norman P, Reuber M. Attachment style, relationship quality, and psychological distress in patients with psychogenic non-epileptic seizures versus epilepsy. *Epilepsy & Behavior*. 2017;66:120–126. [FND-CIT-0369](../../research/citation-index.md#fnd-cit-0369). [https://doi.org/10.1016/j.yebeh.2016.10.015](https://doi.org/10.1016/j.yebeh.2016.10.015) |
-| <a id="citation-3"></a>**[3]** | Baker J, Barnett C, Cavalli L, et al. Management of functional communication, swallowing, cough and related disorders: consensus recommendations for speech and language therapy. *Journal of Neurology, Neurosurgery & Psychiatry*. 2021;92(10):1112–1125. [FND-CIT-0025](../../research/citation-index.md#fnd-cit-0025). [https://doi.org/10.1136/jnnp-2021-326767](https://doi.org/10.1136/jnnp-2021-326767) |
-| <a id="citation-4"></a>**[4]** | Staton A, Dawson D, Merdian H, Tickle A, Walker T. Functional neurological disorder: A qualitative study exploring individuals' experiences of psychological services. *Psychology and Psychotherapy: Theory, Research and Practice*. 2024;97(1):138–156. [FND-CIT-0370](../../research/citation-index.md#fnd-cit-0370). [https://doi.org/10.1111/papt.12504](https://doi.org/10.1111/papt.12504) |
-| <a id="citation-5"></a>**[5]** | Keilholtz BM, Spencer CM. Couples therapy and intimate partner violence: Considerations, assessment, and treatment modalities. *Practice Innovations*. 2022;7(2):124–137. [FND-CIT-0371](../../research/citation-index.md#fnd-cit-0371). [https://doi.org/10.1037/pri0000176](https://doi.org/10.1037/pri0000176) |
-| <a id="citation-6"></a>**[6]** | Gatherer C, Garip G. “Look for Glimmers Instead of Triggers”: An Exploration Into the Lived Experiences of Functional Neurological Disorder Using Interpretative Phenomenological Analysis. *Psychological Reports*. Published online June 15, 2025. [FND-CIT-0086](../../research/citation-index.md#fnd-cit-0086). [https://doi.org/10.1177/00332941251351234](https://doi.org/10.1177/00332941251351234) |
+| Citation | Figure | Full citation |
+|---|---|---|
+| <a id="citation-1"></a>**[1]** | — | LaFrance WC Jr, Alosco ML, Davis JD, et al. Impact of family functioning on quality of life in patients with psychogenic nonepileptic seizures versus epilepsy. *Epilepsia*. 2011;52(2):292–300. [FND-CIT-0383](../../research/citation-index.md#fnd-cit-0383). [https://doi.org/10.1111/j.1528-1167.2010.02765.x](https://doi.org/10.1111/j.1528-1167.2010.02765.x). Observational family-role association with quality of life, not causation or therapy efficacy. |
+| <a id="citation-2"></a>**[2]** | — | Green B, Norman P, Reuber M. Attachment style, relationship quality, and psychological distress in patients with psychogenic non-epileptic seizures versus epilepsy. *Epilepsy & Behavior*. 2017;66:120–126. [FND-CIT-0384](../../research/citation-index.md#fnd-cit-0384). [https://doi.org/10.1016/j.yebeh.2016.10.015](https://doi.org/10.1016/j.yebeh.2016.10.015). Small comparative study of relationship variables and distress; no significant HRQoL correlation in FS. |
+| <a id="citation-3"></a>**[3]** | — | Baker J, Barnett C, Cavalli L, et al. Management of functional communication, swallowing, cough and related disorders: consensus recommendations for speech and language therapy. *Journal of Neurology, Neurosurgery & Psychiatry*. 2021;92(10):1112–1125. [FND-CIT-0025](../../research/citation-index.md#fnd-cit-0025). [https://doi.org/10.1136/jnnp-2021-326767](https://doi.org/10.1136/jnnp-2021-326767). Professional consensus on variable functional communication and access. |
+| <a id="citation-4"></a>**[4]** | — | Staton A, Dawson D, Merdian H, Tickle A, Walker T. Functional neurological disorder: A qualitative study exploring individuals' experiences of psychological services. *Psychology and Psychotherapy: Theory, Research and Practice*. 2024;97(1):138–156. [FND-CIT-0385](../../research/citation-index.md#fnd-cit-0385). [https://doi.org/10.1111/papt.12504](https://doi.org/10.1111/papt.12504). Qualitative accounts of self-doubt, disclosure and therapeutic trust; no relationship-treatment trial. |
+| <a id="citation-5"></a>**[5]** | — | Keilholtz BM, Spencer CM. Couples therapy and intimate partner violence: Considerations, assessment, and treatment modalities. *Practice Innovations*. 2022;7(2):124–137. [FND-CIT-0386](../../research/citation-index.md#fnd-cit-0386). [https://doi.org/10.1037/pri0000176](https://doi.org/10.1037/pri0000176). Clinical review for private assessment and limits of conjoint treatment in coercive control; not FND-specific. |
+| <a id="citation-6"></a>**[6]** | Figure 1 | Gatherer C, Garip G. “Look for Glimmers Instead of Triggers”: An Exploration Into the Lived Experiences of Functional Neurological Disorder Using Interpretative Phenomenological Analysis. *Psychological Reports*. Published online June 15, 2025. [FND-CIT-0086](../../research/citation-index.md#fnd-cit-0086). [https://doi.org/10.1177/00332941251351234](https://doi.org/10.1177/00332941251351234). Qualitative participant account of changed roles and intimacy, not inevitability. [Author-accepted manuscript](https://repository.derby.ac.uk/download/7409ad77d3bb52cb5d866175616db4a9dd38756292ac16859dd183f153b8ebf5/377594/Look%20for%20glimmers%20instead%20of%20triggers_%20Accepted%20version.pdf). |
+| <a id="citation-7"></a>**[7]** | — | Pick S, Goldstein LH, Perez DL, Nicholson TR. Emotional processing in functional neurological disorder: a review, biopsychosocial model and research agenda. *Journal of Neurology, Neurosurgery & Psychiatry*. 2019;90(6):704–711. [DOI](https://doi.org/10.1136/jnnp-2018-319201). [FND-CIT-0005](../../research/citation-index.md#fnd-cit-0005). Variable emotional processing and possible mechanisms; not a universal cause of FND. |
+| <a id="citation-8"></a>**[8]** | — | Bhome R, McWilliams A, Price G, et al. Metacognition in functional cognitive disorder. *Brain Communications*. 2022;4(2):fcac041. [DOI](https://doi.org/10.1093/braincomms/fcac041). [FND-CIT-0325](../../research/citation-index.md#fnd-cit-0325). Small FCD study: lower overall self-appraisal despite preserved task-level metacognitive efficiency; cannot adjudicate an individual's recall. |
+| <a id="citation-9"></a>**[9]** | — | Pick S, Merritt Millman LS, Gun Gürsoy E, et al. Cognition and metacognition in functional motor symptoms and functional seizures: a case-control study. *Psychological Medicine*. 2026;56:e61. [DOI](https://doi.org/10.1017/S0033291726103420). [FND-CIT-0326](../../research/citation-index.md#fnd-cit-0326). Domain-specific cognitive performance and confidence differences; not an individual memory accuracy test. |
+| <a id="citation-10"></a>**[10]** | — | Ball HA, McWhirter L, Ballard C, et al. Functional cognitive disorder: dementia's blind spot. *Brain*. 2020;143(10):2895–2903. [DOI](https://doi.org/10.1093/brain/awaa224). [FND-CIT-0071](../../research/citation-index.md#fnd-cit-0071). Clinical review on positive features and differential/coexisting conditions; memory disagreement is not diagnostic. |
+| <a id="citation-11"></a>**[11]** | — | Women and Gender Equality Canada. [Module 5: Understanding consent and challenging victim-blaming](https://www.canada.ca/en/women-gender-equality/campaigns/gender-based-violence-its-not-just/gender-based-violence-resources/learning-modules-youth/module5.html). [FND-CIT-0392](../../research/citation-index.md#fnd-cit-0392). Accessed December 29, 2026. Age-appropriate explanation of active, freely given and ongoing consent, including that silence is not agreement; not legal advice about ages or jurisdiction-specific laws. |
+| <a id="citation-12"></a>**[12]** | — | National Domestic Violence Hotline. [What is gaslighting?](https://www.thehotline.org/resources/what-is-gaslighting/). [FND-CIT-0393](../../research/citation-index.md#fnd-cit-0393). Accessed December 29, 2026. Pattern of manipulation undermining trust in perceptions; not an inference of abusive intent from a sincere memory disagreement or an FND-specific study. |
+| <a id="citation-13"></a>**[13]** | — | Women and Gender Equality Canada. [Get help now](https://www.canada.ca/en/women-gender-equality/gender-based-violence/get-help-now.html). [FND-CIT-0394](../../research/citation-index.md#fnd-cit-0394). Accessed December 29, 2026. Seek independent support and local emergency services in immediate danger; Canadian service details are not generalized. |
+| <a id="citation-14"></a>**[14]** | — | Cambridge University Hospitals NHS Foundation Trust. [Chronic pain and intimacy](https://www.cuh.nhs.uk/patient-information/chronic-pain-and-intimacy/). [FND-CIT-0395](../../research/citation-index.md#fnd-cit-0395). Accessed December 29, 2026. General chronic-pain guidance; symptoms, medication effects and relationship context may affect intimacy. Not FND-specific or a treatment-efficacy study. |
 
 This page still needs review by people with FND, partners, sexual-health clinicians, safeguarding specialists and relationship counsellors.
 

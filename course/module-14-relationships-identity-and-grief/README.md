@@ -38,9 +38,11 @@ Qualitative research reports loss, stigma, relationship strain, isolation, hope 
 
 | Citation | Full citation |
 |---|---|
-| <a id="citation-1"></a>**[1]** | Szasz A, Korner A, McLean L. Qualitative systematic review on the lived experience of functional neurological disorder. *BMJ Neurology Open*. 2025;7(1):e000694. [FND-CIT-0080](../../research/citation-index.md#fnd-cit-0080). [https://doi.org/10.1136/bmjno-2024-000694](https://doi.org/10.1136/bmjno-2024-000694) |
-| <a id="citation-2"></a>**[2]** | Gatherer C, Garip G. “Look for Glimmers Instead of Triggers”: An Exploration Into the Lived Experiences of Functional Neurological Disorder Using Interpretative Phenomenological Analysis. *Psychological Reports*. Published online June 15, 2025. [FND-CIT-0086](../../research/citation-index.md#fnd-cit-0086). [https://doi.org/10.1177/00332941251351234](https://doi.org/10.1177/00332941251351234) |
+| <a id="citation-1"></a>**[1]** | Szasz A, Korner A, McLean L. Qualitative systematic review on the lived experience of functional neurological disorder. *BMJ Neurology Open*. 2025;7(1):e000694. [FND-CIT-0080](../../research/citation-index.md#fnd-cit-0080). [https://doi.org/10.1136/bmjno-2024-000694](https://doi.org/10.1136/bmjno-2024-000694). Synthesis of eight qualitative papers; search ended in 2020; recurring losses and stigma, not a universal explanation. |
+| <a id="citation-2"></a>**[2]** | Gatherer C, Garip G. “Look for Glimmers Instead of Triggers”: An Exploration Into the Lived Experiences of Functional Neurological Disorder Using Interpretative Phenomenological Analysis. *Psychological Reports*. Published online June 15, 2025. [FND-CIT-0086](../../research/citation-index.md#fnd-cit-0086). [https://doi.org/10.1177/00332941251351234](https://doi.org/10.1177/00332941251351234). Qualitative interviews with twelve adults; isolation, grief and purpose, not a necessary sequence or prevalence. [Author-accepted manuscript](https://repository.derby.ac.uk/download/7409ad77d3bb52cb5d866175616db4a9dd38756292ac16859dd183f153b8ebf5/377594/Look%20for%20glimmers%20instead%20of%20triggers_%20Accepted%20version.pdf). |
 
 This overview still needs review by people with FND, partners, family members, counsellors and relationship or sexual-health specialists.
 
-*Plain-language draft and research package prepared: September 8, 2026 · Clinical review pending*
+Independent clinical review is pending.
+
+*Last updated: December 29, 2026*

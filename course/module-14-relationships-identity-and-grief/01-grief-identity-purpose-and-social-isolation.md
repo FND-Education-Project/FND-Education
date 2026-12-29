@@ -4,7 +4,7 @@
 
 # Grief, Identity, Purpose, and Social Isolation
 
-> **Working draft:** All three audience sections are human authored and project-lead-approved, including the Person reflections. Evidence review, independent clinical review, and full assistive-technology acceptance pending.
+> **Working draft:** All three audience sections are human authored and project-lead-approved, including the Person reflections. Evidence and citation audit completed; independent clinical, safeguarding and lived-experience review and full assistive-technology acceptance pending.
 
 FND may interrupt work, study, parenting, friendships, independence and plans. Grieving those changes does not mean you caused them or failed to adapt.
 
@@ -40,7 +40,7 @@ Jules hadn't expected the news to upset her quite so much. She had known for wee
 
 > **Grief:** The feelings and reactions we may experience when we lose someone or something that matters to us.
 
-We often associate grief with the death of someone we love. However, we can also grieve the loss of our independence, our abilities, our friendships or the future we had imagined for ourselves.
+We often associate grief with the death of someone we love. However, we can also grieve the loss of our independence, our abilities, our friendships or the future we had imagined for ourselves. (*citations* [5](#citation-5), [6](#citation-6))
 
 For Jules, playing the drums was only part of what she was losing. Wednesday evenings had been the highlight of her week. She missed the jokes, the conversations between songs and the excitement of getting ready for a performance. She missed being part of something. There were songs they had been working on that she would have loved to perform. She even missed arguing about the band's name.
 
@@ -104,9 +104,9 @@ What began as an enjoyable conversation has become another explanation of your h
 
 Having to explain your limitations, anticipate your symptoms and make arrangements every time you meet someone new can become exhausting. Even maintaining existing friendships can require considerably more effort than it once did.
 
-> **Social isolation:** Having little contact or connection with other people, even when you would very much like to spend time with them.
+> **Social isolation:** Having little contact or connection with other people, whether or not you feel lonely.
 
-Loneliness and social isolation aren't necessarily the same thing. You can spend a great deal of time alone and be quite content. You can also be surrounded by people and feel terribly lonely.
+Loneliness and social isolation aren't necessarily the same thing. You can spend a great deal of time alone and be quite content. You can also be surrounded by people and feel terribly lonely. (*citations* [7](#citation-7))
 
 *If some of this feels particularly familiar, it's okay to stop here for a while. You don't have to work through all these feelings today.*
 
@@ -120,7 +120,7 @@ Living with FND can provide some rather unexpected reminders of what has changed
 
 Seeing someone else doing something we miss can bring up difficult feelings, too. We might be happy for them while also wishing we could be doing the same thing. Those feelings can exist together.
 
-Experiencing grief again doesn't mean you've undone the progress you've made in adapting to FND. Nor does feeling happy mean that you've stopped grieving. You need not be finished with one feeling before experiencing another.
+Experiencing grief again doesn't mean you've undone the progress you've made in adapting to FND. Nor does feeling happy mean that you've stopped grieving. You need not be finished with one feeling before experiencing another. (*citations* [6](#citation-6))
 
 ### Finding a sense of purpose
 
@@ -134,7 +134,9 @@ You might find ways to be involved with something you enjoy that weren't availab
 
 Tiffany, who has FND, described how important it was to her that she could still enjoy being outdoors:
 
-> “it’s a part of me that hasn’t been taken away from me” (*citation* [4](#citation-4))
+> “it’s a part of me that hasn’t been taken away from me”
+
+*Figure 1* (*citations* [4](#citation-4))
 
 You are allowed to enjoy music without making music. And your worth as a person doesn't depend on how useful you are to other people.
 
@@ -154,7 +156,7 @@ Jules wasn't ready to attend one of their performances. Imogen understood. She s
 
 It can be painful to recognise how much FND has changed your life, particularly if you've been so busy managing your symptoms that you've had little opportunity to think about everything else. You don't have to find something positive in every loss.
 
-If these feelings are becoming difficult to live with, talking with someone you trust, your doctor or a counsellor may help. You need not wait until things become unbearable before asking for support. If you ever feel unable to keep yourself safe, please seek urgent help from local emergency or crisis services.
+If these feelings are becoming difficult to live with, talking with someone you trust, your doctor or a counsellor may help. You need not wait until things become unbearable before asking for support. If you ever feel unable to keep yourself safe, please seek urgent help from local emergency or crisis services. (*citations* [6](#citation-6), [8](#citation-8))
 
 For now, though, it might be enough to recognise that something you loved mattered a great deal to you.
 
@@ -258,7 +260,9 @@ In 2025, researchers Gatherer and Garip interviewed twelve people with FND about
 
 As one participant put it:
 
-> “You get exhausted from explaining yourself…” (*citation* [5](#citation-5))
+> “You get exhausted from explaining yourself…”
+
+*Figure 2* (*citations* [5](#citation-5))
 
 Perhaps this gives us another reason to consider why a friend might not be getting in touch as often as they once did.
 
@@ -356,7 +360,7 @@ Rutten and colleagues explored this broader question in 2025 through interviews 
 
 Although symptom improvement was valued across all three groups, the people with FND most frequently identified improved mental health and wellbeing as a treatment goal. Caregivers and healthcare professionals more frequently identified symptom improvement or resolution than patients did.
 
-The researchers emphasised the need for patient-centred outcome measures that could capture improvements across several areas of life, alongside clinical assessments. (*citation* [1](#citation-1))
+The researchers emphasised the need for patient-centred outcome measures that could capture improvements across several areas of life, alongside clinical assessments. (*citations* [1](#citation-1))
 
 For occupational therapists, this also presents an interesting question about the timing of goal selection. Have the person's priorities changed as their circumstances have changed?
 
@@ -379,7 +383,7 @@ In a 2026 longitudinal study of stigma in FND, McLoughlin and colleagues found t
 - 42 of 94 respondents (45%) frequently or always experienced embarrassment about their symptoms.
 - 42 of 94 respondents (45%) frequently or always felt excluded because of their symptoms.
 
-Measures of stigma did not improve significantly across the cohort over an average follow-up of seven months. (*citation* [2](#citation-2))
+Measures of stigma did not improve significantly across the cohort over an average follow-up of seven months. (*citations* [2](#citation-2))
 
 The researchers identified the need to address stigma beyond healthcare settings.
 
@@ -397,9 +401,9 @@ His therapist might initially have understood returning to the club as a progres
 
 Together, they consider what visiting the club would involve and whether a shorter, less demanding visit might be feasible. Martin identifies one friend with whom he would feel comfortable discussing his current abilities, limitations and concerns about attending.
 
-He may choose to explain how his symptoms have changed and what assistance, if any, he might need. His existing individual seizure safety plan can help inform that conversation without making his friends responsible for preventing his seizures.
+He may choose to explain how his symptoms have changed and what assistance, if any, he might need. His existing individual seizure safety plan can help inform that conversation without making his friends responsible for preventing his seizures. (*citations* [9](#citation-9))
 
-The therapist can explore with Martin whether this is an achievable occupational goal and which barriers might be addressed through further therapy, practical assistance or involvement from other professionals.
+The therapist can explore with Martin whether this is an achievable occupational goal and which barriers might be addressed through further therapy, practical assistance or involvement from other professionals. (*citations* [10](#citation-10))
 
 Martin may ultimately decide that he would prefer a different activity or social environment. However, suggesting an alternative before understanding what he valued about his former role risks overlooking the very thing he has been grieving.
 
@@ -409,9 +413,9 @@ A 2026 scoping review by Nicholson and colleagues examined 41 studies involving 
 
 Although improvements were reported across several areas, the studies rarely used occupational therapy-specific outcome measures. The Canadian Occupational Performance Measure (COPM), the most frequently reported of these instruments, appeared in only eight studies.
 
-The researchers also identified difficulties in establishing the particular contribution of occupational therapy within multidisciplinary rehabilitation. Only one included study was randomised. (*citation* [3](#citation-3))
+The researchers also identified difficulties in establishing the particular contribution of occupational therapy within multidisciplinary rehabilitation. Only one included study was randomised. (*citations* [3](#citation-3))
 
-For Martin, an individualised measure such as the COPM could help explore his perceived performance and satisfaction in occupations he now identifies as priorities. Although not specifically validated for FND, it offers a way of capturing aspects of his experience that symptom frequency and functional independence measures may not adequately represent.
+For Martin, an individualised measure such as the COPM could help explore his perceived performance and satisfaction in occupations he now identifies as priorities. Although not specifically validated for FND, it offers a way of capturing aspects of his experience that symptom frequency and functional independence measures may not adequately represent. (*citations* [3](#citation-3))
 
 Consider two possible outcomes from further rehabilitation.
 
@@ -453,13 +457,18 @@ Martin wants more than the ability to manage his life. He wants to have a life t
 
 ## Research and Sources
 
-| Citation | Full citation |
-|---|---|
-| <a id="citation-1"></a>**[1]** | Rutten S, Bradley-Westguard A, Nicholson TR, Pick S. Outcome measurement in functional neurological disorder: A qualitative study on the views of patients, caregivers and healthcare professionals. *Journal of Neurology*. 2025;272:189. [FND-CIT-0012](../../research/citation-index.md#fnd-cit-0012). [https://doi.org/10.1007/s00415-025-12912-9](https://doi.org/10.1007/s00415-025-12912-9) |
-| <a id="citation-2"></a>**[2]** | McLoughlin C, Ramsay N, Tak L, Carson A, Stone J. Stigma in functional neurological disorder; a longitudinal study. *Journal of Psychosomatic Research*. 2026;203:112550. [FND-CIT-0089](../../research/citation-index.md#fnd-cit-0089). [https://doi.org/10.1016/j.jpsychores.2026.112550](https://doi.org/10.1016/j.jpsychores.2026.112550) |
-| <a id="citation-3"></a>**[3]** | Nicholson C, Lorencatto F, Yogarajah M, Nielsen G. Occupational therapy interventions for functional neurological disorder: a scoping review. *Frontiers in Neurology*. 2026;17:1926640. [FND-CIT-0367](../../research/citation-index.md#fnd-cit-0367). [https://doi.org/10.3389/fneur.2026.1926640](https://doi.org/10.3389/fneur.2026.1926640) |
-| <a id="citation-4"></a>**[4]** | Robinson T. Life isn’t over just different now. *FND Connect*. September 8, 2026. [FND-CIT-0373](../../research/citation-index.md#fnd-cit-0373). [https://fndconnect.org.uk/stories/life-isn-t-over-just-different-now/](https://fndconnect.org.uk/stories/life-isn-t-over-just-different-now/). Lived-experience account. |
-| <a id="citation-5"></a>**[5]** | Gatherer C, Garip G. “Look for Glimmers Instead of Triggers”: An Exploration Into the Lived Experiences of Functional Neurological Disorder Using Interpretative Phenomenological Analysis. *Psychological Reports*. Published online June 15, 2025. [FND-CIT-0086](../../research/citation-index.md#fnd-cit-0086). [https://doi.org/10.1177/00332941251351234](https://doi.org/10.1177/00332941251351234) |
+| Citation | Figure | Full citation |
+|---|---|---|
+| <a id="citation-1"></a>**[1]** | — | Rutten S, Bradley-Westguard A, Nicholson TR, Pick S. Outcome measurement in functional neurological disorder: A qualitative study on the views of patients, caregivers and healthcare professionals. *Journal of Neurology*. 2025;272:189. [FND-CIT-0012](../../research/citation-index.md#fnd-cit-0012). [https://doi.org/10.1007/s00415-025-12912-9](https://doi.org/10.1007/s00415-025-12912-9). Qualitative stakeholder goals and outcomes, not achieved treatment effects. |
+| <a id="citation-2"></a>**[2]** | — | McLoughlin C, Ramsay N, Tak L, Carson A, Stone J. Stigma in functional neurological disorder; a longitudinal study. *Journal of Psychosomatic Research*. 2026;203:112550. [FND-CIT-0089](../../research/citation-index.md#fnd-cit-0089). [https://doi.org/10.1016/j.jpsychores.2026.112550](https://doi.org/10.1016/j.jpsychores.2026.112550). Longitudinal stigma reports and group follow-up; not individual prognosis. |
+| <a id="citation-3"></a>**[3]** | — | Nicholson C, Lorencatto F, Yogarajah M, Nielsen G. Occupational therapy interventions for functional neurological disorder: a scoping review. *Frontiers in Neurology*. 2026;17:1926640. [FND-CIT-0382](../../research/citation-index.md#fnd-cit-0382). [https://doi.org/10.3389/fneur.2026.1926640](https://doi.org/10.3389/fneur.2026.1926640). Scoping review of interventions containing OT; cannot isolate OT efficacy or validate COPM for FND. |
+| <a id="citation-4"></a>**[4]** | Figure 1 | Robinson T. Life isn’t over just different now. *FND Connect*. September 8, 2026. [FND-CIT-0388](../../research/citation-index.md#fnd-cit-0388). [https://fndconnect.org.uk/stories/life-isn-t-over-just-different-now/](https://fndconnect.org.uk/stories/life-isn-t-over-just-different-now/). Lived-experience account. Public individual account of purpose and identity; not clinical guidance. Accessed December 29, 2026. |
+| <a id="citation-5"></a>**[5]** | Figure 2 | Gatherer C, Garip G. “Look for Glimmers Instead of Triggers”: An Exploration Into the Lived Experiences of Functional Neurological Disorder Using Interpretative Phenomenological Analysis. *Psychological Reports*. Published online June 15, 2025. [FND-CIT-0086](../../research/citation-index.md#fnd-cit-0086). [https://doi.org/10.1177/00332941251351234](https://doi.org/10.1177/00332941251351234). Qualitative interviews about exhaustion, relationships and isolation; not prevalence or treatment evidence. [Author-accepted manuscript](https://repository.derby.ac.uk/download/7409ad77d3bb52cb5d866175616db4a9dd38756292ac16859dd183f153b8ebf5/377594/Look%20for%20glimmers%20instead%20of%20triggers_%20Accepted%20version.pdf). |
+| <a id="citation-6"></a>**[6]** | — | NHS. [Grief after bereavement or loss](https://www.nhs.uk/mental-health/feelings-symptoms-behaviours/feelings-and-symptoms/grief-bereavement-loss/). [FND-CIT-0389](../../research/citation-index.md#fnd-cit-0389). Accessed December 29, 2026. General guidance on grief after loss, unexpected recurrence of feelings and seeking support; not a required sequence, FND mechanism or recovery timetable. |
+| <a id="citation-7"></a>**[7]** | — | Centers for Disease Control and Prevention. [Health effects of social isolation and loneliness](https://www.cdc.gov/social-connectedness/risk-factors/). [FND-CIT-0390](../../research/citation-index.md#fnd-cit-0390). Accessed December 29, 2026. Objective lack of social connections/contact/support versus subjective loneliness; no FND-specific prevalence estimate. |
+| <a id="citation-8"></a>**[8]** | — | Public Health Agency of Canada. [Preventing suicide: When and how to help](https://www.canada.ca/en/public-health/services/suicide-prevention/warning-signs.html). [FND-CIT-0391](../../research/citation-index.md#fnd-cit-0391). Accessed December 29, 2026. Feeling like a burden can be a warning sign; seek support and urgent help when unsafe. General guidance; local emergency and crisis services differ by jurisdiction. |
+| <a id="citation-9"></a>**[9]** | — | Tolchin B, Goldstein LH, Reuber M, Stone J, Perez DL, LaFrance WC Jr, et al. Management of functional seizures practice guideline executive summary: Report of the AAN Guidelines Subcommittee. *Neurology*. 2026;106(1):e214466. [DOI](https://doi.org/10.1212/WNL.0000000000214466). [FND-CIT-0010](../../research/citation-index.md#fnd-cit-0010). Shared decision-making, coexisting conditions, seizure safety education and participation; not an individual emergency protocol. |
+| <a id="citation-10"></a>**[10]** | — | Nicholson C, Edwards MJ, Carson AJ, et al. Occupational therapy consensus recommendations for functional neurological disorder. *Journal of Neurology, Neurosurgery & Psychiatry*. 2020;91(10):1037–1045. [DOI](https://doi.org/10.1136/jnnp-2019-322281). [FND-CIT-0011](../../research/citation-index.md#fnd-cit-0011). Person-chosen functional goals and individualized assessment; consensus, not comparative efficacy evidence. |
 
 This page still needs review by people with persistent or variable FND, grief specialists and suicide-safety reviewers.
 
