@@ -1,12 +1,12 @@
-# Module 17 — Daily Living, Accessibility, and Equipment
+# Module 13 — Daily Living, Accessibility, and Equipment
 
 <!-- NAV-BREADCRUMB:START -->
-[Home](../../../README.md) › Project Documentation › Detailed Syllabus › **Module 17 — Daily Living, Accessibility, and Equipment**
+[Home](../../../README.md) › Project Documentation › Detailed Syllabus › **Module 13 — Daily Living, Accessibility, and Equipment**
 <!-- NAV-BREADCRUMB:END -->
 
 [← Course syllabus](../detailed-course-syllabus.md)
 
-**Part Five: Living With FND**
+**Part Four: Treatment and Living With FND**
 
 ## Purpose
 
@@ -14,10 +14,10 @@ Support present safety and participation while leaving room for reassessment and
 
 ## Focused lesson split
 
-- [Adapt Personal Care and Household Tasks](../../../course/part-5-living-with-fnd/module-17-daily-living-accessibility-and-equipment/01-adapting-personal-care-and-household-tasks.md)
-- [Mobility Aids, Wheelchairs, Seating, and Fall Safety](../../../course/part-5-living-with-fnd/module-17-daily-living-accessibility-and-equipment/02-mobility-aids-wheelchairs-seating-and-fall-safety.md)
-- [Sensory, Home, and Communication Access](../../../course/part-5-living-with-fnd/module-17-daily-living-accessibility-and-equipment/03-sensory-home-and-communication-access.md)
-- [Try and Review Equipment as Needs Change](../../../course/part-5-living-with-fnd/module-17-daily-living-accessibility-and-equipment/04-trying-and-reviewing-equipment-as-needs-change.md)
+- [Adapt Personal Care and Household Tasks](../../../course/module-13-daily-living-accessibility-and-equipment/01-adapting-personal-care-and-household-tasks.md)
+- [Mobility Aids, Wheelchairs, Seating, and Fall Safety](../../../course/module-13-daily-living-accessibility-and-equipment/02-mobility-aids-wheelchairs-seating-and-fall-safety.md)
+- [Sensory, Home, and Communication Access](../../../course/module-13-daily-living-accessibility-and-equipment/03-sensory-home-and-communication-access.md)
+- [Try and Review Equipment as Needs Change](../../../course/module-13-daily-living-accessibility-and-equipment/04-trying-and-reviewing-equipment-as-needs-change.md)
 
 Equipment trials and review have their own page so fitting, real-world benefit, burden and changing needs are not squeezed into the first decision.
 
@@ -63,7 +63,7 @@ The reader can evaluate an aid by safety, access, independence, effort, personal
 
 ---
 
-[← Module 16: Psychological Treatment Without Blame](module-16-psychological-treatment-without-blame.md) · [Course syllabus](../detailed-course-syllabus.md) · [Module 18: Relationships, Identity, and Grief →](module-18-relationships-identity-and-grief.md)
+[← Module 12: Psychological Treatment Without Blame](module-16-psychological-treatment-without-blame.md) · [Course syllabus](../detailed-course-syllabus.md) · [Module 14: Relationships, Identity, and Grief →](module-18-relationships-identity-and-grief.md)
 
 <!-- NAV-CONTEXT:START -->
 **Project:** [Project status](../project-status.md) · [Core principles](../core-principles.md)

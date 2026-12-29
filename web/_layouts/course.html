@@ -31,7 +31,7 @@ layout: default
       </p>
     {% endif %}
 
-    {% if page.status or page.authorship or page.last_reviewed %}
+    {% if page.status or page.authorship or page.last_updated or page.clinical_review_pending %}
       <aside class="page-status" aria-label="Page status">
 
         {% if page.status %}
@@ -48,11 +48,15 @@ layout: default
           </span>
         {% endif %}
 
-        {% if page.last_reviewed %}
+        {% if page.last_updated %}
           <span>
-            <strong>Last reviewed:</strong>
-            {{ page.last_reviewed }}
+            <strong>Last updated:</strong>
+            <time datetime="{{ page.last_updated }}">{{ page.last_updated | date: "%B %-d, %Y" }}</time>
           </span>
+        {% endif %}
+
+        {% if page.clinical_review_pending %}
+          <span>Clinical review pending</span>
         {% endif %}
 
       </aside>

@@ -1,0 +1,721 @@
+{
+  "title": "FND Education — Module 13 Review",
+  "selection": {
+    "attempts": 300,
+    "eligible_earlier_question_count": 0,
+    "lesson": null,
+    "max_side": 29,
+    "max_words": 36,
+    "mode": "module",
+    "module": 13,
+    "seed": 1,
+    "selected_question_count": 102
+  },
+  "score": 74.44,
+  "included": [
+    {
+      "answer": "MOBILITY",
+      "borrowed": false,
+      "clue": "Getting\n  around, whatever device makes it possible.",
+      "direction": "across",
+      "grid_col": 8,
+      "grid_row": 3,
+      "lesson": 40,
+      "module": 13,
+      "original_answer": "MOBILITY",
+      "priority": 1,
+      "row": 1262
+    },
+    {
+      "answer": "OPTIONS",
+      "borrowed": false,
+      "clue": "Not\n  just walk unaided or take a wheelchair: these exist.",
+      "direction": "down",
+      "grid_col": 14,
+      "grid_row": 1,
+      "lesson": 40,
+      "module": 13,
+      "original_answer": "OPTIONS",
+      "priority": 2,
+      "row": 1266
+    },
+    {
+      "answer": "QUIET",
+      "borrowed": false,
+      "clue": "What\n  a blaring kitchen fan certainly isn't.",
+      "direction": "down",
+      "grid_col": 11,
+      "grid_row": 1,
+      "lesson": 41,
+      "module": 13,
+      "original_answer": "QUIET",
+      "priority": 2,
+      "row": 1280
+    },
+    {
+      "answer": "GAIT",
+      "borrowed": false,
+      "clue": "The pattern of someone's walk.",
+      "direction": "across",
+      "grid_col": 8,
+      "grid_row": 5,
+      "lesson": 40,
+      "module": 13,
+      "original_answer": "GAIT",
+      "priority": 1,
+      "row": 1247
+    },
+    {
+      "answer": "PEERS",
+      "borrowed": false,
+      "clue": "Great for friendship; not\n  trained lifting equipment.",
+      "direction": "across",
+      "grid_col": 10,
+      "grid_row": 7,
+      "lesson": 40,
+      "module": 13,
+      "original_answer": "PEERS",
+      "priority": 3,
+      "row": 1259
+    },
+    {
+      "answer": "REASSESSMENT",
+      "borrowed": false,
+      "clue": "A\n  fresh evaluation after months of worsening mobility.",
+      "direction": "down",
+      "grid_col": 13,
+      "grid_row": 7,
+      "lesson": 40,
+      "module": 13,
+      "original_answer": "REASSESSMENT",
+      "priority": 1,
+      "row": 1270
+    },
+    {
+      "answer": "REHABILITATION",
+      "borrowed": false,
+      "clue": "Practice to improve abilities\n  alongside necessary aid use.",
+      "direction": "across",
+      "grid_col": 0,
+      "grid_row": 17,
+      "lesson": 42,
+      "module": 13,
+      "original_answer": "REHABILITATION",
+      "priority": 1,
+      "row": 1315
+    },
+    {
+      "answer": "TRAINING",
+      "borrowed": false,
+      "clue": "Learning how to use equipment\n  without creating new risks.",
+      "direction": "down",
+      "grid_col": 11,
+      "grid_row": 12,
+      "lesson": 40,
+      "module": 13,
+      "original_answer": "TRAINING",
+      "priority": 2,
+      "row": 1265
+    },
+    {
+      "answer": "FATIGUE",
+      "borrowed": false,
+      "clue": "The\n  weariness that repeated demands can worsen.",
+      "direction": "down",
+      "grid_col": 5,
+      "grid_row": 14,
+      "lesson": 39,
+      "module": 13,
+      "original_answer": "FATIGUE",
+      "priority": 1,
+      "row": 1234
+    },
+    {
+      "answer": "NEED",
+      "borrowed": false,
+      "clue": "What\n  matters now, rather than last year's circumstances.",
+      "direction": "across",
+      "grid_col": 4,
+      "grid_row": 20,
+      "lesson": 42,
+      "module": 13,
+      "original_answer": "NEED",
+      "priority": 1,
+      "row": 1302
+    },
+    {
+      "answer": "FOLLOWUP",
+      "borrowed": false,
+      "clue": "The appointment where 'mostly\n  fine' gets a footnote.",
+      "direction": "across",
+      "grid_col": 13,
+      "grid_row": 1,
+      "lesson": 42,
+      "module": 13,
+      "original_answer": "FOLLOWUP",
+      "priority": 2,
+      "row": 1313
+    },
+    {
+      "answer": "OUTCOME",
+      "borrowed": false,
+      "clue": "The\n  result you actually achieved with a device.",
+      "direction": "down",
+      "grid_col": 1,
+      "grid_row": 11,
+      "lesson": 42,
+      "module": 13,
+      "original_answer": "OUTCOME",
+      "priority": 2,
+      "row": 1314
+    },
+    {
+      "answer": "SUPPORT",
+      "borrowed": false,
+      "clue": "Assistance that needn't take\n  away control.",
+      "direction": "across",
+      "grid_col": 13,
+      "grid_row": 11,
+      "lesson": 39,
+      "module": 13,
+      "original_answer": "SUPPORT",
+      "priority": 1,
+      "row": 1237
+    },
+    {
+      "answer": "SAFER",
+      "borrowed": false,
+      "clue": "What\n  a suitable device should make the activity.",
+      "direction": "down",
+      "grid_col": 9,
+      "grid_row": 16,
+      "lesson": 42,
+      "module": 13,
+      "original_answer": "SAFER",
+      "priority": 2,
+      "row": 1306
+    },
+    {
+      "answer": "SOUND",
+      "borrowed": false,
+      "clue": "Earplugs\n  reduce it; warning devices may depend on it.",
+      "direction": "down",
+      "grid_col": 17,
+      "grid_row": 0,
+      "lesson": 41,
+      "module": 13,
+      "original_answer": "SOUND",
+      "priority": 1,
+      "row": 1282
+    },
+    {
+      "answer": "TIRED",
+      "borrowed": false,
+      "clue": "How you may feel after a hundred\n  'little' jobs.",
+      "direction": "down",
+      "grid_col": 7,
+      "grid_row": 16,
+      "lesson": 39,
+      "module": 13,
+      "original_answer": "TIRED",
+      "priority": 2,
+      "row": 1229
+    },
+    {
+      "answer": "MESSAGE",
+      "borrowed": false,
+      "clue": "A written question instead of a\n  shout through the house.",
+      "direction": "down",
+      "grid_col": 3,
+      "grid_row": 13,
+      "lesson": 41,
+      "module": 13,
+      "original_answer": "MESSAGE",
+      "priority": 2,
+      "row": 1285
+    },
+    {
+      "answer": "TASK",
+      "borrowed": false,
+      "clue": "A household job, worth breaking\n  into smaller steps.",
+      "direction": "across",
+      "grid_col": 12,
+      "grid_row": 9,
+      "lesson": 39,
+      "module": 13,
+      "original_answer": "TASK",
+      "priority": 2,
+      "row": 1231
+    },
+    {
+      "answer": "COMFORT",
+      "borrowed": false,
+      "clue": "What\n  a home adjustment should improve without hiding hazards.",
+      "direction": "down",
+      "grid_col": 18,
+      "grid_row": 6,
+      "lesson": 41,
+      "module": 13,
+      "original_answer": "COMFORT",
+      "priority": 2,
+      "row": 1288
+    },
+    {
+      "answer": "BENEFIT",
+      "borrowed": false,
+      "clue": "What\n  a device makes possible, beyond its price tag.",
+      "direction": "across",
+      "grid_col": 5,
+      "grid_row": 12,
+      "lesson": 42,
+      "module": 13,
+      "original_answer": "BENEFIT",
+      "priority": 1,
+      "row": 1308
+    },
+    {
+      "answer": "PAUSE",
+      "borrowed": false,
+      "clue": "A brief stop before 'just one\n  more job.'",
+      "direction": "across",
+      "grid_col": 10,
+      "grid_row": 14,
+      "lesson": 39,
+      "module": 13,
+      "original_answer": "PAUSE",
+      "priority": 1,
+      "row": 1223
+    },
+    {
+      "answer": "ROUTINE",
+      "borrowed": false,
+      "clue": "A familiar sequence of everyday\n  activities.",
+      "direction": "down",
+      "grid_col": 6,
+      "grid_row": 6,
+      "lesson": 39,
+      "module": 13,
+      "original_answer": "ROUTINE",
+      "priority": 2,
+      "row": 1233
+    },
+    {
+      "answer": "SWAY",
+      "borrowed": false,
+      "clue": "An\n  unplanned side-to-side dance while standing.",
+      "direction": "across",
+      "grid_col": 3,
+      "grid_row": 15,
+      "lesson": 40,
+      "module": 13,
+      "original_answer": "SWAY",
+      "priority": 2,
+      "row": 1248
+    },
+    {
+      "answer": "LIFT",
+      "borrowed": false,
+      "clue": "Raise a heavy bundle off the\n  floor.",
+      "direction": "across",
+      "grid_col": 5,
+      "grid_row": 10,
+      "lesson": 39,
+      "module": 13,
+      "original_answer": "LIFT",
+      "priority": 2,
+      "row": 1219
+    }
+  ],
+  "unused_selected_questions": [
+    {
+      "answer": "REST",
+      "clue": "A break that doesn't need to be\n  earned.",
+      "row": 1217
+    },
+    {
+      "answer": "STEPS",
+      "clue": "The\n  smaller parts of a big job.",
+      "row": 1220
+    },
+    {
+      "answer": "SIGNS",
+      "clue": "Personal\n  warnings that continuing may be unsafe.",
+      "row": 1222
+    },
+    {
+      "answer": "SHARE",
+      "clue": "Divide\n  a chore without dividing a friendship.",
+      "row": 1226
+    },
+    {
+      "answer": "CHOICE",
+      "clue": "Having\n  a say in which tasks you tackle.",
+      "row": 1228
+    },
+    {
+      "answer": "BALANCE",
+      "clue": "Keeping\n  upright while reaching or changing direction.",
+      "row": 1232
+    },
+    {
+      "answer": "CAPACITY",
+      "clue": "What depends on symptoms,\n  demands and available help.",
+      "row": 1235
+    },
+    {
+      "answer": "ADAPTING",
+      "clue": "Changing\n  the job instead of forcing the body.",
+      "row": 1240
+    },
+    {
+      "answer": "INDEPENDENCE",
+      "clue": "Having\n  control over life, not doing everything alone.",
+      "row": 1242
+    },
+    {
+      "answer": "ACTIVITYANALYSIS",
+      "clue": "Breaking a daily job into its\n  parts and demands.",
+      "row": 1243
+    },
+    {
+      "answer": "TASKADAPTATION",
+      "clue": "Changing\n  a task, tools, surroundings or available help.",
+      "row": 1244
+    },
+    {
+      "answer": "FALL",
+      "clue": "An accident a proper transfer\n  plan aims to prevent.",
+      "row": 1249
+    },
+    {
+      "answer": "BRAKES",
+      "clue": "A\n  rollator's 'not so fast' controls before sitting.",
+      "row": 1250
+    },
+    {
+      "answer": "FIT",
+      "clue": "An aid needs to do this to its\n  user's body.",
+      "row": 1255
+    },
+    {
+      "answer": "SAFETY",
+      "clue": "Why\n  friends shouldn't improvise a physical lift.",
+      "row": 1260
+    },
+    {
+      "answer": "ROLLATOR",
+      "clue": "Four-wheeled walking aid, often\n  with brakes and a seat.",
+      "row": 1261
+    },
+    {
+      "answer": "TRANSFER",
+      "clue": "Moving from sofa to chair, or\n  chair to bed.",
+      "row": 1263
+    },
+    {
+      "answer": "STABILITY",
+      "clue": "Steadiness\n  that an aid may improve but not guarantee.",
+      "row": 1264
+    },
+    {
+      "answer": "VARIABLE",
+      "clue": "Changing\n  from hour to hour, as some symptoms do.",
+      "row": 1268
+    },
+    {
+      "answer": "WHEELCHAIR",
+      "clue": "Seated mobility that still\n  requires safe transfers.",
+      "row": 1269
+    },
+    {
+      "answer": "TEXT",
+      "clue": "Send\n  a silent question instead of shouting over noise.",
+      "row": 1274
+    },
+    {
+      "answer": "ALARM",
+      "clue": "Warning you might miss behind\n  hearing protection.",
+      "row": 1275
+    },
+    {
+      "answer": "ALERT",
+      "clue": "A signal that can be visual\n  instead of audible.",
+      "row": 1283
+    },
+    {
+      "answer": "EARPLUGS",
+      "clue": "Tiny\n  ear-worn helpers that can muffle warnings too.",
+      "row": 1284
+    },
+    {
+      "answer": "WARNINGS",
+      "clue": "Important\n  signals hearing protection must not hide.",
+      "row": 1286
+    },
+    {
+      "answer": "COMMUNICATION",
+      "clue": "When\n  shouting fails, change the method, not the volume.",
+      "row": 1290
+    },
+    {
+      "answer": "SENSITIVITY",
+      "clue": "Why everyday light or sound may\n  be unusually hard to tolerate.",
+      "row": 1291
+    },
+    {
+      "answer": "ACCOMMODATION",
+      "clue": "A\n  practical access change that doesn't depend on a cure.",
+      "row": 1292
+    },
+    {
+      "answer": "ENVIRONMENT",
+      "clue": "The surroundings that can change\n  even when symptoms don't.",
+      "row": 1293
+    },
+    {
+      "answer": "TRIAL",
+      "clue": "Dating\n  a new device before committing to it.",
+      "row": 1294
+    },
+    {
+      "answer": "KEEP",
+      "clue": "A perfectly valid outcome of\n  reviewing a helpful aid.",
+      "row": 1295
+    },
+    {
+      "answer": "ADJUST",
+      "clue": "Alter\n  the fit instead of abandoning a useful device.",
+      "row": 1296
+    },
+    {
+      "answer": "AID",
+      "clue": "A tool for access, not a verdict\n  on recovery.",
+      "row": 1301
+    },
+    {
+      "answer": "CHANGE",
+      "clue": "What a plan may need when\n  circumstances evolve.",
+      "row": 1305
+    },
+    {
+      "answer": "EQUIPMENT",
+      "clue": "The aid being reviewed, not the\n  person's worth.",
+      "row": 1307
+    },
+    {
+      "answer": "FEEDBACK",
+      "clue": "A\n  device's report card from real life.",
+      "row": 1310
+    },
+    {
+      "answer": "PROGRESS",
+      "clue": "Improvement that needn't erase a\n  need for support.",
+      "row": 1311
+    },
+    {
+      "answer": "PURPOSE",
+      "clue": "The\n  original reason for choosing an aid.",
+      "row": 1312
+    },
+    {
+      "answer": "SUITABILITY",
+      "clue": "Whether a device fits the\n  person, activity and risks.",
+      "row": 1317
+    },
+    {
+      "answer": "INDIVIDUALIZED",
+      "clue": "Tailored\n  to one person's abilities, goals and circumstances.",
+      "row": 1318
+    },
+    {
+      "answer": "REACH",
+      "clue": "Extend\n  your arm toward something high or distant.",
+      "row": 1218
+    },
+    {
+      "answer": "DIZZY",
+      "clue": "How you might feel if standing\n  makes the room spin.",
+      "row": 1221
+    },
+    {
+      "answer": "CHAIR",
+      "clue": "A\n  four-legged helper for folding clothes while seated.",
+      "row": 1224
+    },
+    {
+      "answer": "CHORE",
+      "clue": "A household job that apparently\n  breeds overnight.",
+      "row": 1227
+    },
+    {
+      "answer": "DELAY",
+      "clue": "Put\n  a nonurgent job off until later.",
+      "row": 1230
+    },
+    {
+      "answer": "PRIORITY",
+      "clue": "The\n  job that matters most when all won't fit.",
+      "row": 1236
+    },
+    {
+      "answer": "PLANNING",
+      "clue": "Laundry\n  today, towels tomorrow: a little advance thought.",
+      "row": 1238
+    },
+    {
+      "answer": "EXHAUSTED",
+      "clue": "How a day of 'tiny' chores may\n  leave you.",
+      "row": 1241
+    },
+    {
+      "answer": "COOPERATION",
+      "clue": "Two housemates working together\n  instead of racing the chores.",
+      "row": 1245
+    },
+    {
+      "answer": "WALK",
+      "clue": "Move on foot, with or without an\n  aid.",
+      "row": 1246
+    },
+    {
+      "answer": "WHEELS",
+      "clue": "Four round things that put the\n  roll in rollator.",
+      "row": 1251
+    },
+    {
+      "answer": "GRIP",
+      "clue": "Hold\n  the walking aid's handle firmly.",
+      "row": 1252
+    },
+    {
+      "answer": "STAND",
+      "clue": "Rise from a sitting position.",
+      "row": 1253
+    },
+    {
+      "answer": "SIT",
+      "clue": "What\n  a rollator seat lets you do when safely stopped.",
+      "row": 1254
+    },
+    {
+      "answer": "ASSIST",
+      "clue": "Provide\n  help, without improvising an unsafe lift.",
+      "row": 1256
+    },
+    {
+      "answer": "LEGS",
+      "clue": "These can give way during an\n  unsafe transfer.",
+      "row": 1257
+    },
+    {
+      "answer": "ARMS",
+      "clue": "These\n  may need reliable strength for some transfers.",
+      "row": 1258
+    },
+    {
+      "answer": "COORDINATION",
+      "clue": "Getting movements of different\n  body parts to work together.",
+      "row": 1271
+    },
+    {
+      "answer": "DIM",
+      "clue": "Turn\n  down the lamp without turning it off.",
+      "row": 1272
+    },
+    {
+      "answer": "NOISE",
+      "clue": "The racket of clattering dishes\n  and kitchen appliances.",
+      "row": 1273
+    },
+    {
+      "answer": "COOK",
+      "clue": "Prepare dinner with enough light\n  to see the knife.",
+      "row": 1277
+    },
+    {
+      "answer": "VISIT",
+      "clue": "Company\n  for supper, not a surprise home inspection.",
+      "row": 1278
+    },
+    {
+      "answer": "GUEST",
+      "clue": "Someone invited over who also\n  has access needs.",
+      "row": 1279
+    },
+    {
+      "answer": "BAR",
+      "clue": "Bathroom handhold that must be\n  properly installed.",
+      "row": 1281
+    },
+    {
+      "answer": "PRIVACY",
+      "clue": "Help nearby without an unwanted\n  bathroom escort.",
+      "row": 1287
+    },
+    {
+      "answer": "SHADOWS",
+      "clue": "Dark patches that can conceal\n  obstacles on the floor.",
+      "row": 1289
+    },
+    {
+      "answer": "NOTES",
+      "clue": "A couple of examples beat a\n  novel about every symptom.",
+      "row": 1297
+    },
+    {
+      "answer": "COST",
+      "clue": "The\n  price tag isn't the only equipment consideration.",
+      "row": 1298
+    },
+    {
+      "answer": "DAYS",
+      "clue": "Good\n  ones and bad ones both get a vote in reviews.",
+      "row": 1304
+    },
+    {
+      "answer": "TRADEOFF",
+      "clue": "The downside that can accompany\n  a helpful adaptation.",
+      "row": 1309
+    },
+    {
+      "answer": "MAINTENANCE",
+      "clue": "Equipment\n  TLC: inspections, adjustments, and repairs.",
+      "row": 1316
+    },
+    {
+      "answer": "JUG",
+      "clue": "Water container kept handy to\n  spare extra trips.",
+      "row": 1225
+    },
+    {
+      "answer": "REPEATED",
+      "clue": "Done over and over, like laundry\n  changeovers.",
+      "row": 1239
+    },
+    {
+      "answer": "FOLDABLE",
+      "clue": "Describes a walker that packs\n  down without origami.",
+      "row": 1267
+    },
+    {
+      "answer": "TIMER",
+      "clue": "A\n  kitchen reminder that's useless if you can't hear it.",
+      "row": 1276
+    },
+    {
+      "answer": "WAIT",
+      "clue": "What an equipment funding queue\n  can make you do.",
+      "row": 1299
+    },
+    {
+      "answer": "DATE",
+      "clue": "Put\n  this on the calendar for your next review.",
+      "row": 1300
+    },
+    {
+      "answer": "LOAN",
+      "clue": "A borrowed aid may come with\n  this return arrangement.",
+      "row": 1303
+    }
+  ]
+}

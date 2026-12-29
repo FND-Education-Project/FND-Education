@@ -608,7 +608,7 @@ In the next lesson, we turn to everyday adaptations—starting with personal car
 ***
 
 <!-- NAV-CONTEXT:START -->
-**Continue:** [Part Five: Living With FND →](../module-13-daily-living-accessibility-and-equipment/README.md)
+**Continue:** [Module 13: Daily Living, Accessibility, and Equipment →](../module-13-daily-living-accessibility-and-equipment/README.md)
 
 **Navigate:** [← Previous page](02-choosing-a-therapy-setting-goals-and-recognizing-harm.md) · [Module overview](README.md) · [Course](../README.md) · [Site Map](../../SITEMAP.md)
 <!-- NAV-CONTEXT:END -->

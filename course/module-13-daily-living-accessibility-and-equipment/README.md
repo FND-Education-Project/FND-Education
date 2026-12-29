@@ -1,10 +1,10 @@
 # Module 13 — Daily Living, Accessibility, and Equipment
 
 <!-- NAV-BREADCRUMB:START -->
-[Home](../../README.md) › [Course](../README.md) › Part Five: Living With FND › **Module 13: Daily Living, Accessibility, and Equipment**
+[Home](../../README.md) › [Course](../README.md) › Part Four: Treatment and Living With FND › **Module 13: Daily Living, Accessibility, and Equipment**
 <!-- NAV-BREADCRUMB:END -->
 
-> **Working draft:** This page was automatically generated and is looking for [contributors and reviewers](https://fnd-education-project.github.io/FND-Education/).
+> **Working draft:** This overview was automatically generated and remains a working draft. All four lessons' audience sections have project-lead editorial approval. Independent clinical review and accessibility acceptance remain pending.
 
 This module is about making daily life safer and more possible **now**. Using an adaptation does not mean giving up on rehabilitation.
 
@@ -23,6 +23,20 @@ Clinical guidance supports individual occupational assessment. Falls research al
 - **[Sensory, Home, and Communication Access](03-sensory-home-and-communication-access.md)** — reduce barriers without requiring symptoms to disappear first.
 - **[Try and Review Equipment as Needs Change](04-trying-and-reviewing-equipment-as-needs-change.md)** — use a goal-led trial and planned review.
 
+### Optional Module 13 review crossword
+
+Review Lessons 39–42 with the module crossword. The easy edition includes a word bank.
+
+<div class="lesson-puzzle-preview">
+<a class="puzzle-card" href="{{ '/puzzles/' | relative_url }}?collection=crosswords&amp;puzzle=module-13-review" aria-label="Browse Module 13 review crossword"><img src="{{ '/assets/puzzles/thumbnails/fnd-education-module-13-review-m13-normal.svg' | relative_url }}" alt="Preview of Module 13 review crossword grid" loading="lazy" decoding="async"><span>FND Education — Module 13 Review</span></a>
+<div class="puzzle-downloads" role="group" aria-label="Module 13 review crossword PDFs">
+<a href="{{ '/assets/puzzles/crosswords/Module-13/fnd-education-module-13-review-m13-easy.pdf' | relative_url }}" target="_blank" rel="noopener">Easy</a>
+<a href="{{ '/assets/puzzles/crosswords/Module-13/fnd-education-module-13-review-m13-normal.pdf' | relative_url }}" target="_blank" rel="noopener">Normal</a>
+<a href="{{ '/assets/puzzles/crosswords/Module-13/fnd-education-module-13-review-m13-answer-key.pdf' | relative_url }}" target="_blank" rel="noopener">Answer key</a>
+</div>
+<p class="puzzle-status">PDFs open in a new tab.</p>
+</div>
+
 > **Inside each page:** [Person with FND](01-adapting-personal-care-and-household-tasks.md#for-the-person-with-fnd) · [Supporters](01-adapting-personal-care-and-household-tasks.md#for-family-friends-and-other-supporters) · [Clinicians](01-adapting-personal-care-and-household-tasks.md#for-clinicians-and-the-care-team) · [Research](01-adapting-personal-care-and-household-tasks.md#research-and-sources)
 >
 > Every page in this module uses these same four main sections.
@@ -30,7 +44,7 @@ Clinical guidance supports individual occupational assessment. Falls research al
 <!-- NAV-CONTEXT:START -->
 **Continue:** [Start with Adapt Personal Care and Household Tasks](01-adapting-personal-care-and-household-tasks.md)
 
-**Navigate:** [← Module 16](../module-12-psychological-treatment-without-blame/README.md) · [Course](../README.md) · [Site Map](../../SITEMAP.md)
+**Navigate:** [← Module 12](../module-12-psychological-treatment-without-blame/README.md) · [Course](../README.md) · [Site Map](../../SITEMAP.md)
 <!-- NAV-CONTEXT:END -->
 
 ***
@@ -44,4 +58,4 @@ Clinical guidance supports individual occupational assessment. Falls research al
 
 This overview still needs review by people with FND, occupational therapists, physiotherapists and accessibility specialists.
 
-*Plain-language draft and research package prepared: September 8, 2026 · Clinical review pending*
+*Last updated: December 28, 2026*

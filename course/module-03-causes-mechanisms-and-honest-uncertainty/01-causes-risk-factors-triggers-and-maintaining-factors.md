@@ -4,7 +4,7 @@
 
 # Causes, Risk Factors, Triggers, and Maintaining Factors
 
-> **Working draft:** Human authored revision; editorial and evidence audits completed. Clinical review pending. [Contributors and reviewers](https://fndeducationproject.org/contact/) are welcome.
+> **Working draft:** Human authored revision; prior editorial and evidence audits completed. Targeted editorial and evidence review of revised Person and Supporter sections completed December 17, 2026. Clinical review pending. [Contributors and reviewers](https://fndeducationproject.org/contact/) are welcome.
 
 This lesson explores why FND may begin, how symptoms may happen, and what can affect them today. Learn how causes, risk factors, triggers and current influences differ.
 
@@ -18,41 +18,15 @@ This lesson explores why FND may begin, how symptoms may happen, and what can af
 ## For the Person With FND
 {: #for-the-person-with-fnd .shareable }
 
-### Why did my FND begin?
+### Why did I develop FND?
 
-You may have questions such as:
+Perhaps you've spent quite a bit of time trying to answer that question.
 
-Could an illness have played a part? What may explain movement difficulties when my muscles can still work? How are functional seizures related to, or different from, panic attacks?
+You might remember having an injury or being quite ill. Perhaps you've even wondered whether something from your childhood played a part.
 
-These questions matter. Research has taught us a lot about FND, and researchers are still building a fuller explanation of each person’s experience.
+Or maybe you were simply going about your life when something unexpectedly changed.
 
-This lesson separates two big questions:
-
-- What may have played a part when my FND began?
-
-- What may be affecting my symptoms now?
-
-Keeping these questions separate can make FND easier to understand. [Lesson 8](02-brain-networks-prediction-attention-and-agency.md) will look more closely at the different ways the nervous system may be involved.
-
-### What is a cause?
-
-A cause is something that helps bring about an outcome. To identify a cause, researchers look at what happened first and seek evidence that it contributed.
-
-Imagine a person who first develops one or more FND symptoms while they have an infection.
-
-The infection came before the symptoms. It may have been a trigger—an event linked closely to the start of symptoms.
-
-The timing gives us a clue. Evidence that the infection contributed would be needed to identify it as a cause.
-
-**Key idea:** What happened first is an important clue. Evidence helps us decide what role it may have played.
-
-### What is a mechanism?
-
-A mechanism is a process that produces a symptom. Different symptoms may involve different mechanisms. The term answers the question: How might this symptom happen?
-
-Researchers are studying whether changes in the way brain networks work together may help explain some FND symptoms. This research may teach us about mechanisms. Understanding the cause of one person’s FND also requires evidence from that person’s experience and assessment. (*citations* [1](#citation-1), [2](#citation-2))
-
-A trigger and a mechanism answer different questions. A trigger is connected with when one or more symptoms began. A mechanism describes how a particular symptom may happen.
+Wouldn't it be wonderful if we could look inside our brain and see exactly what's happening?
 
 <figure class="image-60center" markdown="1">
 
@@ -62,51 +36,97 @@ A trigger and a mechanism answer different questions. A trigger is connected wit
 
 </figure>
 
+Researchers are working towards a better understanding of FND. As we explore some of their findings, we'll come across several terms that describe different ways something might influence our health.
+
+### What is a cause?
+
+> **Cause:** Something that contributes to bringing about a particular outcome.
+
+Imagine you first experience functional symptoms while recovering from an infection.
+
+It's quite reasonable to wonder whether the infection had something to do with the development of your FND.
+
+You know when you were ill. You know when your symptoms began.
+
+What you may not know is whether the infection actually contributed to your developing FND.
+
+Sometimes we have more information about *when* something happened than *why* it happened.
+
 ### What is a risk factor?
 
-A risk factor is something linked with a greater chance of developing a condition in a group of people.
+Imagine walking along an icy pavement.
 
-A risk factor describes a pattern across a group. Each person can have a different mix of risk factors, symptoms and experiences, so individual evidence is needed to understand its possible role. (*citations* [1](#citation-1), [2](#citation-2))
+You're more likely to slip on it than you would be on a dry pavement.
 
-**Main question:** What do we know about how my FND began, and what are we still learning?
+But some people will walk across the ice without slipping, and people can fall on dry pavements, too.
 
-### Can FND begin in different ways?
+> **Risk factor:** Something associated with a greater chance of developing a condition or experiencing a particular outcome.
 
-Yes. Some people first notice one or more symptoms during an illness, after an injury, or near a stressful time. Other people remember an ordinary period with no clear change around the start. (*citations* [1](#citation-1), [2](#citation-2), [4](#citation-4))
+Researchers have identified several possible risk factors for FND by studying groups of people, but people with FND do not necessarily share the same risk factors.
 
-One community member described a new symptom this way:
+For instance, psychological stress or trauma may be relevant to some people, while others develop FND without either being identified in their history. (*citations* [1](#citation-1), [2](#citation-2), [4](#citation-4))
 
-> “This tremor just came out of nowhere.”
+### What is a trigger?
 
-— *Lived experience (excerpt):* the writer described a new tremor after earlier symptoms had improved. [Read the public source](https://www.reddit.com/r/FND/comments/1dde4p6/my_journey_with_functional_neurological_disorder/).
+We often use the word *trigger* when something appears to bring on a symptom.
 
-Stress and trauma can matter for some people. People can develop FND with or without a history of stress or trauma. Each person’s history can be different. (*citations* [1](#citation-1), [2](#citation-2))
+For example, someone might notice that spending time in a noisy environment is often followed by a functional seizure.
 
-Your symptoms and experiences are real while understanding of how they began continues to develop.
+> **Trigger:** Something that may set off a symptom or an episode.
 
-### What may be affecting my symptoms now?
-
-Return to the person who noticed one or more symptoms during an infection.
-
-Months later, the infection has cleared. The person notices that better sleep helps with some symptoms or daily activities.
-
-Sleep may be affecting their experience now. The cause of their FND remains a separate question.
-
-A [maintaining factor](../../glossary/README.md#predisposing-precipitating-perpetuating-and-protective-factors) is something that may help a symptom or difficulty continue after it has begun.
-
-Pain may be a maintaining factor for one person. Migraine may matter for another. These may also be separate health concerns that deserve care of their own. (*citations* [5](#citation-5), [6](#citation-6))
-
-Some people describe [sensory overload](../../reference/biopsychosocial-experiences/05-unpredictability-overload-and-trusting-your-body.md) affecting certain symptoms or daily activities. Each person can have a different pattern.
-
-Another community member wrote:
+One person with FND described their experience:
 
 > “My FND symptoms, especially risk of seizures, get worse around sensory overload.”
 
+*Figure 1. Individual experience, excerpt.* (*citation* [8](#citation-8))
+
 — *Lived experience (excerpt):* the writer described their own pattern. Other people may experience different symptoms, triggers or responses. [Read the public source](https://www.reddit.com/r/FND/comments/1bpx5du/comment/kwymlh2/).
 
-Some people notice clear patterns in one or more symptoms. Other people experience symptoms that change in less predictable ways. Both experiences deserve care.
+The person has noticed something that affects their symptoms.
 
-**Main question:** What could make my symptoms or daily life easier today?
+However, knowing that loud sounds may bring on their seizures doesn't necessarily tell us anything about why they originally developed FND. A possible trigger may be associated with the first onset of symptoms or with episodes that occur later.
+
+Other people may have difficulty identifying any triggers at all.
+
+As another person with FND described the appearance of a new symptom:
+
+> “This tremor just came out of nowhere.”
+
+*Figure 2. Individual experience, excerpt.* (*citation* [9](#citation-9))
+
+— *Lived experience (excerpt):* the writer described a new tremor after earlier symptoms had improved. [Read the public source](https://www.reddit.com/r/FND/comments/1dde4p6/my_journey_with_functional_neurological_disorder/).
+
+Sometimes that's simply what it feels like!
+
+### What is a mechanism?
+
+Let's return to our example of someone experiencing functional seizures around loud sounds.
+
+We have a number of questions we'd like to answer.
+
+Why does sound affect this person? What's happening in their nervous system? How does that lead to a seizure?
+
+> **Mechanism:** The process through which something happens.
+
+Researchers are investigating how different parts of the brain work together and how changes in that communication might produce functional symptoms. (*citations* [1](#citation-1), [2](#citation-2))
+
+We'll explore some of this research in [our next lesson](02-brain-networks-prediction-attention-and-agency.md).
+
+### What is a maintaining factor?
+
+Remember the person whose FND symptoms began around the time they had an infection?
+
+It's now several months later. The infection has cleared, but their functional symptoms remain.
+
+They've noticed that their symptoms tend to be worse when they're not sleeping well.
+
+> **[Maintaining factor](../../glossary/README.md#predisposing-precipitating-perpetuating-and-protective-factors):** Something that may contribute to a symptom or difficulty continuing after it has begun.
+
+Pain, sleep difficulties or other health conditions may play a part in someone's ongoing difficulties. They may also deserve care in their own right. (*citations* [5](#citation-5), [6](#citation-6))
+
+Being able to identify something that is making your life more difficult now can be helpful, even if it had nothing to do with how your FND began.
+
+### Putting it all together
 
 <figure class="image-60center" markdown="1">
 
@@ -116,15 +136,27 @@ Some people notice clear patterns in one or more symptoms. Other people experien
 
 </figure>
 
-### Can treatment help while the cause is still being understood?
+Suppose you've developed FND and, over time, you've started to recognize some of the things that happen before, during and after certain symptoms.
 
-Yes. Care can focus on the symptoms and activities that matter to you now while understanding of the original cause continues to develop.
+You'll begin to see that these experiences can have quite different meanings.
 
-For example, treating [migraine](../../reference/co-occurring-conditions/01-migraine.md) may make daily life easier for a person who has both migraine and FND. Improvement is useful evidence about what helps that person now, while the original cause remains a separate question. (*citation* [6](#citation-6))
+Something that happens beforehand might be a trigger, or it might be an early warning that an episode is beginning.
 
-Researchers are studying how brain activity, signalling and chemistry may be involved in different functional symptoms. [Lesson 8 explores this research, including brain chemistry](02-brain-networks-prediction-attention-and-agency.md#could-the-chemicals-in-my-brain-have-changed), and what its findings may mean.
+Something that happens afterwards might be a consequence of the episode.
 
-**Key idea:** Useful care can begin now, while your personal explanation continues to develop.
+As you continue through this course, we'll explore how recognizing some of these patterns can be useful in everyday life. You can also read about [sensory overload and unpredictability](../../reference/biopsychosocial-experiences/05-unpredictability-overload-and-trusting-your-body.md) in the Reference Library.
+
+### Can I get better without knowing what caused my FND?
+
+Yes, improvement is possible.
+
+Perhaps you experience both [migraine](../../reference/co-occurring-conditions/01-migraine.md) and FND. Finding an effective treatment for your migraines might make it easier to participate in activities you enjoy. (*citation* [6](#citation-6))
+
+You haven't necessarily discovered what caused your FND.
+
+But you've improved something that matters to you.
+
+There are many such possibilities that we can explore while researchers continue to investigate FND. [Lesson 8 explores some of this research, including brain chemistry](02-brain-networks-prediction-attention-and-agency.md#could-the-chemicals-in-my-brain-have-changed).
 
 ### Something to think about
 
@@ -186,71 +218,65 @@ Choose the preview to open the printable PDF in a new tab or window. Select land
 ## For Family, Friends, and Other Supporters
 {: #for-family-friends-and-other-supporters .shareable }
 
-### Why the question matters
+### Trying to make sense of what happened
 
-A person with FND may be trying to understand what happened to their body. A clear explanation can help them feel believed and more prepared to take part in their care.
+Imagine two friends talking about someone they know who has FND.
 
-Sometimes there is no complete answer yet. In that space, family members or friends may form explanations based on an illness, an injury, stress or a past experience.
+"When did all this begin?"
 
-These ideas may come from care and concern. It is still helpful to separate what is known from what is possible.
+"A few years ago. That's when he had a nervous breakdown."
 
-In the earlier example, the person first noticed symptoms during an infection. The timing is known; the infection’s possible role is still being understood.
+"Oh, I didn't realize it was a psychological illness."
 
-This distinction can protect the person from feeling blamed or pressured to accept an explanation that has not been established. It can also help supporters share accurate information with the care team.
+"Well, he's been diagnosed with FND."
 
-A useful starting point is curiosity:
+Neither friend intended to misrepresent his illness. Yet, in just a few sentences, an assumption about his medical history has become an explanation for his neurological disorder.
 
-- “What have you been told so far?”
+Imagine how he might feel if he overheard that conversation.
 
-- “Which parts make sense, and which parts are still unclear?”
+What one friend thought was a reasonable description of a difficult period in his life has given the other friend quite a different understanding of his condition.
 
-Curious questions give the person room to describe their own understanding and decide what support would be useful.
+When we describe someone's experiences, there can be quite a difference between what we witnessed and how we interpreted it.
 
-### Understanding the beginning and the present
+### Remembering what happened
 
-Two separate questions can guide supportive conversations.
+You may have valuable information about the circumstances surrounding someone's first symptoms.
 
-#### What happened near the beginning?
+Perhaps you remember an injury, an illness or a change that the person themselves has difficulty remembering.
 
-In the continuing example, dates of the infection, the first symptoms and medical appointments may help the clinician understand the timeline.
+That information might be useful when discussing their medical history.
 
-A supporter may remember details that the person missed or found difficult to record. Sharing those details—with the person’s permission—can strengthen the history available to the care team.
+You can describe what happened and when their symptoms began without necessarily offering an explanation for why those symptoms developed.
 
-#### What affects the person now?
+And, of course, it's worth asking whether they'd like you to share that information with their doctor.
 
-Later, the infection has cleared. The person notices that better sleep helps with some symptoms or daily activities.
+### Understanding what's happening now
 
-This present-day pattern can guide practical support. For example, a calmer evening routine may make rest easier if that is something the person wants to try.
+Suppose your friend has discovered that he finds it particularly difficult to spend time in noisy restaurants.
 
-Another person may find that migraine care, quieter surroundings or planned breaks are more relevant. FND symptoms and helpful supports vary from person to person.
+You might suggest meeting somewhere quieter.
 
-Understanding what helps now can improve comfort, access and participation. It also keeps current care separate from theories about how FND began.
+If that makes your outings together more enjoyable, you've discovered something useful.
 
-### Why changes in symptoms matter
+You haven't necessarily learned anything about why he developed FND, but you've learned a little more about how it affects him today.
 
-Symptoms can vary across people and can also change over time.
+Over time, you may discover other things that make your time together more comfortable and enjoyable. Some may seem quite surprising, and others may change as his symptoms change. (*citations* [1](#citation-1), [6](#citation-6))
 
-A change may offer useful information about sleep, pain, sensory demands, activity or another health concern. It reflects the person’s current experience rather than their effort or willpower. (*citations* [1](#citation-1), [6](#citation-6))
+You don't have to find an explanation for all of them.
 
-Noticing patterns together may help the person explain their experience at appointments. It may also help the care team choose which concerns to assess or address first.
+### Being comfortable with unanswered questions
 
-### Supporting clearer conversations with clinicians
+It can be difficult to accept that there may not yet be a complete explanation for someone's illness.
 
-Some people find appointments tiring or cognitively demanding. A trusted supporter can make information easier to follow when the person welcomes that help.
+Imagine how much more frustrating that must be for the person living with it.
 
-Questions such as these can organize the conversation:
+There may be questions they've asked themselves hundreds of times.
 
-- “What do we understand about how these symptoms may happen?”
+Sometimes the greatest relief you can offer is simply being someone who doesn't need them to have all the answers.
 
-- “Which parts of the explanation are well supported, and which are still being studied?”
+If they would appreciate your help during a medical appointment, you can write down the questions they want to ask and the answers they're given.
 
-- “What could help with the symptoms or activities that matter most right now?”
-
-These questions separate current knowledge, developing research and practical care. That separation can make the plan easier to understand and remember.
-
-Listening first keeps the person’s goals at the centre. With permission, a supporter may help take notes, check understanding or remember the next step.
-
-New or substantially different symptoms are important to have medically assessed. This allows the care team to consider FND alongside any other health concern that may need attention.
+New or substantially changed symptoms still deserve appropriate medical assessment rather than automatically being assumed to be FND.
 
 ---
 [For the Person With FND](#for-the-person-with-fnd)<br>
@@ -374,14 +400,16 @@ The pain and migraine reviews support attention to overlap and accompanying cond
 
 ### Citation table
 
-| Citation | Full citation |
-|---|---|
-| <a id="citation-1"></a>**[1]** | Espay AJ, Aybek S, Carson A, et al. Current concepts in diagnosis and treatment of functional neurological disorders. *JAMA Neurology*. 2018;75(9):1132–1141. [FND-CIT-0002](../../research/citation-index.md#fnd-cit-0002). [https://doi.org/10.1001/jamaneurol.2018.1264](https://doi.org/10.1001/jamaneurol.2018.1264) |
-| <a id="citation-2"></a>**[2]** | Hallett M, Aybek S, Dworetzky BA, McWhirter L, Staab JP, Stone J. Functional neurological disorder: new subtypes and shared mechanisms. *The Lancet Neurology*. 2022;21(6):537–550. [FND-CIT-0003](../../research/citation-index.md#fnd-cit-0003). [https://doi.org/10.1016/S1474-4422(21)00422-1](https://doi.org/10.1016/S1474-4422(21)00422-1) |
-| <a id="citation-3"></a>**[3]** | Pick S, Goldstein LH, Perez DL, Nicholson TR. Emotional processing in functional neurological disorder: a review, biopsychosocial model and research agenda. *Journal of Neurology, Neurosurgery & Psychiatry*. 2019;90(6):704–711. [FND-CIT-0005](../../research/citation-index.md#fnd-cit-0005). [https://doi.org/10.1136/jnnp-2018-319201](https://doi.org/10.1136/jnnp-2018-319201) |
-| <a id="citation-4"></a>**[4]** | Butler M, Shipston-Sharman O, Seynaeve M, et al. International online survey of 1048 individuals with functional neurological disorder. *European Journal of Neurology*. 2021;28(11):3591–3602. [FND-CIT-0014](../../research/citation-index.md#fnd-cit-0014). [https://doi.org/10.1111/ene.15018](https://doi.org/10.1111/ene.15018) |
-| <a id="citation-5"></a>**[5]** | Steinruecke M, Mason I, Keen M, McWhirter L, Carson AJ, Stone J, Hoeritzauer I. Pain and functional neurological disorder: a systematic review and meta-analysis. *Journal of Neurology, Neurosurgery & Psychiatry*. 2024;95(9):874–885. [FND-CIT-0015](../../research/citation-index.md#fnd-cit-0015). [https://doi.org/10.1136/jnnp-2023-332810](https://doi.org/10.1136/jnnp-2023-332810) |
-| <a id="citation-6"></a>**[6]** | Stone J, Coebergh J, Khoja L, Butler M, Nicholson TR, Dodick DW. Migraine and functional neurological disorder (FND)—a review of comorbidity and potential overlap. *Brain Communications*. 2025;7(4):fcaf288. [FND-CIT-0049](../../research/citation-index.md#fnd-cit-0049). [https://doi.org/10.1093/braincomms/fcaf288](https://doi.org/10.1093/braincomms/fcaf288) |
-| <a id="citation-7"></a>**[7]** | Paredes-Echeverri S, Maggio J, Bègue I, Pick S, Nicholson TR, Perez DL. Autonomic, endocrine, and inflammation profiles in functional neurological disorder: a systematic review and meta-analysis. *Journal of Neuropsychiatry and Clinical Neurosciences*. 2022;34(1):30–43. [FND-CIT-0064](../../research/citation-index.md#fnd-cit-0064). [https://doi.org/10.1176/appi.neuropsych.21010025](https://doi.org/10.1176/appi.neuropsych.21010025) |
+| Citation | Figure | Full citation |
+|---|---|---|
+| <a id="citation-1"></a>**[1]** | — | Espay AJ, Aybek S, Carson A, et al. Current concepts in diagnosis and treatment of functional neurological disorders. *JAMA Neurology*. 2018;75(9):1132–1141. [FND-CIT-0002](../../research/citation-index.md#fnd-cit-0002). [https://doi.org/10.1001/jamaneurol.2018.1264](https://doi.org/10.1001/jamaneurol.2018.1264) |
+| <a id="citation-2"></a>**[2]** | — | Hallett M, Aybek S, Dworetzky BA, McWhirter L, Staab JP, Stone J. Functional neurological disorder: new subtypes and shared mechanisms. *The Lancet Neurology*. 2022;21(6):537–550. [FND-CIT-0003](../../research/citation-index.md#fnd-cit-0003). [https://doi.org/10.1016/S1474-4422(21)00422-1](https://doi.org/10.1016/S1474-4422(21)00422-1) |
+| <a id="citation-3"></a>**[3]** | — | Pick S, Goldstein LH, Perez DL, Nicholson TR. Emotional processing in functional neurological disorder: a review, biopsychosocial model and research agenda. *Journal of Neurology, Neurosurgery & Psychiatry*. 2019;90(6):704–711. [FND-CIT-0005](../../research/citation-index.md#fnd-cit-0005). [https://doi.org/10.1136/jnnp-2018-319201](https://doi.org/10.1136/jnnp-2018-319201) |
+| <a id="citation-4"></a>**[4]** | — | Butler M, Shipston-Sharman O, Seynaeve M, et al. International online survey of 1048 individuals with functional neurological disorder. *European Journal of Neurology*. 2021;28(11):3591–3602. [FND-CIT-0014](../../research/citation-index.md#fnd-cit-0014). [https://doi.org/10.1111/ene.15018](https://doi.org/10.1111/ene.15018) |
+| <a id="citation-5"></a>**[5]** | — | Steinruecke M, Mason I, Keen M, McWhirter L, Carson AJ, Stone J, Hoeritzauer I. Pain and functional neurological disorder: a systematic review and meta-analysis. *Journal of Neurology, Neurosurgery & Psychiatry*. 2024;95(9):874–885. [FND-CIT-0015](../../research/citation-index.md#fnd-cit-0015). [https://doi.org/10.1136/jnnp-2023-332810](https://doi.org/10.1136/jnnp-2023-332810) |
+| <a id="citation-6"></a>**[6]** | — | Stone J, Coebergh J, Khoja L, Butler M, Nicholson TR, Dodick DW. Migraine and functional neurological disorder (FND)—a review of comorbidity and potential overlap. *Brain Communications*. 2025;7(4):fcaf288. [FND-CIT-0049](../../research/citation-index.md#fnd-cit-0049). [https://doi.org/10.1093/braincomms/fcaf288](https://doi.org/10.1093/braincomms/fcaf288) |
+| <a id="citation-7"></a>**[7]** | — | Paredes-Echeverri S, Maggio J, Bègue I, Pick S, Nicholson TR, Perez DL. Autonomic, endocrine, and inflammation profiles in functional neurological disorder: a systematic review and meta-analysis. *Journal of Neuropsychiatry and Clinical Neurosciences*. 2022;34(1):30–43. [FND-CIT-0064](../../research/citation-index.md#fnd-cit-0064). [https://doi.org/10.1176/appi.neuropsych.21010025](https://doi.org/10.1176/appi.neuropsych.21010025) |
+| <a id="citation-8"></a>**[8]** | Figure 1 | Public first-person [r/FND comment](https://www.reddit.com/r/FND/comments/1bpx5du/comment/kwymlh2/). Excerpt from a longer sentence about overload and overwhelm. Individual experience only. [FND-CIT-0364](../../research/citation-index.md#fnd-cit-0364). |
+| <a id="citation-9"></a>**[9]** | Figure 2 | Public first-person [r/FND account](https://www.reddit.com/r/FND/comments/1dde4p6/my_journey_with_functional_neurological_disorder/). Excerpt from a longer statement about no apparent trigger. Individual experience only. [FND-CIT-0365](../../research/citation-index.md#fnd-cit-0365). |
 
-*Human-authored revision: October 19, 2026 · Evidence and editorial audits completed: October 20, 2026 · Clinical review pending*
+*Human-authored revision: October 19, 2026 · Prior evidence and editorial audits completed: October 20, 2026 · Targeted editorial and evidence review of revised Person and Supporter sections: December 17, 2026 · Clinical review pending*

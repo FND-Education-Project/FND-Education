@@ -8,6 +8,9 @@ If a document becomes reader-ready, move it out of `_internal` into the appropri
 
 ## Course editorial handoffs
 
+- [Module 13 editorial handoff](course/module-13-daily-living-accessibility-equipment-editorial-handoff-2026-11-22.md) — authored audience approval history and audit decisions.
+- [Module 13 Audit 1](course/module-13-audit-01-editorial-findings-2026-12-18.md) — editorial findings, resolution and focused evidence-check handoff.
+
 - [Thought, Heart, and Activity authoring standard](course/thought-heart-activity-authoring-standard.md) — the course-wide teaching aim, safe CBT-informed reflection and per-lesson maintenance rule.
 - [Thought, Heart, and Activity inventory](course/thought-heart-activity-inventory.md)
 - [Thought, Heart, and Activity harmonization verification](course/thought-heart-activity-harmonization-verification-2026-11-19.md) — full 35-lesson prerequisite and symptom-inclusion checks, coordinated wording updates, and preservation results. — exact collected Person questions and activities for all 59 lessons, with approval-stage distinctions and initial editorial assessment.
