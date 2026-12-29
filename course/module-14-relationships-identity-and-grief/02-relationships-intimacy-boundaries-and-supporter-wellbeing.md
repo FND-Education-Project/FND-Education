@@ -1,10 +1,10 @@
 <!-- NAV-BREADCRUMB:START -->
-[Home](../../README.md) › [Course](../README.md) › Part Five: Living With FND › [Module 18](README.md) › **Relationships, Intimacy, and Boundaries**
+[Home](../../README.md) › [Course](../README.md) › Part Four: Treatment and Living With FND › [Module 14](README.md) › **Relationships, Intimacy, and Boundaries**
 <!-- NAV-BREADCRUMB:END -->
 
 # Relationships, Intimacy, and Boundaries
 
-> **Editorial status:** All three audience sections, including the Person's Thought–Heart–Activity reflections, are project-lead-approved for editorial preservation. Evidence, clinical, safeguarding and accessibility review are pending.
+> **Working draft:** All three audience sections are human authored and project-lead-approved, including the Person reflections. Evidence review, independent clinical review, safeguarding review, and full assistive-technology acceptance pending.
 
 Illness can change who does what, how people communicate and what closeness feels possible. Love does not remove the need for consent or boundaries.
 
@@ -128,6 +128,14 @@ She appreciated his help, but lately she had begun feeling more like someone Ell
 
 She wanted to feel attractive to him. She hadn't been feeling particularly attractive herself.
 
+<figure class="image-60center" markdown="1">
+
+![Elliot fastens the back of Jenna’s blouse as her reflection looks worried.](../../assets/images/lesson-44-illustration.png)
+
+<figcaption>Jenna wondered how Elliot saw her now.</figcaption>
+
+</figure>
+
 One participant in a 2025 study described how her relationship with her husband had changed after he became her caregiver:
 
 > “we now see each other in a completely different light.” (*citation* [6](#citation-6))
@@ -207,6 +215,28 @@ How might being repeatedly corrected by someone affect your confidence, even whe
 Think of one way you would like other people to communicate with you when you're having difficulty expressing yourself. You don't have to discuss it with anyone today.
 
 *If you'd like to learn more about Elliot's experience, you're welcome to continue reading the story in the [Supporter section below](#for-family-friends-and-other-supporters).*
+
+
+### Optional crossword
+
+Revisit the lesson with a crossword. The easy edition includes a word bank.
+
+<div class="lesson-puzzle-preview">
+<a class="puzzle-card" href="{{ '/puzzles/' | relative_url }}?collection=crosswords&amp;puzzle=lesson-44" aria-label="Browse Lesson 44 crossword"><img src="{{ '/assets/puzzles/thumbnails/relationships-intimacy-and-boundaries-m14-44-normal.svg' | relative_url }}" alt="Preview of Lesson 44 crossword grid" loading="lazy" decoding="async"><span>Relationships, Intimacy, and Boundaries</span></a>
+<div class="puzzle-downloads" role="group" aria-label="Lesson 44 crossword PDFs">
+<a href="{{ '/assets/puzzles/crosswords/Module-14-Lesson-44/relationships-intimacy-and-boundaries-m14-44-easy.pdf' | relative_url }}" target="_blank" rel="noopener">Easy</a>
+<a href="{{ '/assets/puzzles/crosswords/Module-14-Lesson-44/relationships-intimacy-and-boundaries-m14-44-normal.pdf' | relative_url }}" target="_blank" rel="noopener">Normal</a>
+<a href="{{ '/assets/puzzles/crosswords/Module-14-Lesson-44/relationships-intimacy-and-boundaries-m14-44-answer-key.pdf' | relative_url }}" target="_blank" rel="noopener">Answer key</a>
+</div>
+<p class="puzzle-status">PDFs open in a new tab.</p>
+</div>
+
+### Optional colouring activity
+
+<a href="{{ '/assets/puzzles/colouring/lesson-44-coloring-book.pdf' | relative_url }}" target="_blank" rel="noopener" title="Opens PDF in a new tab"><img src="{{ '/assets/puzzles/colouring/lesson-44-coloring-book.png' | relative_url }}" alt="Preview of the Lesson 44 printable colouring illustration" style="width:180px;max-width:100%;height:auto;" loading="lazy" decoding="async"></a>
+
+<a href="{{ '/assets/puzzles/colouring/lesson-44-coloring-book.pdf' | relative_url }}" target="_blank" rel="noopener">Open the Lesson 44 colouring PDF (new tab)</a>, or <a href="{{ '/puzzles/' | relative_url }}?collection=colouring&amp;puzzle=lesson-44">browse the colouring collection</a>.
+
 
 ***
 [For the Person With FND](#for-the-person-with-fnd)<br>
@@ -499,4 +529,4 @@ For Daniel, therapy may provide something he has gradually lost in other areas o
 
 This page still needs review by people with FND, partners, sexual-health clinicians, safeguarding specialists and relationship counsellors.
 
-*Plain-language draft and research package prepared: September 8, 2026 · Clinical review pending*
+*Last updated: December 29, 2026*

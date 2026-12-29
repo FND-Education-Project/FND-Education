@@ -36,9 +36,133 @@ Choose a collection, module and lesson. These optional activities offer a lighte
 
 [Crosswords](#crosswords) · [Colouring pages](#colouring-pages) · [Course](../../course/README.md)
 
-**Jump to a crossword:** [Lesson 15](#lesson-15-crossword) · [Lesson 16](#lesson-16-crossword) · [Lesson 17](#lesson-17-crossword) · [Module 4 review](#module-4-review-crossword) · [Module 5 review](#module-5-review-crossword) · [Module 6 review](#module-6-review-crossword) · [Lesson 12](#lesson-12-crossword) · [Lesson 13](#lesson-13-crossword) · [Lesson 14](#lesson-14-crossword) · [Lesson 1](#what-is-fnd) · [Lesson 2](#biopsychosocial-what) · [Lesson 3](#recovery) · [Lesson 4](#available-capacity) · [Lesson 5](#positive-signs) · [Lesson 6](#tests-and-coexisting-conditions) · [Lesson 7](#causes-risk-factors-and-triggers) · [Lesson 8](#brain-networks-prediction-attention-and-agency) · [Lesson 9](#physical-psychological-and-social-factors) · [Lesson 10](#making-sense-of-your-symptoms) · [Lesson 11](#building-your-symptom-map) · [Module 1 review](#module-1-review-crossword) · [Module 2 review](#module-2-review-crossword) · [Module 3 review](#module-3-review-crossword) · [Lesson 18](#lesson-18-crossword) · [Lesson 19](#lesson-19-crossword) · [Lesson 20](#lesson-20-crossword) · [Lesson 21](#lesson-21-crossword) · [Lesson 22](#lesson-22-crossword) · [Lesson 23](#lesson-23-crossword) · [Module 7 review](#module-7-review-crossword) · [Lesson 24](#lesson-24-crossword) · [Lesson 25](#lesson-25-crossword) · [Lesson 26](#lesson-26-crossword) · [Module 8 review](#module-8-review-crossword) · [Lesson 27](#lesson-27-crossword) · [Lesson 28](#lesson-28-crossword) · [Lesson 29](#lesson-29-crossword) · [Module 9 review](#module-9-review-crossword) · [Lesson 30](#lesson-30-crossword) · [Lesson 31](#lesson-31-crossword) · [Lesson 32](#lesson-32-crossword) · [Module 10 review](#module-10-review-crossword) · [Lesson 36](#lesson-36-crossword) · [Lesson 37](#lesson-37-crossword) · [Lesson 38](#lesson-38-crossword) · [Module 12 review](#module-12-review-crossword)
+**Jump to a crossword:** [Lesson 15](#lesson-15-crossword) · [Lesson 16](#lesson-16-crossword) · [Lesson 17](#lesson-17-crossword) · [Module 4 review](#module-4-review-crossword) · [Module 5 review](#module-5-review-crossword) · [Module 6 review](#module-6-review-crossword) · [Lesson 12](#lesson-12-crossword) · [Lesson 13](#lesson-13-crossword) · [Lesson 14](#lesson-14-crossword) · [Lesson 1](#what-is-fnd) · [Lesson 2](#biopsychosocial-what) · [Lesson 3](#recovery) · [Lesson 4](#available-capacity) · [Lesson 5](#positive-signs) · [Lesson 6](#tests-and-coexisting-conditions) · [Lesson 7](#causes-risk-factors-and-triggers) · [Lesson 8](#brain-networks-prediction-attention-and-agency) · [Lesson 9](#physical-psychological-and-social-factors) · [Lesson 10](#making-sense-of-your-symptoms) · [Lesson 11](#building-your-symptom-map) · [Module 1 review](#module-1-review-crossword) · [Module 2 review](#module-2-review-crossword) · [Module 3 review](#module-3-review-crossword) · [Lesson 18](#lesson-18-crossword) · [Lesson 19](#lesson-19-crossword) · [Lesson 20](#lesson-20-crossword) · [Lesson 21](#lesson-21-crossword) · [Lesson 22](#lesson-22-crossword) · [Lesson 23](#lesson-23-crossword) · [Module 7 review](#module-7-review-crossword) · [Lesson 24](#lesson-24-crossword) · [Lesson 25](#lesson-25-crossword) · [Lesson 26](#lesson-26-crossword) · [Module 8 review](#module-8-review-crossword) · [Lesson 27](#lesson-27-crossword) · [Lesson 28](#lesson-28-crossword) · [Lesson 29](#lesson-29-crossword) · [Module 9 review](#module-9-review-crossword) · [Lesson 30](#lesson-30-crossword) · [Lesson 31](#lesson-31-crossword) · [Lesson 32](#lesson-32-crossword) · [Module 10 review](#module-10-review-crossword) · [Lesson 36](#lesson-36-crossword) · [Lesson 37](#lesson-37-crossword) · [Lesson 38](#lesson-38-crossword) · [Module 12 review](#module-12-review-crossword) · [Lesson 39](#lesson-39-crossword) · [Lesson 40](#lesson-40-crossword) · [Lesson 41](#lesson-41-crossword) · [Module 13 review](#module-13-review-crossword) · [Lesson 43](#lesson-43-crossword) · [Lesson 44](#lesson-44-crossword) · [Lesson 45](#lesson-45-crossword) · [Module 14 review](#module-14-review-crossword)
 
 
+
+## Module 13 activities
+
+<span id="lesson-39-crossword"></span>
+
+### Adapt Personal Care and Household Tasks — crosswords
+
+<img src="{{ '/assets/puzzles/thumbnails/adapt-personal-care-and-household-tasks-m13-39-normal.svg' | relative_url }}" alt="Preview of Lesson 39 crossword" style="width:180px;max-width:100%;height:auto;" loading="lazy" decoding="async">
+
+<a href="{{ '/assets/puzzles/crosswords/Module-13-Lesson-39/adapt-personal-care-and-household-tasks-m13-39-easy.pdf' | relative_url }}" target="_blank" rel="noopener">Easy PDF (new tab)</a> · <a href="{{ '/assets/puzzles/crosswords/Module-13-Lesson-39/adapt-personal-care-and-household-tasks-m13-39-normal.pdf' | relative_url }}" target="_blank" rel="noopener">Normal PDF (new tab)</a> · <a href="{{ '/assets/puzzles/crosswords/Module-13-Lesson-39/adapt-personal-care-and-household-tasks-m13-39-answer-key.pdf' | relative_url }}" target="_blank" rel="noopener">Answer key PDF (new tab)</a>
+
+<span id="lesson-39-colouring"></span>
+
+### Adapt Personal Care and Household Tasks — colouring
+
+<a href="{{ '/assets/puzzles/colouring/lesson-39-coloring-book.pdf' | relative_url }}" target="_blank" rel="noopener"><img src="{{ '/assets/puzzles/colouring/lesson-39-coloring-book.png' | relative_url }}" alt="Lesson 39 printable colouring page preview" style="width:180px;max-width:100%;height:auto;" loading="lazy" decoding="async"></a>
+
+<a href="{{ '/assets/puzzles/colouring/lesson-39-coloring-book.pdf' | relative_url }}" target="_blank" rel="noopener">Open the Lesson 39 colouring PDF (new tab)</a>
+
+<span id="lesson-40-crossword"></span>
+
+### Mobility Aids, Wheelchairs, Seating, and Fall Safety — crosswords
+
+<img src="{{ '/assets/puzzles/thumbnails/mobility-aids-wheelchairs-seating-and-fall-safety-m13-40-normal.svg' | relative_url }}" alt="Preview of Lesson 40 crossword" style="width:180px;max-width:100%;height:auto;" loading="lazy" decoding="async">
+
+<a href="{{ '/assets/puzzles/crosswords/Module-13-Lesson-40/mobility-aids-wheelchairs-seating-and-fall-safety-m13-40-easy.pdf' | relative_url }}" target="_blank" rel="noopener">Easy PDF (new tab)</a> · <a href="{{ '/assets/puzzles/crosswords/Module-13-Lesson-40/mobility-aids-wheelchairs-seating-and-fall-safety-m13-40-normal.pdf' | relative_url }}" target="_blank" rel="noopener">Normal PDF (new tab)</a> · <a href="{{ '/assets/puzzles/crosswords/Module-13-Lesson-40/mobility-aids-wheelchairs-seating-and-fall-safety-m13-40-answer-key.pdf' | relative_url }}" target="_blank" rel="noopener">Answer key PDF (new tab)</a>
+
+<span id="lesson-40-colouring"></span>
+
+### Mobility Aids, Wheelchairs, Seating, and Fall Safety — colouring
+
+<a href="{{ '/assets/puzzles/colouring/lesson-40-coloring-book.pdf' | relative_url }}" target="_blank" rel="noopener"><img src="{{ '/assets/puzzles/colouring/lesson-40-coloring-book.png' | relative_url }}" alt="Lesson 40 printable colouring page preview" style="width:180px;max-width:100%;height:auto;" loading="lazy" decoding="async"></a>
+
+<a href="{{ '/assets/puzzles/colouring/lesson-40-coloring-book.pdf' | relative_url }}" target="_blank" rel="noopener">Open the Lesson 40 colouring PDF (new tab)</a>
+
+<span id="lesson-41-crossword"></span>
+
+### Sensory, Home, and Communication Access — crosswords
+
+<img src="{{ '/assets/puzzles/thumbnails/sensory-home-and-communication-access-m13-41-normal.svg' | relative_url }}" alt="Preview of Lesson 41 crossword" style="width:180px;max-width:100%;height:auto;" loading="lazy" decoding="async">
+
+<a href="{{ '/assets/puzzles/crosswords/Module-13-Lesson-41/sensory-home-and-communication-access-m13-41-easy.pdf' | relative_url }}" target="_blank" rel="noopener">Easy PDF (new tab)</a> · <a href="{{ '/assets/puzzles/crosswords/Module-13-Lesson-41/sensory-home-and-communication-access-m13-41-normal.pdf' | relative_url }}" target="_blank" rel="noopener">Normal PDF (new tab)</a> · <a href="{{ '/assets/puzzles/crosswords/Module-13-Lesson-41/sensory-home-and-communication-access-m13-41-answer-key.pdf' | relative_url }}" target="_blank" rel="noopener">Answer key PDF (new tab)</a>
+
+<span id="lesson-41-colouring"></span>
+
+### Sensory, Home, and Communication Access — colouring
+
+<a href="{{ '/assets/puzzles/colouring/lesson-41-coloring-book.pdf' | relative_url }}" target="_blank" rel="noopener"><img src="{{ '/assets/puzzles/colouring/lesson-41-coloring-book.png' | relative_url }}" alt="Lesson 41 printable colouring page preview" style="width:180px;max-width:100%;height:auto;" loading="lazy" decoding="async"></a>
+
+<a href="{{ '/assets/puzzles/colouring/lesson-41-coloring-book.pdf' | relative_url }}" target="_blank" rel="noopener">Open the Lesson 41 colouring PDF (new tab)</a>
+
+<span id="lesson-42-colouring"></span>
+
+### Try and Review Equipment as Needs Change — colouring
+
+<a href="{{ '/assets/puzzles/colouring/lesson-42-coloring-book.pdf' | relative_url }}" target="_blank" rel="noopener"><img src="{{ '/assets/puzzles/colouring/lesson-42-coloring-book.png' | relative_url }}" alt="Lesson 42 printable colouring page preview" style="width:180px;max-width:100%;height:auto;" loading="lazy" decoding="async"></a>
+
+<a href="{{ '/assets/puzzles/colouring/lesson-42-coloring-book.pdf' | relative_url }}" target="_blank" rel="noopener">Open the Lesson 42 colouring PDF (new tab)</a>
+
+<span id="module-13-review-crossword"></span>
+
+### FND Education — Module 13 Review — crosswords
+
+<img src="{{ '/assets/puzzles/thumbnails/fnd-education-module-13-review-m13-normal.svg' | relative_url }}" alt="Preview of Module 13 review crossword" style="width:180px;max-width:100%;height:auto;" loading="lazy" decoding="async">
+
+<a href="{{ '/assets/puzzles/crosswords/Module-13/fnd-education-module-13-review-m13-easy.pdf' | relative_url }}" target="_blank" rel="noopener">Easy PDF (new tab)</a> · <a href="{{ '/assets/puzzles/crosswords/Module-13/fnd-education-module-13-review-m13-normal.pdf' | relative_url }}" target="_blank" rel="noopener">Normal PDF (new tab)</a> · <a href="{{ '/assets/puzzles/crosswords/Module-13/fnd-education-module-13-review-m13-answer-key.pdf' | relative_url }}" target="_blank" rel="noopener">Answer key PDF (new tab)</a>
+
+## Module 14 activities
+
+<span id="lesson-43-crossword"></span>
+
+### Grief, Identity, Purpose, and Social Isolation — crosswords
+
+<img src="{{ '/assets/puzzles/thumbnails/grief-identity-purpose-and-social-isolation-m14-43-normal.svg' | relative_url }}" alt="Preview of Lesson 43 crossword" style="width:180px;max-width:100%;height:auto;" loading="lazy" decoding="async">
+
+<a href="{{ '/assets/puzzles/crosswords/Module-14-Lesson-43/grief-identity-purpose-and-social-isolation-m14-43-easy.pdf' | relative_url }}" target="_blank" rel="noopener">Easy PDF (new tab)</a> · <a href="{{ '/assets/puzzles/crosswords/Module-14-Lesson-43/grief-identity-purpose-and-social-isolation-m14-43-normal.pdf' | relative_url }}" target="_blank" rel="noopener">Normal PDF (new tab)</a> · <a href="{{ '/assets/puzzles/crosswords/Module-14-Lesson-43/grief-identity-purpose-and-social-isolation-m14-43-answer-key.pdf' | relative_url }}" target="_blank" rel="noopener">Answer key PDF (new tab)</a>
+
+<span id="lesson-43-colouring"></span>
+
+### Grief, Identity, Purpose, and Social Isolation — colouring
+
+<a href="{{ '/assets/puzzles/colouring/lesson-43-coloring-book.pdf' | relative_url }}" target="_blank" rel="noopener"><img src="{{ '/assets/puzzles/colouring/lesson-43-coloring-book.png' | relative_url }}" alt="Lesson 43 printable colouring page preview" style="width:180px;max-width:100%;height:auto;" loading="lazy" decoding="async"></a>
+
+<a href="{{ '/assets/puzzles/colouring/lesson-43-coloring-book.pdf' | relative_url }}" target="_blank" rel="noopener">Open the Lesson 43 colouring PDF (new tab)</a>
+
+<span id="lesson-44-crossword"></span>
+
+### Relationships, Intimacy, and Boundaries — crosswords
+
+<img src="{{ '/assets/puzzles/thumbnails/relationships-intimacy-and-boundaries-m14-44-normal.svg' | relative_url }}" alt="Preview of Lesson 44 crossword" style="width:180px;max-width:100%;height:auto;" loading="lazy" decoding="async">
+
+<a href="{{ '/assets/puzzles/crosswords/Module-14-Lesson-44/relationships-intimacy-and-boundaries-m14-44-easy.pdf' | relative_url }}" target="_blank" rel="noopener">Easy PDF (new tab)</a> · <a href="{{ '/assets/puzzles/crosswords/Module-14-Lesson-44/relationships-intimacy-and-boundaries-m14-44-normal.pdf' | relative_url }}" target="_blank" rel="noopener">Normal PDF (new tab)</a> · <a href="{{ '/assets/puzzles/crosswords/Module-14-Lesson-44/relationships-intimacy-and-boundaries-m14-44-answer-key.pdf' | relative_url }}" target="_blank" rel="noopener">Answer key PDF (new tab)</a>
+
+<span id="lesson-44-colouring"></span>
+
+### Relationships, Intimacy, and Boundaries — colouring
+
+<a href="{{ '/assets/puzzles/colouring/lesson-44-coloring-book.pdf' | relative_url }}" target="_blank" rel="noopener"><img src="{{ '/assets/puzzles/colouring/lesson-44-coloring-book.png' | relative_url }}" alt="Lesson 44 printable colouring page preview" style="width:180px;max-width:100%;height:auto;" loading="lazy" decoding="async"></a>
+
+<a href="{{ '/assets/puzzles/colouring/lesson-44-coloring-book.pdf' | relative_url }}" target="_blank" rel="noopener">Open the Lesson 44 colouring PDF (new tab)</a>
+
+<span id="lesson-45-crossword"></span>
+
+### Supporter Wellbeing and Shared Boundaries — crosswords
+
+<img src="{{ '/assets/puzzles/thumbnails/supporter-wellbeing-and-shared-boundaries-m14-45-normal.svg' | relative_url }}" alt="Preview of Lesson 45 crossword" style="width:180px;max-width:100%;height:auto;" loading="lazy" decoding="async">
+
+<a href="{{ '/assets/puzzles/crosswords/Module-14-Lesson-45/supporter-wellbeing-and-shared-boundaries-m14-45-easy.pdf' | relative_url }}" target="_blank" rel="noopener">Easy PDF (new tab)</a> · <a href="{{ '/assets/puzzles/crosswords/Module-14-Lesson-45/supporter-wellbeing-and-shared-boundaries-m14-45-normal.pdf' | relative_url }}" target="_blank" rel="noopener">Normal PDF (new tab)</a> · <a href="{{ '/assets/puzzles/crosswords/Module-14-Lesson-45/supporter-wellbeing-and-shared-boundaries-m14-45-answer-key.pdf' | relative_url }}" target="_blank" rel="noopener">Answer key PDF (new tab)</a>
+
+<span id="lesson-45-colouring"></span>
+
+### Supporter Wellbeing and Shared Boundaries — colouring
+
+<a href="{{ '/assets/puzzles/colouring/lesson-45-coloring-book.pdf' | relative_url }}" target="_blank" rel="noopener"><img src="{{ '/assets/puzzles/colouring/lesson-45-coloring-book.png' | relative_url }}" alt="Lesson 45 printable colouring page preview" style="width:180px;max-width:100%;height:auto;" loading="lazy" decoding="async"></a>
+
+<a href="{{ '/assets/puzzles/colouring/lesson-45-coloring-book.pdf' | relative_url }}" target="_blank" rel="noopener">Open the Lesson 45 colouring PDF (new tab)</a>
+
+<span id="module-14-review-crossword"></span>
+
+### FND Education — Module 14 Review — crosswords
+
+<img src="{{ '/assets/puzzles/thumbnails/fnd-education-module-14-review-m14-normal.svg' | relative_url }}" alt="Preview of Module 14 review crossword" style="width:180px;max-width:100%;height:auto;" loading="lazy" decoding="async">
+
+<a href="{{ '/assets/puzzles/crosswords/Module-14/fnd-education-module-14-review-m14-easy.pdf' | relative_url }}" target="_blank" rel="noopener">Easy PDF (new tab)</a> · <a href="{{ '/assets/puzzles/crosswords/Module-14/fnd-education-module-14-review-m14-normal.pdf' | relative_url }}" target="_blank" rel="noopener">Normal PDF (new tab)</a> · <a href="{{ '/assets/puzzles/crosswords/Module-14/fnd-education-module-14-review-m14-answer-key.pdf' | relative_url }}" target="_blank" rel="noopener">Answer key PDF (new tab)</a>
 
 ## Module 11 activities
 

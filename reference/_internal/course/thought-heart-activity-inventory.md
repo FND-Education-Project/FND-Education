@@ -826,57 +826,81 @@ If it's safe and manageable, you might try that change and notice what happens. 
 
 [Source lesson](../../../course/module-13-daily-living-accessibility-and-equipment/01-adapting-personal-care-and-household-tasks.md) · Module 13
 
-**Earlier questions** (source heading: *Questions*)
+**Thought** (source heading: *Something to think about*)
 
-#### Which daily task costs you more than other people can see?
+Have you ever pushed yourself to finish something because you felt you *should* be able to do it? What were you thinking at the time, and might there have been another way to handle the situation?
 
-#### If one part became easier, what would you want to keep doing for yourself?
+**Heart** (source heading: *How might that feel?*)
 
-**Activity** (source heading: *One small thing you can do*)
+When someone else does more than you're able to do, what feelings have you experienced? Can you appreciate their help while also feeling frustrated, guilty or sad about needing it?
 
-Choose one task. Write four words: **barrier — risk — current workaround — possible change**. Stop there. Ask for professional assessment if transfers, falls, burns, choking, injury or another person's safety may be involved.
+**Activity** (source heading: *One small step*)
+
+Think of an ordinary situation where accepting help might be difficult. Try completing this sentence:
+
+*“I'd like to keep doing ___ because ___ matters to me, but I could change or get help with ___.”*
+
+You can simply think about your answer. You don't need to have someone available to help.
 
 ### Lesson 40 — Mobility Aids, Wheelchairs, Seating, and Fall Safety
 
 [Source lesson](../../../course/module-13-daily-living-accessibility-and-equipment/02-mobility-aids-wheelchairs-seating-and-fall-safety.md) · Module 13
 
-**Earlier questions** (source heading: *Questions*)
+**Thought** (source heading: *Something to think about*)
 
-#### Where would a mobility aid give you access that you do not have now?
+Have you ever felt you needed to prove how much you could do before someone would believe how much you struggle? How did that affect your decisions, and what might you have chosen if you hadn't felt that pressure?
 
-#### What fear or judgement has made this decision harder for you?
+**Heart** (source heading: *How might that feel?*)
 
-**Activity** (source heading: *One small thing you can do*)
+What feelings have you experienced when someone was genuinely trying to help, but needing their help was difficult for you?
 
-Name one journey or task and the barrier within it. If falls, transfers, pressure, pain or fitting are involved, take that goal to an occupational therapist, physiotherapist or suitable equipment service rather than borrowing or buying blindly.
+**Activity** (source heading: *One small step*)
+
+Think of something you'd like to do but find difficult or unsafe without support. Try finishing this sentence:
+
+*“I'd like to be able to ___, and having ___ available might help me take part.”*
+
+You don't need to request or try anything today. Thinking about what would make the activity possible is enough.
 
 ### Lesson 41 — Sensory, Home, and Communication Access
 
 [Source lesson](../../../course/module-13-daily-living-accessibility-and-equipment/03-sensory-home-and-communication-access.md) · Module 13
 
-**Earlier questions** (source heading: *Questions*)
+**Thought** (source heading: *Something to think about*)
 
-#### Which place asks your brain or body to filter too much at once?
+An **adjustment** is a change that makes something easier or safer, such as dimming a light to reduce glare or using earplugs to make noise more manageable.
 
-#### What would help you stay part of a conversation when speech, memory or processing becomes difficult?
+Think of an adjustment that helped with one difficulty but made something else harder. What did you think that meant? Could it be a problem worth solving rather than a reason to give up on the adjustment?
 
-**Activity** (source heading: *One small thing you can do*)
+**Heart** (source heading: *How might that feel?*)
 
-Choose one setting. Complete: “I can take part more safely if _____.” Try one reversible change. Seek assessment for new loss of speech, hearing or vision, swallowing difficulty, injury risk or a major unexplained change.
+What feelings come up when something that helps you makes things harder for someone else? How would you like both people's needs to be considered?
+
+**Activity** (source heading: *One small step*)
+
+Imagine an activity you share with someone else. Think about what each of you needs to feel comfortable and safe.
+
+What's one small change that might make the activity easier for both of you?
+
+You can simply imagine the possibilities. There's no need to arrange anything today.
 
 ### Lesson 42 — Try and Review Equipment as Needs Change
 
 [Source lesson](../../../course/module-13-daily-living-accessibility-and-equipment/04-trying-and-reviewing-equipment-as-needs-change.md) · Module 13
 
-**Earlier questions** (source heading: *Questions*)
+**Thought** (source heading: *Something to think about*)
 
-#### What would this aid make possible on an ordinary or difficult day?
+If something helps you take part in an activity, how could you tell it's working even if your symptoms haven't improved?
 
-#### What change would tell you that it needs adjusting or reviewing?
+**Heart** (source heading: *How might that feel?*)
 
-**Activity** (source heading: *One small thing you can do*)
+How might you feel about telling someone you're doing better if you weren't sure whether they'd still offer the help you need?
 
-For one aid, write: **goal — benefit — burden — review date**. If the aid causes pain, skin damage, repeated near-falls, unsafe transfers or no longer fits, stop and seek suitable professional review.
+**Activity** (source heading: *One small step*)
+
+Think of one change, tool or bit of help, real or imagined. Think of one situation where it helps and one where you might still need something different.
+
+You don't need to try or change anything today.
 
 
 ## Module 14
@@ -885,45 +909,55 @@ For one aid, write: **goal — benefit — burden — review date**. If the aid 
 
 [Source lesson](../../../course/module-14-relationships-identity-and-grief/01-grief-identity-purpose-and-social-isolation.md) · Module 14
 
-**Earlier questions** (source heading: *Questions*)
+**Thought** (source heading: *Something to think about*)
 
-#### What loss do you wish other people would acknowledge without trying to fix it?
+What was Jules grieving besides the loss of her ability to play the drums in the band?
 
-#### What part of you is still yours, even when symptoms change what you can do?
+**Heart** (source heading: *How might that feel?*)
 
-**Activity** (source heading: *One small thing you can do*)
+How might Jules have felt when she discovered that her friends had stopped inviting her because they thought they were protecting her feelings?
 
-Finish one sentence: “Today, I am still someone who _____.” It can be as ordinary as “notices birds” or “cares about my friend.” Stop if the exercise feels false or painful.
+**Activity** (source heading: *One small step*)
 
-If grief becomes unbearable, you feel unable to stay safe or you are thinking of suicide, seek urgent local crisis or emergency help. Psychological support can help with suffering; it does not mean FND is imagined or caused by your thoughts.
+Think of something you enjoy or something about yourself that you like. It need not be something you're currently able to do. You don't have to do anything with it today.
+
+You can also leave these three reflections for another time.
 
 ### Lesson 44 — Relationships, Intimacy, and Boundaries
 
 [Source lesson](../../../course/module-14-relationships-identity-and-grief/02-relationships-intimacy-boundaries-and-supporter-wellbeing.md) · Module 14
 
-**Earlier questions** (source heading: *Questions*)
+**Thought** (source heading: *Something to think about*)
 
-#### What kind of closeness helps you feel like yourself rather than like a patient?
+Why did Jenna begin questioning both her own memory and Elliot's intentions?
 
-#### Which boundary is hardest to say when you need help from the same person?
+**Heart** (source heading: *How might that feel?*)
 
-**Activity** (source heading: *One small thing you can do*)
+How might being repeatedly corrected by someone affect your confidence, even when you feel quite certain that you've remembered something correctly?
 
-Choose a calm moment and finish: “When _____ happens, I need _____.” The other person may also name a need. Pause if the conversation becomes unsafe, coercive or too overwhelming.
+**Activity** (source heading: *One small step*)
+
+Think of one way you would like other people to communicate with you when you're having difficulty expressing yourself. You don't have to discuss it with anyone today.
+
+*If you'd like to learn more about Elliot's experience, you're welcome to continue reading the story in the [Supporter section below](../../../course/module-14-relationships-identity-and-grief/02-relationships-intimacy-boundaries-and-supporter-wellbeing.md#for-family-friends-and-other-supporters).*
 
 ### Lesson 45 — Supporter Wellbeing and Shared Boundaries
 
 [Source lesson](../../../course/module-14-relationships-identity-and-grief/03-supporter-wellbeing-and-shared-boundaries.md) · Module 14
 
-**Earlier questions** (source heading: *Questions*)
+**Thought** (source heading: *Something to think about*)
 
-#### Which kind of help makes you feel supported, and which kind makes you feel watched?
+Why did Owen find it easier to ask for assistance when he was experiencing the warning signs of a functional seizure than when he simply wanted the television remote?
 
-#### What would make it easier for both you and your supporter to say, “We need more help”?
+**Heart** (source heading: *How might that feel?*)
 
-**Activity** (source heading: *One small thing you can do*)
+How might Owen have felt when Natalie, despite being ill herself, needed to assist him during his functional seizure?
 
-Agree one sentence for a difficult moment, such as: “Please sit nearby but do not ask questions yet.” Write one boundary for each person. If care is unsafe or either person feels threatened, seek outside professional or safeguarding help.
+**Activity** (source heading: *One small step*)
+
+Consider how you might distinguish between asking for something you need immediately and something that can wait.
+
+A simple phrase such as *"Whenever you get a chance, please"* might make it a little easier to ask for things you would otherwise be reluctant to ask for.
 
 
 ## Module 15

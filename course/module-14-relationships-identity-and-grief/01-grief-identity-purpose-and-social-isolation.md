@@ -1,10 +1,10 @@
 <!-- NAV-BREADCRUMB:START -->
-[Home](../../README.md) › [Course](../README.md) › Part Five: Living With FND › [Module 18](README.md) › **Grief, Identity, Purpose, and Social Isolation**
+[Home](../../README.md) › [Course](../README.md) › Part Four: Treatment and Living With FND › [Module 14](README.md) › **Grief, Identity, Purpose, and Social Isolation**
 <!-- NAV-BREADCRUMB:END -->
 
 # Grief, Identity, Purpose, and Social Isolation
 
-> **Editorial status:** All three audience sections, including the Person's Thought–Heart–Activity reflections, are project-lead-approved for editorial preservation. Evidence, clinical and accessibility review are pending.
+> **Working draft:** All three audience sections are human authored and project-lead-approved, including the Person reflections. Evidence review, independent clinical review, and full assistive-technology acceptance pending.
 
 FND may interrupt work, study, parenting, friendships, independence and plans. Grieving those changes does not mean you caused them or failed to adapt.
 
@@ -43,6 +43,14 @@ Jules hadn't expected the news to upset her quite so much. She had known for wee
 We often associate grief with the death of someone we love. However, we can also grieve the loss of our independence, our abilities, our friendships or the future we had imagined for ourselves.
 
 For Jules, playing the drums was only part of what she was losing. Wednesday evenings had been the highlight of her week. She missed the jokes, the conversations between songs and the excitement of getting ready for a performance. She missed being part of something. There were songs they had been working on that she would have loved to perform. She even missed arguing about the band's name.
+
+<figure class="image-60center" markdown="1">
+
+![Jules sits tearfully beside her drums, remembering her three bandmates playing together.](../../assets/images/lesson-43-illustration.png)
+
+<figcaption>Jules missed more than playing the drums.</figcaption>
+
+</figure>
 
 Other people might have noticed that Jules could no longer play the drums reliably. There was much less for them to see of everything else she was losing.
 
@@ -163,6 +171,28 @@ How might Jules have felt when she discovered that her friends had stopped invit
 Think of something you enjoy or something about yourself that you like. It need not be something you're currently able to do. You don't have to do anything with it today.
 
 You can also leave these three reflections for another time.
+
+
+### Optional crossword
+
+Revisit the lesson with a crossword. The easy edition includes a word bank.
+
+<div class="lesson-puzzle-preview">
+<a class="puzzle-card" href="{{ '/puzzles/' | relative_url }}?collection=crosswords&amp;puzzle=lesson-43" aria-label="Browse Lesson 43 crossword"><img src="{{ '/assets/puzzles/thumbnails/grief-identity-purpose-and-social-isolation-m14-43-normal.svg' | relative_url }}" alt="Preview of Lesson 43 crossword grid" loading="lazy" decoding="async"><span>Grief, Identity, Purpose, and Social Isolation</span></a>
+<div class="puzzle-downloads" role="group" aria-label="Lesson 43 crossword PDFs">
+<a href="{{ '/assets/puzzles/crosswords/Module-14-Lesson-43/grief-identity-purpose-and-social-isolation-m14-43-easy.pdf' | relative_url }}" target="_blank" rel="noopener">Easy</a>
+<a href="{{ '/assets/puzzles/crosswords/Module-14-Lesson-43/grief-identity-purpose-and-social-isolation-m14-43-normal.pdf' | relative_url }}" target="_blank" rel="noopener">Normal</a>
+<a href="{{ '/assets/puzzles/crosswords/Module-14-Lesson-43/grief-identity-purpose-and-social-isolation-m14-43-answer-key.pdf' | relative_url }}" target="_blank" rel="noopener">Answer key</a>
+</div>
+<p class="puzzle-status">PDFs open in a new tab.</p>
+</div>
+
+### Optional colouring activity
+
+<a href="{{ '/assets/puzzles/colouring/lesson-43-coloring-book.pdf' | relative_url }}" target="_blank" rel="noopener" title="Opens PDF in a new tab"><img src="{{ '/assets/puzzles/colouring/lesson-43-coloring-book.png' | relative_url }}" alt="Preview of the Lesson 43 printable colouring illustration" style="width:180px;max-width:100%;height:auto;" loading="lazy" decoding="async"></a>
+
+<a href="{{ '/assets/puzzles/colouring/lesson-43-coloring-book.pdf' | relative_url }}" target="_blank" rel="noopener">Open the Lesson 43 colouring PDF (new tab)</a>, or <a href="{{ '/puzzles/' | relative_url }}?collection=colouring&amp;puzzle=lesson-43">browse the colouring collection</a>.
+
 
 ***
 [For the Person With FND](#for-the-person-with-fnd)<br>
@@ -433,4 +463,4 @@ Martin wants more than the ability to manage his life. He wants to have a life t
 
 This page still needs review by people with persistent or variable FND, grief specialists and suicide-safety reviewers.
 
-*Plain-language draft and research package prepared: September 8, 2026 · Clinical review pending*
+*Last updated: December 29, 2026*

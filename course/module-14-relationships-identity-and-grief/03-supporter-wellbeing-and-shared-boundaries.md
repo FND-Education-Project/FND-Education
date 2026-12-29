@@ -1,10 +1,10 @@
 <!-- NAV-BREADCRUMB:START -->
-[Home](../../README.md) › [Course](../README.md) › Part Five: Living With FND › [Module 18](README.md) › **Supporter Wellbeing and Shared Boundaries**
+[Home](../../README.md) › [Course](../README.md) › Part Four: Treatment and Living With FND › [Module 14](README.md) › **Supporter Wellbeing and Shared Boundaries**
 <!-- NAV-BREADCRUMB:END -->
 
 # Supporter Wellbeing and Shared Boundaries
 
-> **Editorial status:** All three audience sections, including the Person's Thought–Heart–Activity reflections, are project-lead-approved for editorial preservation. Evidence, clinical, safeguarding and accessibility review are pending.
+> **Working draft:** All three audience sections are human authored and project-lead-approved, including the Person reflections. Evidence review, independent clinical review, safeguarding review, and full assistive-technology acceptance pending.
 
 FND affects a network of people, but the person with FND and the supporter do not have the same illness or the same responsibilities.
 
@@ -192,6 +192,14 @@ Natalie looked at him.
 
 They both laughed.
 
+<figure class="image-60center" markdown="1">
+
+![Owen and Natalie laugh together on the sofa during a television quiz show; Owen’s walking frame is nearby.](../../assets/images/lesson-45-illustration.png)
+
+<figcaption>For a while, they were just brother and sister.</figcaption>
+
+</figure>
+
 It had been a while since they'd spent an evening together without discussing something related to his health. Owen hadn't realised how much he'd missed it.
 
 There are many things that make up a relationship beyond the assistance one person provides another. It can be easy to lose sight of them when managing an illness occupies so much of your time together.
@@ -241,6 +249,42 @@ Throughout this module, we've explored how FND can change our friendships, relat
 Through all these changes, our thoughts, wishes and needs continue to matter.
 
 In our next module, we'll look at how we can make ourselves heard when meeting with healthcare professionals, even when our symptoms make communicating and remembering information particularly difficult.
+
+
+### Optional crossword
+
+Revisit the lesson with a crossword. The easy edition includes a word bank.
+
+<div class="lesson-puzzle-preview">
+<a class="puzzle-card" href="{{ '/puzzles/' | relative_url }}?collection=crosswords&amp;puzzle=lesson-45" aria-label="Browse Lesson 45 crossword"><img src="{{ '/assets/puzzles/thumbnails/supporter-wellbeing-and-shared-boundaries-m14-45-normal.svg' | relative_url }}" alt="Preview of Lesson 45 crossword grid" loading="lazy" decoding="async"><span>Supporter Wellbeing and Shared Boundaries</span></a>
+<div class="puzzle-downloads" role="group" aria-label="Lesson 45 crossword PDFs">
+<a href="{{ '/assets/puzzles/crosswords/Module-14-Lesson-45/supporter-wellbeing-and-shared-boundaries-m14-45-easy.pdf' | relative_url }}" target="_blank" rel="noopener">Easy</a>
+<a href="{{ '/assets/puzzles/crosswords/Module-14-Lesson-45/supporter-wellbeing-and-shared-boundaries-m14-45-normal.pdf' | relative_url }}" target="_blank" rel="noopener">Normal</a>
+<a href="{{ '/assets/puzzles/crosswords/Module-14-Lesson-45/supporter-wellbeing-and-shared-boundaries-m14-45-answer-key.pdf' | relative_url }}" target="_blank" rel="noopener">Answer key</a>
+</div>
+<p class="puzzle-status">PDFs open in a new tab.</p>
+</div>
+
+### Optional module review crossword
+
+Revisit the three lessons with the module review crossword. The easy edition includes a word bank.
+
+<div class="lesson-puzzle-preview">
+<a class="puzzle-card" href="{{ '/puzzles/' | relative_url }}?collection=crosswords&amp;puzzle=module-14-review" aria-label="Browse Module 14 review crossword"><img src="{{ '/assets/puzzles/thumbnails/fnd-education-module-14-review-m14-normal.svg' | relative_url }}" alt="Preview of Module 14 review crossword grid" loading="lazy" decoding="async"><span>FND Education — Module 14 Review</span></a>
+<div class="puzzle-downloads" role="group" aria-label="Module 14 review crossword PDFs">
+<a href="{{ '/assets/puzzles/crosswords/Module-14/fnd-education-module-14-review-m14-easy.pdf' | relative_url }}" target="_blank" rel="noopener">Easy</a>
+<a href="{{ '/assets/puzzles/crosswords/Module-14/fnd-education-module-14-review-m14-normal.pdf' | relative_url }}" target="_blank" rel="noopener">Normal</a>
+<a href="{{ '/assets/puzzles/crosswords/Module-14/fnd-education-module-14-review-m14-answer-key.pdf' | relative_url }}" target="_blank" rel="noopener">Answer key</a>
+</div>
+<p class="puzzle-status">PDFs open in a new tab.</p>
+</div>
+
+### Optional colouring activity
+
+<a href="{{ '/assets/puzzles/colouring/lesson-45-coloring-book.pdf' | relative_url }}" target="_blank" rel="noopener" title="Opens PDF in a new tab"><img src="{{ '/assets/puzzles/colouring/lesson-45-coloring-book.png' | relative_url }}" alt="Preview of the Lesson 45 printable colouring illustration" style="width:180px;max-width:100%;height:auto;" loading="lazy" decoding="async"></a>
+
+<a href="{{ '/assets/puzzles/colouring/lesson-45-coloring-book.pdf' | relative_url }}" target="_blank" rel="noopener">Open the Lesson 45 colouring PDF (new tab)</a>, or <a href="{{ '/puzzles/' | relative_url }}?collection=colouring&amp;puzzle=lesson-45">browse the colouring collection</a>.
+
 
 ***
 [For the Person With FND](#for-the-person-with-fnd)<br>
@@ -561,4 +605,4 @@ In our next module, we'll explore how healthcare teams can facilitate meaningful
 
 This page still needs review by people with FND, unpaid supporters, carer organisations, social workers and safeguarding specialists.
 
-*Plain-language draft and research package prepared: September 8, 2026 · Clinical review pending*
+*Last updated: December 29, 2026*
