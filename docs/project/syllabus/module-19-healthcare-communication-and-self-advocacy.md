@@ -10,12 +10,12 @@
 
 ## Purpose
 
-Make appointments and medical records more accurate, efficient, and usable.
+Make healthcare communication and records usable, help people connect care across providers, and recognise how needs and goals can change when improvement slows.
 
 ## Focused lesson split
 
 - [Prepare for and Communicate During Appointments](../../../course/part-5-living-with-fnd/module-19-healthcare-communication-and-self-advocacy/01-preparing-for-and-communicating-during-appointments.md)
-- [Records, Written Plans, and Follow-Up](../../../course/part-5-living-with-fnd/module-19-healthcare-communication-and-self-advocacy/02-records-written-plans-second-opinions-and-follow-up.md)
+- [Keeping Your Healthcare Connected](../../../course/part-5-living-with-fnd/module-19-healthcare-communication-and-self-advocacy/02-records-written-plans-second-opinions-and-follow-up.md)
 - [When Healthcare Communication Breaks Down](../../../course/part-5-living-with-fnd/module-19-healthcare-communication-and-self-advocacy/03-when-healthcare-communication-breaks-down.md)
 
 Communication repair has its own page so dismissal, record correction, second opinions and formal routes can be addressed without making perfect self-advocacy the patient's duty.
@@ -28,6 +28,7 @@ Communication repair has its own page so dismissal, record correction, second op
 - How to describe what happens, how long it lasts, how often it occurs, what has changed, and how it affects daily life.
 - How to ask for explanations, written instructions, and a clear follow-up plan.
 - How to record who is responsible for each next step.
+- How accepting current abilities, grieving a hoped-for future and changing care goals can coexist with hope for improvement.
 - What to do when a medical record contains an important factual error.
 - How to request another opinion when a diagnosis or plan remains unclear.
 - How a support person can take notes or help with memory without speaking over the person.

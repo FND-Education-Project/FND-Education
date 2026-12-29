@@ -6,12 +6,12 @@
 
 > **Working draft:** This page was automatically generated and is looking for [contributors and reviewers](https://fnd-education-project.github.io/FND-Education/).
 
-Good care should not depend on a sick person giving a perfect performance of self-advocacy. Simple preparation, clear records and repair after a poor interaction can still help.
+Good care should not depend on a sick person giving a perfect performance of self-advocacy. Simple preparation, connected care and repair after a poor interaction can still help.
 
 ## In this module
 
 - Carry one short summary instead of the whole story in your head.
-- Keep confirmed facts, uncertainty and next steps separate in the record.
+- Keep track of next steps and help connect your care as your needs change.
 - Name communication breakdown and choose a proportionate next route.
 
 A 2026 systematic review supports clear, empathic, reinforced explanations and follow-up while finding weak comparative evidence. Qualitative research also reports dismissal, fragmentation and forced self-advocacy. (*citations* [1](#citation-1), [2](#citation-2))
@@ -19,7 +19,7 @@ A 2026 systematic review supports clear, empathic, reinforced explanations and f
 ## Pages
 
 - **[Prepare for and Communicate During Appointments](01-preparing-for-and-communicating-during-appointments.md)** — make the visit easier to enter and remember.
-- **[Records, Written Plans, and Follow-Up](02-records-written-plans-second-opinions-and-follow-up.md)** — leave with a usable account of what was decided.
+- **[Keeping Your Healthcare Connected](02-records-written-plans-second-opinions-and-follow-up.md)** — connect the people involved in your care, follow agreed plans and consider changing care needs when improvement slows.
 - **[When Healthcare Communication Breaks Down](03-when-healthcare-communication-breaks-down.md)** — pause, clarify, add support or seek another route.
 
 > **Inside each page:** [Person with FND](01-preparing-for-and-communicating-during-appointments.md#for-the-person-with-fnd) · [Supporters](01-preparing-for-and-communicating-during-appointments.md#for-family-friends-and-other-supporters) · [Clinicians](01-preparing-for-and-communicating-during-appointments.md#for-clinicians-and-the-care-team) · [Research](01-preparing-for-and-communicating-during-appointments.md#research-and-sources)

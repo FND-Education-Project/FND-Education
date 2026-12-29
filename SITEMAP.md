@@ -186,7 +186,7 @@ Use the sections below to drill down into the course, reference library, researc
 
 - [Module overview](course/module-15-healthcare-communication-and-self-advocacy/README.md)
 - [Prepare for and Communicate During Appointments](course/module-15-healthcare-communication-and-self-advocacy/01-preparing-for-and-communicating-during-appointments.md)
-- [Records, Written Plans, and Follow-Up](course/module-15-healthcare-communication-and-self-advocacy/02-records-written-plans-second-opinions-and-follow-up.md)
+- [Keeping Your Healthcare Connected](course/module-15-healthcare-communication-and-self-advocacy/02-records-written-plans-second-opinions-and-follow-up.md)
 - [When Healthcare Communication Breaks Down](course/module-15-healthcare-communication-and-self-advocacy/03-when-healthcare-communication-breaks-down.md)
 
 </details>
