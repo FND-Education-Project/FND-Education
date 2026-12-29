@@ -612,4 +612,6 @@ In our next module, we'll explore how healthcare teams can facilitate meaningful
 
 This page still needs review by people with FND, unpaid supporters, carer organisations, social workers and safeguarding specialists.
 
+Independent clinical review is pending. Safeguarding and lived-experience reviews and full testing with assistive technology are also pending.
+
 *Last updated: December 29, 2026*

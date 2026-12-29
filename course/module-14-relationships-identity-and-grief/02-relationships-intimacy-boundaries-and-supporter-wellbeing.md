@@ -539,4 +539,6 @@ For Daniel, therapy may provide something he has gradually lost in other areas o
 
 This page still needs review by people with FND, partners, sexual-health clinicians, safeguarding specialists and relationship counsellors.
 
+Independent clinical review is pending. Safeguarding and lived-experience reviews and full testing with assistive technology are also pending.
+
 *Last updated: December 29, 2026*

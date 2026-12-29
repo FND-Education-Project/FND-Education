@@ -472,4 +472,6 @@ Martin wants more than the ability to manage his life. He wants to have a life t
 
 This page still needs review by people with persistent or variable FND, grief specialists and suicide-safety reviewers.
 
+Independent clinical review is pending. Safeguarding and lived-experience reviews and full testing with assistive technology are also pending.
+
 *Last updated: December 29, 2026*

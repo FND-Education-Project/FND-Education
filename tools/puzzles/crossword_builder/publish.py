@@ -142,7 +142,7 @@ def _try_plan(
             if region >= len(regions):
                 return None
             x0, top, x1, bottom = regions[region]
-            lines = [content] if is_heading else _wrap(content, x1 - x0 - 6, font_size)
+            lines = [content] if is_heading else _wrap(" ".join(content.split()), x1 - x0 - 6, font_size)
             padding = 5.0 if is_heading else 3.0
             needed = len(lines) * line_height + padding
             if cursor + needed <= bottom:

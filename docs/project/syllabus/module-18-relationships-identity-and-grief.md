@@ -1,12 +1,12 @@
-# Module 18 — Relationships, Identity, and Grief
+# Module 14 — Relationships, Identity, and Grief
 
 <!-- NAV-BREADCRUMB:START -->
-[Home](../../../README.md) › Project Documentation › Detailed Syllabus › **Module 18 — Relationships, Identity, and Grief**
+[Home](../../../README.md) › Project Documentation › Detailed Syllabus › **Module 14 — Relationships, Identity, and Grief**
 <!-- NAV-BREADCRUMB:END -->
 
 [← Course syllabus](../detailed-course-syllabus.md)
 
-**Part Five: Living With FND**
+**Part Four: Treatment and Living With FND**
 
 ## Purpose
 
@@ -30,9 +30,9 @@ Build the Person and Supporter sections around a **shared negotiation of access 
 
 ## Focused lesson split
 
-- [Grief, Identity, Purpose, and Social Isolation](../../../course/part-5-living-with-fnd/module-18-relationships-identity-and-grief/01-grief-identity-purpose-and-social-isolation.md)
-- [Relationships, Intimacy, and Boundaries](../../../course/part-5-living-with-fnd/module-18-relationships-identity-and-grief/02-relationships-intimacy-boundaries-and-supporter-wellbeing.md)
-- [Supporter Wellbeing and Shared Boundaries](../../../course/part-5-living-with-fnd/module-18-relationships-identity-and-grief/03-supporter-wellbeing-and-shared-boundaries.md)
+- [Grief, Identity, Purpose, and Social Isolation](../../../course/module-14-relationships-identity-and-grief/01-grief-identity-purpose-and-social-isolation.md)
+- [Relationships, Intimacy, and Boundaries](../../../course/module-14-relationships-identity-and-grief/02-relationships-intimacy-boundaries-and-supporter-wellbeing.md)
+- [Supporter Wellbeing and Shared Boundaries](../../../course/module-14-relationships-identity-and-grief/03-supporter-wellbeing-and-shared-boundaries.md)
 
 Supporter wellbeing has its own page so care, limits, safety and access to outside help are not compressed into the person's relationship lesson.
 
@@ -77,7 +77,7 @@ The reader can acknowledge loss while protecting relationships, dignity, identit
 
 ---
 
-[← Module 17: Daily Living, Accessibility, and Equipment](module-17-daily-living-accessibility-and-equipment.md) · [Course syllabus](../detailed-course-syllabus.md) · [Module 19: Healthcare Communication and Self-Advocacy →](module-19-healthcare-communication-and-self-advocacy.md)
+[← Module 13: Daily Living, Accessibility, and Equipment](module-17-daily-living-accessibility-and-equipment.md) · [Course syllabus](../detailed-course-syllabus.md) · [Module 15: Healthcare Communication and Self-Advocacy →](module-19-healthcare-communication-and-self-advocacy.md)
 
 <!-- NAV-CONTEXT:START -->
 **Project:** [Project status](../project-status.md) · [Core principles](../core-principles.md)
