@@ -3806,3 +3806,35 @@ Anonymous community member. Faking vs Listening to limits. *r/FND*. May 25, 2025
 **Evidence type:** Personal account of self-doubt when symptoms diminish after accommodations; related to but not identical to the brief loss of felt disability discussed in the lesson. Not evidence of an established mechanism or frequency. Excerpt “This past week has been very hard on me, but not because of debilitating symptoms but actually because the lack there of.” and date surfaced in search results; independent original quotation verification pending.
 
 **Current use:** [Lesson 48](../course/module-15-healthcare-communication-and-self-advocacy/03-when-healthcare-communication-breaks-down.md).
+
+## FND-CIT-0396
+
+Lauer J, Rawlings GH, Gaskell C, Reuber M. Psychosocial correlates of seizure frequency in functional/dissociative seizures (FDS): A systematic review. *Seizure*. 2026;143:110–118. [https://doi.org/10.1016/j.seizure.2026.09.025](https://doi.org/10.1016/j.seizure.2026.09.025).
+
+**Evidence type:** Pre-registered systematic review of correlational adult studies (18 studies, 848 participants). Frequency measurement was heterogeneous and commonly retrospective over a month or four weeks; associations with quality of life, distress and general functioning were often weak or inconsistent. Do not infer that seizure reduction has no clinical value or that adaptation causes poorer quality of life from these correlations.
+
+**Current use:** [Lesson 46](../course/module-15-healthcare-communication-and-self-advocacy/01-preparing-for-and-communicating-during-appointments.md).
+
+## FND-CIT-0397
+
+Andrini HJ, Au Hoy SL, Okhovat AM, et al. Functional seizures: The patient's perspective of a diagnostic and treatment odyssey. *Epilepsy & Behavior Reports*. 2022;17:100509. [https://doi.org/10.1016/j.ebr.2021.100509](https://doi.org/10.1016/j.ebr.2021.100509).
+
+**Evidence type:** Single-patient case report incorporating a qualitative interview. Reduced work duties and daily responsibilities coincided with fewer/shorter episodes; other factors changed, and the patient described a nearly normal lifestyle. The case does not establish causation, demonstrate reduced quality of life, or establish a general effect of restrictions. Clinical illustration, alongside the frequency/quality-of-life review, supports asking about changes in demands and valued activities.
+
+**Current use:** [Lesson 46](../course/module-15-healthcare-communication-and-self-advocacy/01-preparing-for-and-communicating-during-appointments.md).
+
+## FND-CIT-0398
+
+Peasgood T, Caruana JM, Mukuria C. Systematic review of the effect of a one-day versus seven-day recall duration on patient reported outcome measures (PROMs). *The Patient*. 2023;16:201–221. [https://doi.org/10.1007/s40271-022-00611-w](https://doi.org/10.1007/s40271-022-00611-w).
+
+**Evidence type:** Mixed quantitative and qualitative systematic review across conditions (24 quantitative studies and 33 qualitative studies). Weekly compared with daily recall tended to yield higher symptom ratings and lower health-related quality of life ratings; patient preferences varied. Not specific to FND and does not establish which individual retrospective account is most accurate.
+
+**Current use:** [Lesson 46](../course/module-15-healthcare-communication-and-self-advocacy/01-preparing-for-and-communicating-during-appointments.md).
+
+## FND-CIT-0399
+
+Mantovani N, Poole N, Cope S, et al. A qualitative analysis of patients' day-to-day living with functional cognitive disorder (FCD). *Disability and Rehabilitation*. 2025;47(19):4935–4946. [https://doi.org/10.1080/09638288.2025.2460725](https://doi.org/10.1080/09638288.2025.2460725). [Accepted manuscript](https://discovery.ucl.ac.uk/id/eprint/10206310/).
+
+**Evidence type:** In-depth qualitative interviews with nine adults with FCD recruited through a feasibility trial; experiences of cognition, everyday coping and healthcare. Some difficulties endured despite reminder tools. The quoted participant (1040 in the accepted manuscript) also reported dyslexia; do not generalise her experience of inaccessible written material to every individual with FND or FCD. Verify exact quote against published or accepted original at Audit 2.
+
+**Current use:** [Lesson 46](../course/module-15-healthcare-communication-and-self-advocacy/01-preparing-for-and-communicating-during-appointments.md).

@@ -4,7 +4,7 @@
 
 # Prepare for and Communicate During Appointments
 
-> **Editorial status:** Person section, including its Thought–Heart–Activity reflections, approved for editorial preservation on December 25, 2026. Supporter and Clinician sections remain working drafts. Evidence, clinical and accessibility reviews are pending.
+> **Editorial status:** Person section, including its Thought–Heart–Activity reflections, approved for editorial preservation on December 25, 2026. Clinician section approved for editorial preservation on December 31, 2026. Supporter section remains a working draft. Evidence, clinical and accessibility reviews are pending.
 
 Appointments ask for memory, speech, timing, travel and concentration—exactly the things that may be difficult. A short note can carry some of that load.
 
@@ -190,23 +190,105 @@ Before the visit, agree your role: transport, notes, remembering a timeline, emo
 ## For Clinicians and the Care Team
 {: #for-clinicians-and-the-care-team .shareable }
 
-### Research quotations for review
+### What does the patient's answer describe?
 
-**Option 1 — Silva and Silva, 2026**
+Owen's neurologist was encouraged by a reduction in the number of functional seizures Owen reported during his follow-up appointment. Owen himself appeared reasonably pleased with how things had been going.
 
-> “clearly, empathically, and with reinforcement over time”
+When asked what he had been doing differently, Owen explained that he had become better at recognising when he was approaching the limits of his available capacity. He was also managing to interrupt some activities before his symptoms became more pronounced.
 
-**Option 2 — Leochico et al., 2026**
+These were encouraging developments. However, the neurologist was interested in whether the reduction in seizures had allowed Owen to resume any of the activities they had discussed at previous appointments.
 
-> “forced to self-advocate”
+It hadn't.
 
-*Figure 1 — Research quotations offered for editorial selection. (*citations* [1](#citation-1), [2](#citation-2))*
+In fact, Owen had been spending considerably less time away from home. There were activities that he and Natalie had gradually stopped planning together because of the difficulties he experienced during and after them.
 
-### Reduce the communication burden
+Owen was experiencing fewer seizures, and he considered that an improvement. But his neurologist now had a rather different understanding of how Owen's condition was progressing.
 
-Ask the patient's priority, acknowledge the symptoms as real, explain the positive basis of an FND diagnosis and state what has and has not been assessed. Use ordinary language, short sections and teach-back: “What will you tell someone at home about today's plan?” Offer written information and follow-up clarification.
+### What are we measuring?
 
-Communication access may require extra processing time, quiet, alternative communication or a supporter chosen by the patient. Do not mistake word-finding, dissociation, fatigue or distress for lack of credibility. The diagnostic-communication literature is heterogeneous and mostly not comparative; do not promise that acceptance of an explanation will itself produce recovery. (*citations* [1](#citation-1), [2](#citation-2))
+In a systematic review published in 2026, Lauer and colleagues examined how functional seizure frequency had been measured and how closely it related to other aspects of living with functional seizures.
+
+Their review included 18 studies involving 848 people. Most studies relied on retrospective, patient-reported seizure counts covering approximately four weeks.
+
+Although seizure frequency was associated with some important clinical outcomes, its relationship with quality of life, distress and general functioning was often weak or inconsistent. The authors questioned the use of seizure frequency as the primary measure of the severity of functional seizures. (*citation* [1](#citation-1))
+
+For Owen's neurologist, there are at least two worthwhile pieces of information emerging from the consultation: Owen is experiencing fewer seizures, and his ability to participate in everyday activities has not improved.
+
+Both belong in the assessment of his progress.
+
+A closer examination of Owen's circumstances reveals that some of the improvements in seizure frequency have come at a considerable personal cost.
+
+In a 2022 published case study, a reduction in work duties and daily responsibilities was accompanied by a reduction in functional seizure frequency and duration. However, reducing the demands placed upon a person and improving their ability to tolerate those demands represent two different clinical outcomes. (*citation* [2](#citation-2))
+
+For some people with FND, fewer seizures may be achieved partly through relinquishing activities, restricting social interactions or considerably modifying their environment. The very adaptations that make their symptoms more manageable may also diminish their quality of life.
+
+This does not mean that those adaptations are inappropriate. They may be necessary for safety and symptom management. But understanding what the person has had to give up to achieve an improvement in symptoms is an essential part of evaluating that improvement.
+
+What is particularly interesting here is that Owen's satisfaction with his improvement was genuine. Had the consultation ended with a review of seizure frequency and his general sense of wellbeing, neither Owen nor his neurologist would necessarily have recognised how much information was missing.
+
+### The time period we're asking about
+
+A familiar question during a follow-up appointment is, "How have you been since I last saw you?"
+
+The question requires considerably more of a patient than might initially be apparent. It requires the person to retrieve relevant experiences, place them within a particular period and make some form of overall judgement about them.
+
+In a 2023 systematic review, Peasgood and colleagues examined the effect of different recall periods on patient-reported health outcomes across various health conditions.
+
+Across 24 quantitative studies, symptoms tended to be reported as more severe and quality of life poorer when participants were asked about the previous seven days rather than the previous day. A further 33 qualitative studies revealed mixed preferences among participants regarding the most appropriate recall period. (*citation* [4](#citation-4))
+
+A shorter recall period may make information easier to retrieve but miss less frequent events. A longer period may capture those events while introducing additional difficulties with recall.
+
+For a condition characterised by considerable variation in symptoms, sometimes within the same day, the limitations of either approach deserve consideration.
+
+A patient who reports feeling well may be describing their present experience, comparing themselves with how unwell they have previously been, or recalling a particularly successful period since the last consultation.
+
+Rather than treating these responses as competing accounts, we might recognise that they answer different clinical questions.
+
+### Medical knowledge and cognitive ability
+
+Another consideration is the relationship between a patient's knowledge of their condition and their ability to communicate that knowledge.
+
+People living with FND may have acquired considerable medical knowledge through years of consultations, personal research and their own observations. A patient who can confidently discuss neurological mechanisms or provide a sophisticated description of a symptom may nevertheless experience substantial difficulties retrieving information about their recent experiences.
+
+Mantovani and colleagues explored the everyday experiences of nine people with functional cognitive disorder in a qualitative study published in 2025. Participants described difficulties with memory, concentration, information processing and word retrieval, together with the effects these had on their confidence and identity.
+
+They also described considerable efforts to compensate for these difficulties through calendars, reminders and other memory aids. For some, difficulties such as remembering appointments remained despite using these strategies. (*citation* [5](#citation-5))
+
+A patient may therefore arrive at an appointment with an impressive knowledge of their condition but have difficulty answering a relatively simple question about medication changes or recalling what happened on a particular day.
+
+The medical vocabulary we hear tells us something about the patient's knowledge. It need not tell us much about their ability to retrieve, organise or communicate information at that particular moment.
+
+### When providing information isn't enough
+
+One participant in Mantovani's study, who also had dyslexia, described receiving written information about her condition:
+
+> “six sheets of paper are no help to me at all.” (*citation* [5](#citation-5))
+
+Her difficulty was not a lack of interest in understanding her condition. She described struggling both to read the information and to remember what she had read.
+
+For occupational therapists, speech-language therapists and other professionals concerned with communication and everyday functioning, this presents an interesting opportunity.
+
+The consultation itself is an activity that places demands upon a person's functional abilities. It involves listening, interpreting questions, retrieving information, expressing thoughts and retaining new information, often within a relatively short period.
+
+Pain, fatigue, sensory symptoms and difficulties with speech can further affect participation, even in someone who does not have functional cognitive disorder.
+
+Understanding where the activity becomes difficult may be more useful than simply increasing the amount of information we provide.
+
+For one person, preparation before the appointment may improve their ability to express their concerns. Another may benefit from having decisions discussed earlier in the consultation, before their symptoms become more difficult to manage. Someone else may need an opportunity to revisit an explanation after the appointment.
+
+These approaches address different difficulties rather than assuming that every communication problem can be resolved with written information.
+
+### Revisiting Owen's consultation
+
+Owen's neurologist now has a clearer understanding of what the reduction in seizure frequency represents.
+
+Owen has developed useful symptom-management strategies. However, the circumstances in which he experiences his symptoms have also changed considerably.
+
+This opens a different clinical conversation. Rather than relying primarily on a further reduction in seizure frequency, they can explore whether Owen would value assistance with participating in particular activities while preserving the improvements he has already made.
+
+A short account of one such activity, including what he was previously able to manage and what happens now, may provide more useful information for that decision than another general estimate of how he has been feeling.
+
+The quality of a clinical history depends not only on what the patient knows, but also on whether the consultation enables that knowledge and experience to become available to the clinician.
 
 ***
 [For the Person With FND](#for-the-person-with-fnd)<br>
@@ -227,9 +309,11 @@ Communication access may require extra processing time, quiet, alternative commu
 
 | Citation | Figure | Full citation |
 |---|---|---|
-| <a id="citation-1"></a>**[1]** | Figure 1 | Silva AF, Silva B. Diagnostic communication in functional neurological disorder: a systematic review and meta-analysis of patient acceptance and clinical outcomes. *Patient Education and Counseling*. 2026;152:109826. [FND-CIT-0083](../../research/citation-index.md#fnd-cit-0083). [https://doi.org/10.1016/j.pec.2026.109826](https://doi.org/10.1016/j.pec.2026.109826) |
-| <a id="citation-2"></a>**[2]** | Figure 1 | Leochico CFG, Kashif D, Bhatt H, et al. Challenges and care recommendations of persons with functional neurological disorder and care partners: a qualitative study. *Canadian Journal of Neurological Sciences*. Published online July 23, 2026:1–12. [FND-CIT-0082](../../research/citation-index.md#fnd-cit-0082). [https://doi.org/10.1017/cjn.2026.10629](https://doi.org/10.1017/cjn.2026.10629) |
+| <a id="citation-1"></a>**[1]** | — | Lauer J, Rawlings GH, Gaskell C, Reuber M. Psychosocial correlates of seizure frequency in functional/dissociative seizures (FDS): A systematic review. *Seizure*. 2026;143:110–118. [FND-CIT-0396](../../research/citation-index.md#fnd-cit-0396). [https://doi.org/10.1016/j.seizure.2026.09.025](https://doi.org/10.1016/j.seizure.2026.09.025) |
+| <a id="citation-2"></a>**[2]** | — | Andrini HJ, Au Hoy SL, Okhovat AM, et al. Functional seizures: The patient's perspective of a diagnostic and treatment odyssey. *Epilepsy & Behavior Reports*. 2022;17:100509. [FND-CIT-0397](../../research/citation-index.md#fnd-cit-0397). [https://doi.org/10.1016/j.ebr.2021.100509](https://doi.org/10.1016/j.ebr.2021.100509) |
 | <a id="citation-3"></a>**[3]** | — | Staton A, Dawson D, Merdian H, Tickle A, Walker T. Functional neurological disorder: A qualitative study exploring individuals' experiences of psychological services. *Psychology and Psychotherapy: Theory, Research and Practice*. 2024;97(1):138–156. [FND-CIT-0370](../../research/citation-index.md#fnd-cit-0370). [https://doi.org/10.1111/papt.12504](https://doi.org/10.1111/papt.12504) |
+| <a id="citation-4"></a>**[4]** | — | Peasgood T, Caruana JM, Mukuria C. Systematic review of the effect of a one-day versus seven-day recall duration on patient reported outcome measures (PROMs). *The Patient*. 2023;16:201–221. [FND-CIT-0398](../../research/citation-index.md#fnd-cit-0398). [https://doi.org/10.1007/s40271-022-00611-w](https://doi.org/10.1007/s40271-022-00611-w) |
+| <a id="citation-5"></a>**[5]** | — | Mantovani N, Poole N, Cope S, et al. A qualitative analysis of patients' day-to-day living with functional cognitive disorder (FCD). *Disability and Rehabilitation*. 2025;47(19):4935–4946. [FND-CIT-0399](../../research/citation-index.md#fnd-cit-0399). [https://doi.org/10.1080/09638288.2025.2460725](https://doi.org/10.1080/09638288.2025.2460725) |
 
 This page still needs review by people with cognitive or communication symptoms, clinicians and appointment-accessibility specialists.
 

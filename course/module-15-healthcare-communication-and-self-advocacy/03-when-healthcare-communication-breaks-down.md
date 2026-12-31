@@ -4,7 +4,7 @@
 
 # When Healthcare Communication Breaks Down
 
-> **Editorial status:** Person section, including its Thought–Heart–Activity reflections, approved for editorial preservation on December 28, 2026. Supporter and Clinician sections remain working drafts. Evidence, clinical and accessibility reviews are pending.
+> **Editorial status:** Person section, including its Thought–Heart–Activity reflections, approved for editorial preservation on December 28, 2026, with an approved addition on December 31, 2026. Supporter and Clinician sections remain working drafts. Evidence, clinical and accessibility reviews are pending.
 
 Sometimes the problem is not that you need a better script. You may have been dismissed, stigmatized or left without a workable plan.
 
@@ -34,6 +34,14 @@ As Callum and his father described his difficulties getting through the afternoo
 
 "You may not always be aware of the things you're anxious about."
 
+The doctor spoke with considerable confidence about FND. He'd apparently seen a number of people with the condition and was quite comfortable offering explanations for Callum's symptoms.
+
+Initially, Callum had found this reassuring. But as the conversation continued, he began to feel that there was little room for him to offer a different explanation.
+
+When Callum attempted to explain something, the doctor interrupted him, finishing the explanation himself.
+
+Callum glanced at the information he'd brought along. He was becoming less comfortable with the idea of giving it to him.
+
 Callum felt himself becoming frustrated. He'd heard similar explanations before and was concerned about where this conversation was going.
 
 He began speaking more quickly, interrupting the doctor a couple of times as he tried to explain himself. Then his speech became more difficult, which only added to his frustration.
@@ -47,6 +55,14 @@ Perhaps you've felt uncomfortable about seeing a new doctor without really think
 Doctors can influence many parts of our lives. Their opinions may affect the treatment we receive, the assistance we're offered and what other people understand about our disability.
 
 Even a doctor we see only once may write something that other healthcare professionals read for years to come.
+
+Sometimes the doctor you're uncomfortable seeing is someone you've known for years. They may even be providing a treatment that you depend upon.
+
+Perhaps they've read a report about your condition, and you've noticed a change in the way they speak to you. You're not quite sure what they now believe about you, but something about the relationship feels different.
+
+You might begin limiting what you tell them, sticking to whatever treatment you've come to receive and avoiding discussions about your other symptoms.
+
+You may not be afraid of the doctor as a person so much as afraid of what their opinions could mean for your future care.
 
 You might worry about having anxiety or depression written in your medical records. Perhaps you're concerned that a doctor might suggest a psychological condition without having explored it properly with you.
 
