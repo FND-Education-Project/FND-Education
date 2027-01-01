@@ -3908,3 +3908,11 @@ Begley R, Farrell L, Lyttle N, et al. Clinicians' implicit and explicit attitude
 **Evidence type:** Cross-sectional study (66 clinicians, 37 doctors and 29 doctoral-level practitioner psychologists); implicit association and relational assessment tasks, explicit attitudes, and hypothetical referral decisions; MS comparator. Attitudes questioning FND legitimacy were associated with lower likelihood of recommending physical interventions. Not observed clinical referrals, causal proof, or a judgement of individual clinicians. Preserve nuance of the different implicit measures at evidence audit.
 
 **Current use:** [Lesson 48](../course/module-15-healthcare-communication-and-self-advocacy/03-when-healthcare-communication-breaks-down.md).
+
+## FND-CIT-0406
+
+Wolff JL, Roter DL, Boyd CM, et al. Patient–family agenda setting for primary care patients with cognitive impairment: the SAME Page trial. *Journal of General Internal Medicine*. 2018;33(9):1478–1486. [https://doi.org/10.1007/s11606-018-4563-y](https://doi.org/10.1007/s11606-018-4563-y).
+
+**Evidence type:** Pilot randomised study of 93 patient–family companion pairs (patients aged 65+ with cognitive impairment) and 14 clinicians. Patient and companion care priorities differed; a checklist clarifying the companion's role and agreeing visit priorities improved patient-centred communication in general clinics and pooled analyses, not in the geriatrics clinic. No effect on visit duration. Not an FND study; no inference about individual recall accuracy or effectiveness for FND.
+
+**Current use:** [Lesson 46](../course/module-15-healthcare-communication-and-self-advocacy/01-preparing-for-and-communicating-during-appointments.md).
