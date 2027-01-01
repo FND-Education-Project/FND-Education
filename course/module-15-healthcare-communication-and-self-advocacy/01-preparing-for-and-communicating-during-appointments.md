@@ -4,7 +4,7 @@
 
 # Prepare for and Communicate During Appointments
 
-> **Editorial status:** Person section, including its Thought–Heart–Activity reflections, approved for editorial preservation on December 25, 2026. Clinician section approved for editorial preservation on December 31, 2026. Supporter section remains a working draft. Evidence, clinical and accessibility reviews are pending.
+> **Editorial status:** Person section, including its Thought–Heart–Activity reflections, approved for editorial preservation on December 25, 2026. Clinician section approved for editorial preservation on December 31, 2026. Supporter section approved for editorial preservation on January 1, 2027. Evidence, clinical and accessibility reviews are pending.
 
 Appointments ask for memory, speech, timing, travel and concentration—exactly the things that may be difficult. A short note can carry some of that load.
 
@@ -178,7 +178,115 @@ Think of one concern you've hesitated to discuss. What might you tell yourself t
 ## For Family, Friends, and Other Supporters
 {: #for-family-friends-and-other-supporters .shareable }
 
-Before the visit, agree your role: transport, notes, remembering a timeline, emotional support or speaking only when invited. During the visit, do not answer every question first. Help the person ask for a pause and check that the written plan matches what they heard.
+### Were we at the same appointment?
+
+On the drive home from Graham's appointment, Lena is thinking about some of the things he said to Dr. Singh.
+
+She was particularly surprised when Graham described his walking as not too bad. She'd been the one helping him back to the car on their recent shopping trip. She could remember how long it took him to recover afterwards and how it affected their plans for the following day.
+
+It had taken some restraint not to interrupt him.
+
+Perhaps you've experienced something similar. A doctor asks how things have been since the last appointment, and the person you've been supporting describes things as having gone reasonably well.
+
+Meanwhile, you're sitting there thinking about the four functional seizures they had last week, the family gathering you couldn't attend and the two nights you hardly slept.
+
+You might even feel a little frustrated. You've both been living through these difficulties, yet the doctor is getting an impression of your lives that you hardly recognise.
+
+### Two different experiences
+
+When someone asks how we've been doing, we don't necessarily consider everything that's happened since we last saw them.
+
+Graham might consider a day without a fall to have been a good day. Lena might remember that same day for how much assistance he needed to avoid falling.
+
+If Graham has become accustomed to living with certain symptoms, he might no longer consider them particularly noteworthy. Lena, however, might be increasingly concerned about how much they've had to change their lives to accommodate them.
+
+Neither is necessarily providing an inaccurate account.
+
+Rather than wondering which of you is describing things correctly, it might be helpful to consider what each of you is describing.
+
+You have experiences that the person you're supporting doesn't have. Equally, there are aspects of their illness that you cannot observe, no matter how much time you spend together.
+
+Both experiences may contain information that could help the doctor understand what is happening.
+
+### What shall we talk about today?
+
+There can be considerable value in discussing an appointment together before attending it.
+
+But perhaps we can do a little more than help someone remember what they wanted to ask.
+
+Imagine that the person you're supporting doesn't particularly want to discuss their functional seizures at an upcoming appointment. They've discussed them with the doctor many times before and don't think there's anything more the doctor can offer.
+
+You, however, have noticed that you've become increasingly reluctant to leave them alone.
+
+Rather than simply adding seizures to the list of things to discuss, you might explain what's concerning you.
+
+"I'm not really expecting him to find another treatment for the seizures. I was hoping he might have some ideas about how we could manage things when I'm not home."
+
+The person might not have considered discussing their seizures for that reason.
+
+These conversations give you an opportunity to understand one another's concerns and sometimes discover a question that neither of you would have thought to ask independently.
+
+Researchers led by Jennifer Wolff explored a similar idea in a small study involving 93 older patients with cognitive difficulties and the family members accompanying them to medical appointments.
+
+Interestingly, the patients were more likely to want to discuss their memory and mood, while their supporters were more likely to raise concerns about safety and changes in behaviour.
+
+When participants were given an opportunity to consider their priorities together and agree on the supporter's role before the appointment, communication became more centred on the patient's needs overall, without appointments becoming longer. The improvement was not observed in every clinical setting. (*citation* [6](#citation-6))
+
+Although this wasn't a study of FND, it offers something worth considering. Helping someone communicate with their doctor need not require either person to set aside their own concerns.
+
+### Finding your place in the conversation
+
+It can be surprisingly difficult to know when to speak.
+
+If you answer a question that was directed towards the person you're supporting, they might feel that you've taken away their opportunity to speak. Yet if you remain quiet, information that could influence their care might never be discussed.
+
+What makes this even more complicated is that the amount of assistance they require may change during the appointment itself.
+
+Someone who was speaking comfortably five minutes ago might now be struggling to put a sentence together. They might be finding the lighting painful, having difficulty concentrating or using much of their remaining energy just to remain seated.
+
+You might find it helpful to agree beforehand on how they'd like you to recognise when assistance is needed, and how much assistance they'd like you to provide.
+
+Perhaps they only need a reminder of what they wanted to say. On another occasion, they might appreciate you explaining something on their behalf.
+
+You don't necessarily need to finish explaining it, either.
+
+When Graham interrupted Lena during his appointment, he wasn't trying to be rude. Something he had been struggling to remember had suddenly become available to him, and he wasn't confident he'd still remember it in another minute.
+
+For Lena, allowing him to interrupt occasionally might be one of the more helpful ways she can support his participation.
+
+### Having something of your own to say
+
+You might sometimes hesitate to raise a concern because you're worried about embarrassing the person you support or making them appear less capable.
+
+That's understandable, particularly when you've seen how hard they've worked to retain their independence.
+
+There may be a difference, though, between telling a doctor that someone cannot manage on their own and describing the assistance you've been providing.
+
+For example, instead of saying, "He can't go shopping anymore," Lena could explain that Graham still goes shopping but that she's increasingly needed to help him get back to the car.
+
+Graham can then describe what happens to him during those outings and how he feels about them.
+
+If you have concerns about your own ability to continue providing certain kinds of assistance, those deserve consideration too. You aren't merely attending the appointment as an additional source of information about another person.
+
+### Leaving some room for privacy
+
+If you're supporting your teenage child, you might have spent years answering questions about their health.
+
+Getting older, however, may bring concerns they'd prefer to discuss privately with their doctor. An adult receiving considerable assistance might have similar wishes, even when they depend on you to communicate many of their other healthcare needs.
+
+Helping arrange an opportunity for a private conversation, where appropriate, can be another way of supporting someone.
+
+And if you cannot accompany them to an appointment, there may still be value in discussing their concerns together beforehand and helping them arrange the communication assistance they feel they need.
+
+### Helping someone's voice be heard
+
+You probably won't get the balance right at every appointment. There will be times when you speak too soon and others when you wish you'd said something.
+
+But helping someone communicate isn't necessarily about becoming better at speaking for them.
+
+Sometimes it's about becoming better at speaking **with** them.
+
+The person living with FND and the person supporting them may experience the same illness from very different perspectives. A little time spent understanding those perspectives before an appointment may help both of you leave feeling that the things that matter have been heard.
 
 ***
 [For the Person With FND](#for-the-person-with-fnd)<br>
@@ -314,6 +422,7 @@ The quality of a clinical history depends not only on what the patient knows, bu
 | <a id="citation-3"></a>**[3]** | — | Staton A, Dawson D, Merdian H, Tickle A, Walker T. Functional neurological disorder: A qualitative study exploring individuals' experiences of psychological services. *Psychology and Psychotherapy: Theory, Research and Practice*. 2024;97(1):138–156. [FND-CIT-0370](../../research/citation-index.md#fnd-cit-0370). [https://doi.org/10.1111/papt.12504](https://doi.org/10.1111/papt.12504) |
 | <a id="citation-4"></a>**[4]** | — | Peasgood T, Caruana JM, Mukuria C. Systematic review of the effect of a one-day versus seven-day recall duration on patient reported outcome measures (PROMs). *The Patient*. 2023;16:201–221. [FND-CIT-0398](../../research/citation-index.md#fnd-cit-0398). [https://doi.org/10.1007/s40271-022-00611-w](https://doi.org/10.1007/s40271-022-00611-w) |
 | <a id="citation-5"></a>**[5]** | — | Mantovani N, Poole N, Cope S, et al. A qualitative analysis of patients' day-to-day living with functional cognitive disorder (FCD). *Disability and Rehabilitation*. 2025;47(19):4935–4946. [FND-CIT-0399](../../research/citation-index.md#fnd-cit-0399). [https://doi.org/10.1080/09638288.2025.2460725](https://doi.org/10.1080/09638288.2025.2460725) |
+| <a id="citation-6"></a>**[6]** | — | Wolff JL, Roter DL, Boyd CM, et al. Patient–family agenda setting for primary care patients with cognitive impairment: the SAME Page trial. *Journal of General Internal Medicine*. 2018;33(9):1478–1486. [FND-CIT-0406](../../research/citation-index.md#fnd-cit-0406). [https://doi.org/10.1007/s11606-018-4563-y](https://doi.org/10.1007/s11606-018-4563-y) |
 
 This page still needs review by people with cognitive or communication symptoms, clinicians and appointment-accessibility specialists.
 
