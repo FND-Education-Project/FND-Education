@@ -4,7 +4,7 @@
 
 # When Healthcare Communication Breaks Down
 
-> **Editorial status:** Person section, including its Thought–Heart–Activity reflections, approved for editorial preservation on December 28, 2026, with an approved addition on December 31, 2026. Clinician section approved for editorial preservation on January 1, 2027. Supporter section remains a working draft. Evidence, clinical and accessibility reviews are pending.
+> **Editorial status:** Person section, including its Thought–Heart–Activity reflections, approved for editorial preservation on December 28, 2026, with an approved addition on December 31, 2026. Clinician section approved for editorial preservation on January 1, 2027. Supporter section approved for editorial preservation on January 2, 2027. Evidence, clinical and accessibility reviews are pending.
 
 Sometimes the problem is not that you need a better script. You may have been dismissed, stigmatized or left without a workable plan.
 
@@ -204,7 +204,167 @@ Think about a medical appointment that you found particularly frustrating or ups
 ## For Family, Friends, and Other Supporters
 {: #for-family-friends-and-other-supporters .shareable }
 
-Ask whether the person wants witnessing, notes, help with a letter or no action yet. Do not take over the complaint or pressure them to return to a clinician they experience as unsafe. In a new appointment, offer a brief factual account rather than arguing the whole history unless invited.
+In this lesson, we'll be discussing some of the more difficult experiences you may have had while accompanying someone to medical appointments. Some of those memories may still be quite painful. Take a little time away from the lesson if you need to.
+
+### Perhaps he's right
+
+Over the years, Elliot had accompanied his wife, Jenna, to appointments with quite a number of healthcare professionals.
+
+He'd listened to some fascinating explanations about how the nervous system works. He'd also heard some quite different opinions about what might be happening to Jenna.
+
+Occasionally, something a doctor said would help him make sense of experiences they'd been having at home.
+
+For instance, Jenna had sometimes experienced quite considerable pain following what seemed to be relatively minor injuries. One of her doctors had explained how changes in the way the nervous system processes pain might contribute to those experiences.
+
+Elliot had found that explanation particularly helpful.
+
+Recently, Jenna had slipped and caught herself against the kitchen counter, hurting her wrist. She was still having quite a bit of difficulty using her hand several days later.
+
+They mentioned it during an appointment with one of her doctors. After briefly examining her wrist, he suggested that the injury was probably minor and that her existing difficulties with pain might account for some of what she was experiencing.
+
+Elliot was relieved. He noticed that Jenna didn't have much more to say about it and assumed she'd been reassured, too.
+
+### Something between us
+
+A couple of days later, Elliot noticed Jenna struggling to open a container.
+
+"Still hurting quite a bit?"
+
+"Yeah."
+
+"Well, at least it doesn't sound like you've done anything too serious to it."
+
+Jenna put the container down.
+
+"I don't think he really looked at it properly."
+
+Elliot sighed. He'd been hoping the appointment had put some of her concerns to rest.
+
+"Jenna, he knows how much trouble you've had with pain. I think he understood what you were telling him."
+
+She didn't say anything more about it.
+
+It occurred to Elliot later that Jenna had become unusually quiet during some of their conversations about her health.
+
+He wasn't quite sure why.
+
+### What have we come to believe?
+
+You may have spent years trying to understand the illness of someone you love. Along the way, you've probably developed some ideas about why certain things happen to them.
+
+I wonder how many of those ideas have come from conversations with healthcare professionals.
+
+Perhaps you've heard explanations that made particular sense to you and others you weren't quite so comfortable with. You may even have found yourself remembering something a doctor said long after the person you're supporting had stopped finding that explanation helpful.
+
+In our previous lesson, we discussed a study in which researchers explored how people with FND and their relatives understood the illness.
+
+There was another interesting finding from that study. Relatives were more inclined than the people with FND themselves to believe that psychological factors, particularly stress, were involved in causing the illness. (*citation* [9](#citation-9))
+
+We don't know from this study how those relatives arrived at their beliefs or whose understanding was more accurate.
+
+But imagine for a moment what it might be like to discover that someone you've been depending upon to help you communicate with doctors has gradually come to understand your illness quite differently from the way you understand it yourself.
+
+And imagine how unsettling it might be for the supporter to discover that, too.
+
+### I believe you
+
+Elliot would have been quite offended had someone suggested that he didn't believe Jenna was experiencing pain.
+
+He'd seen how much she'd suffered over the years. He'd spent countless hours trying to make her more comfortable.
+
+Yet there was something he hadn't considered.
+
+He believed Jenna was in considerable pain, but he'd become reasonably comfortable with the idea that the injury itself was minor.
+
+Jenna wasn't nearly so comfortable with that conclusion.
+
+In 2024, researchers reviewed 64 studies concerning pain and FND. They found that pain and other medical conditions involving pain were common among people with FND. They also found that treatments which improved other FND symptoms often didn't improve the person's pain. (*citation* [10](#citation-10))
+
+There is still quite a lot to understand about the relationship between pain and FND.
+
+And even if changes in someone's nervous system are contributing to the amount of pain they're experiencing, that doesn't tell us how seriously they've injured their wrist.
+
+I think Elliot could quite comfortably believe Jenna's experience while remaining a little less certain about what was causing it.
+
+Perhaps they could both be uncertain about that.
+
+There might even be something rather comforting for Jenna in hearing Elliot say, "You know, I'm not really sure either. Maybe we should have someone take another look at it."
+
+### Sitting beside someone who's becoming upset
+
+Have you ever found yourself becoming quite angry during someone else's medical appointment?
+
+Perhaps you've been listening to an explanation that doesn't seem to account for some of the things you've witnessed at home. You've tried to contribute something to the conversation, only to feel that you aren't being taken particularly seriously either.
+
+Shannon Guinard, speaking about her experiences caring for her husband with functional seizures in an interview published by the International League Against Epilepsy, described one of her frustrations while trying to obtain recognition of his disability.
+
+> "It's so hard to get people to hear you and listen to you." (*citation* [11](#citation-11))
+
+There's quite a lot of feeling in those few words.
+
+Perhaps you've spent months trying to get this particular appointment. You know how much it took for the person sitting beside you to get there. You know how disappointed they're going to be if you leave without getting any help.
+
+And you may be quite concerned about what the doctor is going to write afterwards.
+
+It's little wonder that you might find yourself becoming upset, too.
+
+But here's something that might be worth considering. The two of you may have rather different fears about what's happening in that room.
+
+You might be afraid that if you don't say something, nobody will help the person you love. They might be afraid that if either of you says anything more, it could make things worse.
+
+Perhaps one of the conversations we could have before attending an appointment is about what we'd like the other person to do if things begin going poorly.
+
+Sometimes a few words asking the doctor to clarify something may be helpful. At other times, the person you're supporting might prefer to leave and discuss what happened with you afterwards.
+
+It may take a little while before either of you feels ready to do that.
+
+### Can we talk about what happened?
+
+Something that can be particularly upsetting after a medical appointment is discovering that the person who accompanied you came away with quite a different impression of what happened.
+
+You might have thought the appointment went reasonably well. They may have felt dismissed or frightened.
+
+Equally, you might have been deeply troubled by something the doctor said that the person you're supporting hadn't understood in quite the same way.
+
+I wonder whether, before discussing what we think the doctor meant, it might be worth spending a little time finding out what the appointment was like for each other.
+
+Remember Jenna's wrist? Elliot eventually asked her why she'd been so quiet when they'd discussed it.
+
+"I just felt like I'd have to convince you as well," she told him.
+
+That was rather painful for Elliot to hear.
+
+He'd been attending these appointments because he wanted to help Jenna be heard. It hadn't occurred to him that she might sometimes feel she needed to persuade him, too.
+
+They talked a little more about her wrist and what had been happening since she'd injured it. With Jenna's agreement, they arranged another appointment specifically to have it assessed.
+
+They might receive much the same medical opinion. But this time, perhaps both of them would have a better understanding of how that opinion had been reached.
+
+### When neither of you knows what to do
+
+There may be occasions when, despite everything you've learned in this course, you find yourselves sitting at home after an appointment wondering where to go from here.
+
+Perhaps you're both exhausted.
+
+You might be able to ask another healthcare professional for help, seek an independent patient advocate or find out whether there's a way of addressing a concern about the person's medical records.
+
+And if you need help with an urgent medical concern, please don't let an unresolved disagreement prevent you from seeking it.
+
+But some of these experiences may leave both of you needing a little emotional support as well. Talking things through with someone you trust, or with a counsellor, may be helpful.
+
+You need not have all the answers simply because you're the person someone else depends upon.
+
+### Looking back on this module
+
+We've spent some time considering how we can help someone prepare for appointments, how we can share some of the responsibilities associated with their healthcare and how those responsibilities might change over the years.
+
+We've also explored how our own hopes, fears and understanding of the illness can influence the assistance we offer.
+
+Perhaps one of the most valuable things we can give someone who has spent years having to explain themselves to other people is a relationship in which they're comfortable telling us when we haven't quite understood them, either.
+
+In our next module, we'll spend some time looking beyond medical appointments and treatments. We'll explore some of the challenges of school, employment, accessing disability support and helping someone find a meaningful place in the community.
+
+After all, those are some of the very things we've been hoping all this healthcare would help them enjoy.
 
 ***
 [For the Person With FND](#for-the-person-with-fnd)<br>
@@ -451,6 +611,9 @@ In our next module, we'll extend these considerations into employment, education
 | <a id="citation-6"></a>**[6]** | — | Anonymous community member. Faking vs Listening to limits. *r/FND*, May 25, 2025. [FND-CIT-0381](../../research/citation-index.md#fnd-cit-0381). [Public account](https://www.reddit.com/r/FND/comments/1kuphn1/). |
 | <a id="citation-7"></a>**[7]** | — | Begley R, Farrell L, Lyttle N, et al. Clinicians' implicit and explicit attitudes about the legitimacy of functional neurological disorders correlate with referral decisions. *British Journal of Health Psychology*. 2023;28(2):604–618. [FND-CIT-0405](../../research/citation-index.md#fnd-cit-0405). [https://doi.org/10.1111/bjhp.12643](https://doi.org/10.1111/bjhp.12643) |
 | <a id="citation-8"></a>**[8]** | — | Staton A, Dawson D, Merdian H, Tickle A, Walker T. Functional neurological disorder: A qualitative study exploring individuals' experiences of psychological services. *Psychology and Psychotherapy: Theory, Research and Practice*. 2024;97(1):138–156. [FND-CIT-0370](../../research/citation-index.md#fnd-cit-0370). [https://doi.org/10.1111/papt.12504](https://doi.org/10.1111/papt.12504) |
+| <a id="citation-9"></a>**[9]** | — | Whitehead K, Stone J, Norman P, Sharpe M, Reuber M. Differences in relatives’ and patients’ illness perceptions in functional neurological symptom disorders compared with neurological diseases. *Epilepsy & Behavior*. 2015;42:159–164. [FND-CIT-0407](../../research/citation-index.md#fnd-cit-0407). [https://doi.org/10.1016/j.yebeh.2014.10.031](https://doi.org/10.1016/j.yebeh.2014.10.031) |
+| <a id="citation-10"></a>**[10]** | — | Steinruecke M, Mason I, Keen M, et al. Pain and functional neurological disorder: a systematic review and meta-analysis. *Journal of Neurology, Neurosurgery & Psychiatry*. 2024;95(9):874–885. [FND-CIT-0015](../../research/citation-index.md#fnd-cit-0015). [https://doi.org/10.1136/jnnp-2023-332810](https://doi.org/10.1136/jnnp-2023-332810) |
+| <a id="citation-11"></a>**[11]** | — | Guinard S, interviewed by Mazur J. Caring for someone with functional seizures: Shannon Guinard's story. *Epigraph*, International League Against Epilepsy. 2023;25(3). [FND-CIT-0408](../../research/citation-index.md#fnd-cit-0408). [Interview](https://www.ilae.org/journals/epigraph/epigraph-vol-25-issue-3-summer-2023/caring-for-someone-with-functional-seizures-shannon-guinard-s-story). |
 
 This page still needs review by people harmed or dismissed in care, clinicians, patient advocates, complaints staff and diagnostic-safety specialists.
 
