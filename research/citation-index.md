@@ -584,6 +584,8 @@ Steinruecke M, Mason I, Keen M, McWhirter L, Carson AJ, Stone J, Hoeritzauer I. 
 
 Use this source for the frequency and clinical importance of pain and pain-related diagnoses, including complex regional pain syndrome, irritable bowel syndrome and fibromyalgia. Its pooled estimates are heterogeneous group findings and should not be used to predict one person’s presentation.
 
+**Additional current use — Lesson 48:** [When Healthcare Communication Breaks Down](../course/module-15-healthcare-communication-and-self-advocacy/03-when-healthcare-communication-breaks-down.md).
+
 **Additional current use — co-occurring conditions:** [Persistent Headache Alongside FND](../reference/co-occurring-conditions/02-persistent-headache.md); [Persistent Pain Alongside FND](../reference/co-occurring-conditions/04-persistent-pain.md); [Fibromyalgia Alongside FND](../reference/co-occurring-conditions/05-fibromyalgia.md); [Irritable Bowel Syndrome Alongside FND](../reference/co-occurring-conditions/09-irritable-bowel-syndrome.md).
 
 ## FND-CIT-0016
@@ -3923,4 +3925,12 @@ Whitehead K, Stone J, Norman P, Sharpe M, Reuber M. Differences in relatives’ 
 
 **Evidence type:** Comparative illness-perception questionnaire study (112 patient–relative pairs with functional limb weakness or functional seizures and 60 neurological comparator pairs with limb weakness or epilepsy). Relatives tended to expect longer illness duration and report greater perceived emotional impact in both groups. FND relatives also more often endorsed psychological causes than the patients. Differences do not establish the accuracy of either perspective, individual prognosis, motives, or a causal effect of clinician opinions on relatives.
 
-**Current use:** [Lesson 47](../course/module-15-healthcare-communication-and-self-advocacy/02-records-written-plans-second-opinions-and-follow-up.md).
+**Current use:** [Lesson 47](../course/module-15-healthcare-communication-and-self-advocacy/02-records-written-plans-second-opinions-and-follow-up.md); [Lesson 48](../course/module-15-healthcare-communication-and-self-advocacy/03-when-healthcare-communication-breaks-down.md).
+
+## FND-CIT-0408
+
+Guinard S, interviewed by Mazur J. Caring for someone with functional seizures: Shannon Guinard's story. *Epigraph*, International League Against Epilepsy. 2023;25(3). [Interview](https://www.ilae.org/journals/epigraph/epigraph-vol-25-issue-3-summer-2023/caring-for-someone-with-functional-seizures-shannon-guinard-s-story).
+
+**Evidence type:** Public caregiver interview, individual lived experience, not research or prevalence evidence. The approved quote is a clause from the interview describing difficulties obtaining recognition of her husband's disability. It does not support provoking symptoms or provide medical advice. Independent original-source and quotation review pending.
+
+**Current use:** [Lesson 48](../course/module-15-healthcare-communication-and-self-advocacy/03-when-healthcare-communication-breaks-down.md).
