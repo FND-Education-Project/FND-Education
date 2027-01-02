@@ -4,7 +4,7 @@
 
 # Keeping Your Healthcare Connected
 
-> **Editorial status:** Person section, including its Thought–Heart–Activity reflections, approved for editorial preservation on December 26, 2026. Clinician section approved for editorial preservation on December 31, 2026. Supporter section remains a working draft. Evidence, clinical and accessibility reviews are pending.
+> **Editorial status:** Person section, including its Thought–Heart–Activity reflections, approved for editorial preservation on December 26, 2026. Clinician section approved for editorial preservation on December 31, 2026. Supporter section approved for editorial preservation on January 2, 2027. Evidence, clinical and accessibility reviews are pending.
 
 When several people are involved in your healthcare, a shared understanding of what happens next can help. As your needs change, so can the purpose of your care.
 
@@ -182,7 +182,177 @@ Think of something you'd like to be able to do more easily. What could you ask y
 ## For Family, Friends, and Other Supporters
 {: #for-family-friends-and-other-supporters .shareable }
 
-With permission, take notes in plain language. Mark your own observation as an observation rather than fact about what the person felt. Read back the plan and ask the person what they want followed up. Keep private information private.
+Some of the things we're going to discuss in this lesson may be particularly difficult if you've been hoping for someone to get better for quite some time. Please feel free to take a break or come back to this lesson another day.
+
+### Something's missing
+
+For the first time in quite some time, Natalie had an entire month on her calendar without a single one of Owen's medical appointments.
+
+She checked her phone to see what she'd forgotten.
+
+There had been times when she'd wondered how they were ever going to manage all his appointments. Occasionally, she'd barely managed to get Owen home and settled before having to start thinking about how they were going to get him to the next one.
+
+You'd think she'd have been pleased to have a month off.
+
+Well, she was. But there was something about that empty calendar that bothered her.
+
+Whenever Owen had been referred to another specialist, Natalie would spend some time reading about what they might be able to do for him. Occasionally, she'd come across an account of someone who'd made a remarkable recovery.
+
+There'd always been something to look forward to, even if it was only the possibility that someone might have an idea they hadn't tried yet.
+
+She couldn't remember the last time she'd felt that way.
+
+### Who was supposed to do that?
+
+If you've been helping someone manage their healthcare for a while, I wonder how many times you've had a conversation that went something like this.
+
+"I thought he was going to refer you to someone."
+
+"So did I."
+
+"How long ago was that?"
+
+There goes another half-hour looking through letters, checking appointment dates and trying to remember what someone said several months ago. And there's always the possibility that the notes you so carefully made during the appointment aren't quite as helpful as you'd hoped they'd be.
+
+In a Canadian study published in 2026, researchers spoke with people living with FND and some of the people helping care for them. One of the things they wanted to see improved was how the various healthcare services worked together. (*citation* [3](#citation-3))
+
+I suspect quite a few supporters reading this lesson could have contributed to that discussion.
+
+Something that might save you both a little frustration is taking a moment towards the end of an appointment to make sure you've understood what's supposed to happen afterwards.
+
+"So, you're going to send the referral, and they'll contact us? How long should we wait before we give someone a call?"
+
+It might also be worth having a similar conversation between the two of you. Perhaps you've both been waiting for the other person to make that phone call. Or perhaps you've gradually become responsible for making all the phone calls without either of you ever having discussed it.
+
+If the person you're supporting would like your help with their records or appointments, there's certainly value in doing that together. There may also be things they'd prefer to look after privately.
+
+And there may be things you could use a little help with yourself.
+
+### A little further each day
+
+One morning, Natalie noticed how well Owen was walking around the kitchen.
+
+"Why don't we see if we can make it a little further down the street today?"
+
+"Maybe tomorrow."
+
+"Your walking's pretty good this morning, though."
+
+"I know. I've already done my exercises."
+
+Natalie left it at that, although she was a little disappointed. There'd been a time when Owen would have been quite excited about the possibility of walking a little further.
+
+About an hour later, Owen asked whether she'd like to go out for lunch.
+
+Natalie was surprised at how irritated she felt.
+
+*You didn't have the energy to go for a walk, but you've got the energy to go out for lunch?*
+
+She'd been wondering lately whether Owen was beginning to give up on getting better.
+
+Now, before we get too far into what Owen might have been thinking, I'd like you to consider something about Natalie.
+
+For almost two years, she'd been doing everything she reasonably could to help her brother regain his independence. She'd rearranged her working hours, given up some of the things she enjoyed and made considerable changes to her home.
+
+She'd been quite willing to do those things.
+
+She'd also been expecting that, eventually, Owen would be able to live on his own again.
+
+What if he couldn't?
+
+### Something we might find difficult to admit
+
+Have you ever found yourself hoping that someone would get better because of what it would mean for *you*?
+
+Perhaps you've thought about being able to leave the house without making arrangements for someone to be there. Getting a full night's sleep. Going back to work. Visiting your children or grandchildren for a few days.
+
+Perhaps you'd just like to have your husband or wife back in some of the ways you've been missing them.
+
+It can be rather uncomfortable admitting some of these things, particularly when you're so familiar with how much the other person has been suffering.
+
+Yet, if we were having this conversation over a cup of coffee and you told me how much you missed some of those things, I doubt very much that I'd be wondering how much you loved the person you were caring for.
+
+I'd be interested in knowing how long you'd been feeling that way.
+
+In an interesting study published in 2015, researchers compared how 112 people with functional neurological symptoms and their relatives understood the illness.
+
+The relatives generally expected the illness to last longer and felt it had a greater emotional impact than the people experiencing it themselves. Interestingly, the researchers found similar differences among families living with other neurological conditions. (*citation* [14](#citation-14))
+
+Of course, that doesn't tell us what Natalie was thinking. But it does raise an interesting possibility.
+
+Could someone be quite concerned that their loved one might never get better and, at the same time, be the person most enthusiastically encouraging them to improve?
+
+I think those two feelings could quite comfortably exist together.
+
+### What happened to lunch?
+
+A little later that morning, Natalie asked Owen about going for a walk again.
+
+"Well, we can go for a walk if you want," he replied. "I just don't think I'll be able to do both."
+
+It hadn't occurred to Natalie that he'd already considered going for a walk that morning.
+
+He'd been looking forward to taking her out for lunch.
+
+In fact, when she thought about it, it had been quite some time since the two of them had gone anywhere together that didn't involve an appointment, picking up a prescription or getting something they needed.
+
+She'd missed that, too.
+
+Now, there's certainly nothing wrong with encouraging someone to work towards an improvement they've been hoping to make. There may even have been times when they've specifically asked you to give them a little encouragement on days when they're finding it difficult.
+
+But I wonder how often we remember to revisit those conversations.
+
+Someone who appreciated being encouraged to do a little more each day during rehabilitation might feel quite differently about receiving that same encouragement several years later, particularly if they're already working considerably harder than we realise just to maintain what they've accomplished.
+
+And there's something else to consider.
+
+If Owen had been working all this time towards being able to go out and enjoy an afternoon with his sister, what would be the point of continually using up the energy he needed to do that, trying to walk a little further?
+
+### What about Wednesday evenings?
+
+You might remember from an earlier lesson that Natalie had gradually stopped playing badminton on Wednesday evenings.
+
+Had you asked her when she thought she might start playing again, she probably would have said something about when Owen was able to manage a little better on his own.
+
+She'd have given you much the same answer if you'd asked her about taking a holiday.
+
+It's interesting how many questions about Natalie's future could be answered by telling you something about Owen's health.
+
+Perhaps that's something worth thinking about in our own circumstances.
+
+If you've been waiting for someone's health to improve before making arrangements for some of your own needs, what would happen if you brought those needs into the discussion about their healthcare now?
+
+Natalie wondered whether she and Owen might speak with his family doctor about what assistance was available to them. She knew very little about home support services or whether Owen would qualify for any of them.
+
+There were also things Owen would like to be able to do without having to depend quite so much on his sister. Perhaps an occupational therapist could help them explore some possibilities.
+
+They'd spent a great deal of time discussing what might help Owen get better. They'd spent considerably less time discussing what might help them both if he continued to need much the same assistance he did today.
+
+They could also ask whom they might contact if their circumstances changed, particularly now that Owen was seeing fewer of the people who'd been involved in his care.
+
+There's no guarantee that the assistance they need will be available. Unfortunately, some of you may already be considerably more familiar with that difficulty than you'd like to be.
+
+But your ability to continue providing care deserves a place in those conversations, too.
+
+### Something to look forward to
+
+In our earlier lessons, we spent some time discussing the grief associated with losing things that were once an ordinary part of our lives.
+
+I wonder whether there's another loss that can be particularly difficult for those of us supporting someone through a lengthy illness.
+
+For years, you may have been looking forward to a time when the two of you would be able to enjoy doing certain things together again. Perhaps imagining that future helped you through some particularly difficult days yourself.
+
+Accepting that you might have to make other arrangements can mean grieving some of those hopes, even while you continue hoping for improvement.
+
+You may find that takes a little time.
+
+Incidentally, Natalie and Owen did go out for lunch that afternoon. Owen was rather tired when they got home and spent much of the afternoon resting.
+
+As Natalie was looking through her calendar later that evening, she noticed something she'd overlooked that morning.
+
+They had another Wednesday free the following week.
+
+Perhaps she'd ask Owen where he'd like to go for lunch.
 
 ***
 [For the Person With FND](#for-the-person-with-fnd)<br>
@@ -552,6 +722,7 @@ Two principles might guide our continuing care of people with FND. First, a prog
 | <a id="citation-11"></a>**[11]** | — | River J, Sinclair C, Gill K, et al. An explanatory model of health service trajectories for people with functional neurological disorder: a co-produced qualitative study. *Disability and Rehabilitation*. Published online August 20, 2026:1–17. [FND-CIT-0404](../../research/citation-index.md#fnd-cit-0404). [https://doi.org/10.1080/09638288.2026.2717414](https://doi.org/10.1080/09638288.2026.2717414) |
 | <a id="citation-12"></a>**[12]** | — | Nicholson C, Edwards MJ, Carson AJ, et al. Occupational therapy consensus recommendations for functional neurological disorder. *Journal of Neurology, Neurosurgery & Psychiatry*. 2020;91(10):1037–1045. [FND-CIT-0011](../../research/citation-index.md#fnd-cit-0011). [https://doi.org/10.1136/jnnp-2019-322281](https://doi.org/10.1136/jnnp-2019-322281) |
 | <a id="citation-13"></a>**[13]** | — | Lehn A, Petrie D, Palmer D, et al. Managing functional neurological disorder: treatment recommendations for health professionals in Australia. *BMJ Neurology Open*. 2025;7(1):e000970. [FND-CIT-0076](../../research/citation-index.md#fnd-cit-0076). [https://doi.org/10.1136/bmjno-2024-000970](https://doi.org/10.1136/bmjno-2024-000970) |
+| <a id="citation-14"></a>**[14]** | — | Whitehead K, Stone J, Norman P, Sharpe M, Reuber M. Differences in relatives’ and patients’ illness perceptions in functional neurological symptom disorders compared with neurological diseases. *Epilepsy & Behavior*. 2015;42:159–164. [FND-CIT-0407](../../research/citation-index.md#fnd-cit-0407). [https://doi.org/10.1016/j.yebeh.2014.10.031](https://doi.org/10.1016/j.yebeh.2014.10.031) |
 
 This page still needs review by people who use records for memory access, health-record staff, clinicians and patient advocates.
 
