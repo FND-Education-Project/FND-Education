@@ -3916,3 +3916,11 @@ Wolff JL, Roter DL, Boyd CM, et al. Patient–family agenda setting for primary 
 **Evidence type:** Pilot randomised study of 93 patient–family companion pairs (patients aged 65+ with cognitive impairment) and 14 clinicians. Patient and companion care priorities differed; a checklist clarifying the companion's role and agreeing visit priorities improved patient-centred communication in general clinics and pooled analyses, not in the geriatrics clinic. No effect on visit duration. Not an FND study; no inference about individual recall accuracy or effectiveness for FND.
 
 **Current use:** [Lesson 46](../course/module-15-healthcare-communication-and-self-advocacy/01-preparing-for-and-communicating-during-appointments.md).
+
+## FND-CIT-0407
+
+Whitehead K, Stone J, Norman P, Sharpe M, Reuber M. Differences in relatives’ and patients’ illness perceptions in functional neurological symptom disorders compared with neurological diseases. *Epilepsy & Behavior*. 2015;42:159–164. [https://doi.org/10.1016/j.yebeh.2014.10.031](https://doi.org/10.1016/j.yebeh.2014.10.031).
+
+**Evidence type:** Comparative illness-perception questionnaire study (112 patient–relative pairs with functional limb weakness or functional seizures and 60 neurological comparator pairs with limb weakness or epilepsy). Relatives tended to expect longer illness duration and report greater perceived emotional impact in both groups. FND relatives also more often endorsed psychological causes than the patients. Differences do not establish the accuracy of either perspective, individual prognosis, motives, or a causal effect of clinician opinions on relatives.
+
+**Current use:** [Lesson 47](../course/module-15-healthcare-communication-and-self-advocacy/02-records-written-plans-second-opinions-and-follow-up.md).
